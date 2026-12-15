@@ -10,6 +10,7 @@ name-hu lejtő_enyhe
 name-pt rampa_suave
 name-ro pantă_mică
 name-ru склон_пологий
+name-tr hafif_eğim
 th_name slope:shallow
 group slope
 color 0xfff5cc 0xff

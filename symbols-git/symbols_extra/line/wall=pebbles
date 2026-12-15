@@ -10,6 +10,7 @@ name-hu kavicsfal
 name-pt parede_seixos
 name-ro perete_galeți
 name-ru стена_в_гальке
+name-tr çakıl_duvar
 th_name wall:pebbles
 group wall
 color 0xff0000 0xff

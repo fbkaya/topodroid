@@ -7,6 +7,7 @@ name-de Eisfläche
 name-hu jeges_terület
 name-pt área_congelável
 name-ru область_обледенения
+name-tr buz_alanı
 th_name icing-area
 group snow
 color 0xcccccc 0xcc

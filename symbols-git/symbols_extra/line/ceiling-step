@@ -10,6 +10,7 @@ name-hu Menyezeti_lépcső
 name-pt desnível_abrupto_teto
 name-ro treaptă_tavan
 name-ru уступ_потолка
+name-tr tavan_basamağı
 th_name ceiling-step
 group ceiling
 color 0x33cc66 0xff

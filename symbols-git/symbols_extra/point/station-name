@@ -5,6 +5,7 @@ name-bg име_на_репер
 name-cs název_měřického_bodu
 name-de Messpunkt-Name
 name-ru имя_пикета
+name-tr istasyon_adı
 th_name station-name
 orientation no
 color 0xcccccc

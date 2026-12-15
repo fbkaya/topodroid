@@ -10,6 +10,7 @@ name-hu cseppkőfal
 name-pt parede_escorrimento
 name-ro perete_crustă_calcit
 name-ru стена_в_натёках
+name-tr akma_taşı_duvar
 th_name wall:flowstone
 group wall
 color 0xff0000 0xff

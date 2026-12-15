@@ -7,6 +7,7 @@ name-hu földes-járda
 name-pt passarela_de_terra
 name-ro trotuar_sol
 name-ru земляная_дорожка
+name-tr toprak_yürüyüş_yolu
 th_name walkway:soil
 group trail
 color 0xff5500 0x66

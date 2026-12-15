@@ -9,6 +9,7 @@ name-hu foliáció_dőlt
 name-pt foliação_oblíqua
 name-ro şistozitate_înclinată
 name-ru сланцеватость_наклонная
+name-tr eğimli_foliasyon
 th_name foliation:inclined
 group foliation
 orientation yes

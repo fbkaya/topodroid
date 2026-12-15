@@ -7,6 +7,7 @@ name-hu fa_járda
 name-pt passarela_de_madeira
 name-ro trotuar_lemn
 name-ru деревянный_настил
+name-tr ahşap_yürüyüş_yolu
 th_name walkway:wood
 group trail
 color 0x993300 0x66

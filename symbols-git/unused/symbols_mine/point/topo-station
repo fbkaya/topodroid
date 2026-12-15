@@ -4,6 +4,7 @@ name-pt base_topográfica
 name-ru топо_пункт
 name-ro stație-topo
 name-hu alappont
+name-tr topo_istasyonu
 th_name topo-station
 color 0xff9999
 csurvey 0 0 0

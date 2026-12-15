@@ -10,6 +10,7 @@ name-hu felső_járat
 name-pt parede_galeria_superior
 name-ro perete_deasupra
 name-ru вышерасположенная_стена
+name-tr üst_duvar
 th_name wall:overlying
 group wall
 color 0xff0000 0x99
