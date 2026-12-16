@@ -1,0 +1,76 @@
+<html>
+<body>
+<h4>KROKİ ÖĞESİ ÖZELLİKLERİ DÜZENLEYİCİSİ</h4>
+
+Kroki öğesi özellikleri düzenleyicisi iletişim kutusu, kroki öğesinin bir noktasını (veya noktasını) seçip <i>Not</i> düğmesine dokunularak açılır.
+<br><p>
+
+<b>Nokta öğeleri</b> özellikleri:
+<ul>
+<li><b>boyut</b> (XS, S, M, L, XL seçeneklerinden biri)</li>
+<li><b>yönelim</b> (nokta öğesi yönlendirilebilirse)</li>
+<li><b>katmanlar</b> (layers), noktanın görüntülendiği tuval görünümleri; <i>Katmanlar</i> seçeneği "öğeye göre" (by item) olarak ayarlandığında kullanılabilir [T]</li>
+<li><b>metin</b>, "etiket" (label) noktaları için</li>
+<li>genel <i>Therion</i> <b>seçenekleri</b></li>
+</ul>
+<br>
+
+<b>Çizgi öğeleri</b> özellikleri:
+<ul>
+<li>çizgi <b>türü</b></li>
+<li>genel <i>Therion</i> <b>seçenekleri</b></li>
+<li><b>dış hat</b> ("out" veya "in")</li>
+<li><b>katmanlar</b>, çizginin görüntülendiği tuval görünümleri; <i>Katmanlar</i> seçeneği "yok" (none) dışında bir değere ayarlandığında kullanılabilir [T]</li>
+<li><b>yön</b>, yani çizginin düz mü yoksa ters yönde mi olduğu</li>
+<li>çoklu kübik (polycubic) bir çizgi, kübikler yerine doğru parçalarından oluşan çoklu çizgiye (polyline) dönüştürülebilir</li>
+<li>çizgi, ara noktalar kaldırılarak <b>alt örneklenebilir</b> (seyreltilebilir)</li>
+<li>çizgi, ilk noktanın konumuna bir son nokta eklenerek <b>kapatılabilir</b></li>
+</ul>
+<br>
+
+<b>Alan öğeleri</b> özellikleri:
+<ul>
+<li>alan <b>türü</b></li>
+<li>alan sınırının <b>görünürlüğü</b></li>
+<li>alan sınır çizgisi, ara noktalar kaldırılarak <b>alt örneklenebilir</b></li>
+<li><b>yönelim</b> (alan yönlendirilebilirse)</li>
+<li><b>katman</b>, çizginin görüntülendiği tuval görünümleri; <i>Katmanlar</i> seçeneği "öğeye göre" (by item) olarak ayarlandığında kullanılabilir [T]</li>
+<!-- <li>generic <i>Therion</i> <b>options</b></li> -->
+</ul>
+<br>
+
+<b>Ölçüm istasyonları</b> özellikleri
+(ayrıca bkz. <a href="page_sketch_station.htm">kroki istasyonu düzenleme</a>):
+<ul>
+<li>istasyonu <b>aktif</b> yapmak, yani ölçüme buradan devam etmek</li>
+<li>gizli merkez hattını göstermek (yalnızca geçerliyse)</li>
+<li>istasyondaki <b>yan ölçümlerin</b> görünümünü açıp kapatmak (genel yan ölçüm görünümü seçimini geçersiz kılar)</li>
+<li>istasyonu <i>Therion</i> dışa aktarımına eklemek ("therion otomatik istasyon" seçeneği devre dışıysa)</li>
+<li>istasyonda <b>enine kesit</b> düğmeleri</li>
+</ul>
+<br>
+<br><p>
+
+<b>Ölçüm atışları</b> özellikleri:
+<ul>
+<li><b>istasyonlar</b></li>
+<li>atış <b>yorumu</b></li>
+<li><b>açılım</b> (extend) değeri</li>
+<li><b>bayraklar</b>: "yinelenen" (duplicate), "yüzey" (surface). ("yorumlanmış" atışlar krokilerde gösterilmez)</li>
+<li>merkez hattı gizleme</li>
+<li><b>otomatik duvar</b> (auto-walls) oluşturma [E]</li>
+<li>özel <b>renk</b> (yan ölçümler için) [T]</li>
+</ul>
+<br>
+
+<div style="font-size=90%">
+Yan ölçüm özel rengi için "seçici" (picker) veya "palet" (palette) şeklinde etkin bir yan ölçüm renk ayarı gerekir.
+Listedeki ölçüm yan ölçümüyle ilişkilendirilir ve krokilerde yan ölçümü ayırt etmek için kullanılır.
+Renk veritabanına kaydedilir.
+Yalnızca yan ölçüm renk ayarı etkinken ZIP'e aktarılır ve ZIP'ten içe aktarılır.<br>
+Bir yan ölçümün özel rengi <u>Atış düzenleme iletişim kutusu</u>ndan temizlenebilir.<br>
+Tüm yan ölçüm özel renkleri <u>Ölçüm Bilgisi penceresi</u>ndeki bir menüden temizlenebilir.
+</div><br><p>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+<html>
+<body>
+
+<h4>YENİ ÇİZİM</h4>
+
+Bu iletişim kutusu, <i>Çizim listesi</i> iletişim kutusundaki <i>Yeni çizim</i> düğmesinden açılır.<br><p>
+
+İki metin alanı ve bir onay düğmesi içerir.
+<ul>
+<li><b>ad</b>: çizime atanan addır.</li>
+<li><b>referans istasyonu</b></li>
+<!-- li><b>landscape</b> mode [T] [default no]</li -->
+<li><b>izdüşüm</b> profil onay kutusu (varsayılan olarak profil "açılmış kesit"tir) [E]</li>
+<!-- <li><b>projection azimuth</b>, for projected profile view [E]</li> -->
+<li><b>bağlantısız (dangling)</b> çizim (başlangıç noktası merkez hattına bağlı değil)</li>
+</ul><br><p>
+
+TopoDroid tarafından önerilen <b>adı</b> (artan bir tam sayı) kullanabilir
+veya akılda kalıcı bir ad girebilirsiniz. Her çizim biri plan, diğeri profil olmak üzere
+iki dosya halinde kaydedilir. Dosya adları ölçüm adı, çizim adı ve bir sonekin
+(plan için "p", profil için "s") birleştirilmesiyle oluşturulur. Örneğin "cave" ölçümünün
+"2" adlı çizimi "cave-2p.tdr" ve "cave-2s.tdr" adlı iki dosyada saklanır.<br><p>
+
+Ad, mevcut bir çizimin adıyla çakışırsa TopoDroid uyarı verir.
+Özellikle, dosya sistemi büyük/küçük harf duyarsız olduğu için iki çizim aynı dosyayı paylaşacağından,
+yalnızca büyük/küçük harf farkı olan iki çizime sahip olmak mümkün değildir.<br><p>
+
+<b>UYARI</b>.
+Çizim adı özel karakterler içeremez: '/', ':', '&lt;', '&gt;', '*', '\', '?', '|', '"'.<br>
+Çizim adı boşluk içeremez. Boşluklar '_' (alt çizgi) ile değiştirilir.
+<br><p>
+
+<b>Referans istasyonu</b><br>
+Referans istasyonu (başlangıç noktası), çizimin ölçüm merkez hattına göre nasıl öteleneceğini belirler.
+Ölçüm merkez hattı çizim ölçeğini (çizim metre başına 40 tuval birimi olarak ölçeklenir) ve döndürmeyi tanımlar,
+ancak çizimin merkez hattına göre nasıl öteleneceğini belirsiz bırakır. Bu belirsizlik, çizim tuvalinin
+referans çerçevesinde referans istasyonunun (0,0) noktasında olması belirtilerek giderilir.<br><p>
+
+Referans istasyonu aynı zamanda çizim için ölçüm merkez hattı <b>veri indirgemesini</b> de belirler.
+Çizim açısından merkez hattı, referans istasyonundan başlayarak veriler bağlanabildiği sürece devam ederek
+oluşturulur. Ortaya çıkan merkez hattı, kökü referans istasyonu olan bir ağaç oluşturur. Tuvali daha düzenli
+tutmak için, bir istasyondan sonraki veya önceki (yani referans istasyonu ile söz konusu istasyon arasındaki)
+merkez hattı bölümünün görünümünü gizlemek mümkündür.
+Bu özellik "Çizim istasyonu" iletişim kutusunda açıklanmıştır.<br><p>
+
+Ölçümde "sabit istasyon başlangıcı" [ayar] etkinse, TopoDroid "referans istasyonu" alanını ilk ölçüm istasyonu ile önceden doldurur.
+Aksi takdirde son istasyonu veya ayarlanmışsa etkin istasyonu kullanır.
+Çizim referansı olarak başka bir istasyon istiyorsanız bunu değiştirebilirsiniz.<br><p>
+
+Referans istasyonu ölçüm verilerinde mevcut değilse uygulama bir hata bildirir.
+"Bağlantısız" (dangling) onay kutusu işaretlenerek mevcut olmayan bir istasyonun kullanılması zorlanabilir.<br>
+Bu durumda, referans istasyonu bir ana hata atanana kadar çizimin merkez hattı referansı, yan ölçümleri veya istasyonları olmayacaktır.<br><p>
+
+<b>İzdüşüm</b> onay kutusu işaretlenirse çizim profili izdüşüm kesit olur.
+Bakış yönü, yani izdüşüm azimutu, ölçüm merkez hattını düşey bir eksen etrafında döndürmeye
+olanak tanıyan grafiksel bir iletişim kutusu ile seçilir.<br><p>
+Aksi takdirde çizim profili açılmış kesit olur ve <b>izdüşüm azimutu</b> gösterilmez.<br><p>
+
+<!-- <div style="font-size=90%">
+In <b>landscape</b> mode the magnetic North and the vertical are towards the left side of the screen, in plan and profile views, respectively.
+Likewise, the x-sections have the vertical to the left side.
+</div><br><p> -->
+
+</body>
+</html>

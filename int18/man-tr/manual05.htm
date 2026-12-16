@@ -1,0 +1,85 @@
+<html><body>
+<h3>[5] KALİBRASYON VERİLERİ</h3>
+
+<b>Yalnızca DistoX, DistoX2, DistoXBLE ve Cavway için</b><br><p>
+
+<u>Kalibrasyon Verileri penceresi</u>, kalibrasyon verilerinin listesini görüntüler. Kalibrasyonda hiç veri yoksa, üstteki düğmeler dışında pencere boştur. Her kalibrasyon veri satırı aşağıdaki bilgileri içerir:
+<ul style="margin-top=0">
+<li>dizin: veriyi tanımlayan artan dizin numarası</li>
+<li>grup: verinin ait olduğu grubun numarası</li>
+<li>hata: kalibrasyonla düzeltilmiş yön ile grup ortalama yönü arasındaki fark, derece cinsinden</li>
+<li>herhangi bir kalibrasyon düzeltmesi olmadan ham değerlerden hesaplanan azimut, eğim ve yuvarlanma (roll)</li>
+<li>isteğe bağlı olarak ham kalibrasyon veri değerleri, yani cihaz çerçevesindeki G ve M bileşenleri (ondalık veya onaltılık değerler olarak)</li>
+</ul><br><p>
+
+<h4>Renkler</h4>
+Kalibrasyon verileri, çift ve tek grup numaraları arasında dönüşümlü olarak sarı ve mavi metin rengiyle görüntülenir. Grubu olmayan veriler gridir.<br><p>
+
+Veri değerlerinin arka plan renkleri şunlardır:
+<ul>
+<li>siyah: normal değerler</li>
+<li>mor: eksik veriler (kalibrasyonda kullanılmaz, ancak gruplar için kullanılır)</li>
+<li>kahverengi: doymuş veriler</li>
+<li>gri: silinmiş veriler (yalnızca silinmiş veriler görüntüleniyorsa)</li>
+<li>kırmızı: hatası 1&deg;'den büyük olan veriler</li>
+<li>yeşil: grup ortalama değerinden <i>grup toleransından</i> daha fazla sapan veriler</li>
+</ul><br><p>
+
+<h4>İŞLEMLER</h4>
+<ul style="margin-top=0">
+<li>bir veriye dokunma: kalibrasyon verisi düzenleme iletişim kutusu</li>
+</ul><br><p>
+
+<h4>DÜĞMELER</h4>
+<ul style="margin-top=0">
+<li><img src="btn_toggle.png" width="36" border="1"> DistoX kalibrasyon modunu açıp kapatır. İlk denemede başarısız olabilir (DistoX ve XBLE)</li>
+<li><img src="btn_bluetooth.png" width="36" border="1"> BT'yi sıfırlar veya cihazı uzaktan kontrol eder (DistoX2, XBLE, BRIC ve Cavway)</li>
+<li><img src="btn_download.png" width="36" border="1"> DistoX'ten kalibrasyon verilerini indirir</li>
+<li><img src="btn_numbers.png" width="36" border="1"> verilere <a href="page_groups.htm">grup</a> numaraları atar veya grup numaralarını sıfırlar</li>
+<li><img src="btn_compute.png" width="36" border="1"> <a href="page_calib_coeffs.htm">kalibrasyon katsayılarını</a> hesaplar</li>
+<li><img src="btn_cover.png" width="36" border="1"> kalibrasyon verilerinin <a href="page_calib_distrib.htm">yön dağılımı</a></li>
+<li><img src="btn_read.png" width="36" border="1"> DistoX/Cavway'de depolanan katsayıları okur ve görüntüler</li>
+<li><img src="btn_write.png" width="36" border="1"> kalibrasyon katsayılarını DistoX/Cavway'e yazar. Yalnızca kalibrasyon katsayıları hesaplandıktan sonra etkinleşir. Katsayılar, hesaplama sonucunu gösteren iletişim kutusundan da doğrudan yazılabilir. Veri yön kapsamı %95'in altındaysa veya ortalama hata 0,5&deg;'nin üzerindeyse bir uyarı verilir</li>
+<li><img src="btn_search.png" width="36" border="1"> arama iletişim kutusunu açar</li>
+</ul><br><p>
+
+Şu anda kalibrasyon verileri için yalnızca isteğe bağlı veri indirme etkindir. İndirilen veriler mevcut kalibrasyona eklenir. Bu nedenle birkaç kalibrasyon ölçümü alabilir, verileri indirebilir, memnun olup olmadığınızı kontrol edebilir, memnun değilseniz daha fazla veri alıp indirebilir ve kalibrasyon verilerinizden memnun kalana kadar bu şekilde devam edebilirsiniz. İndirilen veriler "devre dışı bırakılabilir" (grup numarası "0" (sıfır) olarak ayarlanarak;
+devre dışı bırakılan veriler kalibrasyon katsayılarının hesaplanmasında kullanılmaz) veya silinebilir (genellikle veri listesinde gösterilmez).
+Silinmiş veriler grup numarası atamasında ve kalibrasyon hesaplamasında dikkate alınmaz.<br><p>
+
+<h4>Bluetooth</h4>
+Bu düğme TopoDroid Bluetooth bağlantısını sıfırlar.<br>
+Ayrıca kullanıcının cihazı uzaktan kontrol etmesine [A] (uzaktan kontrolü destekliyorsa) olanak tanır: lazeri açma/kapatma ve bir kalibrasyon atışı yapma.
+Cihaz veri bağlantı modu "sürekli" olarak ayarlanmışsa veri anında indirilir.<br>
+Bu durumda, aralarında küçük bir gecikmeyle dört kalibrasyon atışından oluşan bir grup almak (ve indirmek) da mümkündür
+("Lazer duraklaması" ve "Atış duraklaması" ayarlarıyla kontrol edilir).<br><p>
+
+TopoDroid bir kalibrasyon atışı alırken Bluetooth düğmesi devre dışı bırakılır.<br><p>
+
+<h4>Kalibrasyon hesaplaması</h4>
+"Dişli" düğmesi kalibrasyon katsayılarının hesaplanmasını başlatır.<br>
+Hesaplama sona erdiğinde katsayılar iletişim kutusu gösterilir.<br>
+Yeterli veri veya veri grubu yoksa hesaplama yapılmaz ve bir uyarı mesajı görüntülenir.<br>
+Hesaplama bitmeden yineleme sınırına ulaşılırsa kalibrasyon başarısız olur.
+Bu genellikle grup numaraları yanlış ayarlandığında meydana gelir.
+Bu durumda bir mesaj görüntülenir.<br><p>
+
+<h4>Uyarılar</h4>
+<ul style=margin-top=0">
+<li><b>doymuş veriler</b>: anormal manyetik alan değerine sahip veriler. Bunun olası bir nedeni istenmeyen manyetik alanların varlığıdır. Doymuş verilerin arka planı kahverengidir</li>
+<li><b>sıfır veriler</b>: hatalı alınmış kalibrasyon verileri. Veri sıfır değerlerine sahiptir ve grupların hesaplanmasında kullanılsa da varsayılan olarak bir numara atanmaz. Sıfır verilerin arka planı mordur</li>
+</ul><br><p>
+
+<h4>MENÜLER</h4>
+<ul style="margin-top=0">
+<li>Pencereyi <u>Kapat</u></li>
+<li><u>Silinenleri göster/gizle</u>: silinen veriler dahil tüm verilerin görüntülenip görüntülenmeyeceği</li>
+<li><u>Doğrula</u>: bu kalibrasyonun başka bir kalibrasyonla <a href="page_validation.htm">doğrulanması</a></li>
+<li><u>Ayarlar</u>: <u>Kalibrasyon Bilgileri penceresi</u> ile aynı</li>
+<li><u>Yardım</u></li>
+</ul><br><p>
+
+<a href="manual04.htm">&lt; Kalibrasyon Bilgileri penceresi</a> |
+<a href="manual06.htm">Ölçüm Verileri penceresi &gt;</a>
+
+</body></html>

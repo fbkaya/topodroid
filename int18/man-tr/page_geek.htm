@@ -1,0 +1,148 @@
+<html>
+<body>
+
+<h4>ÖZEL AYARLAR</h4>
+
+<div style="font-size=90%">
+<i>İkincil ayarlar</i> TopoDroid'in ileri düzey/özel özellikleri içindir.<br>
+Yalnızca test kullanıcısı (tester) seviyesinde erişilebilirler.<br>
+Ancak etkileri daha düşük bir seviyede (köşeli parantez içinde belirtilen) görülebilir.<br>
+Varsayılan olarak bu seçenekler devre dışıdır.
+<br><p>
+
+<b>Genel ayarlar</b><br>
+<ul>
+<li><i>Tek GERİ (BACK)</i>: GERİ düğmesine tek dokunuşla pencereleri kapatır</li>
+<li><i>Gezinme çubuğu</i>: gezinme çubuğunun gizlenip yukarı kaydırılarak gösterilip gösterilmeyeceği</li>
+<li>Ek <a href="page_tools.htm">paletler</a>: temel mağara araç seti dışındaki diğer setlerden araçlar yüklemek için</li>
+<li><i>Paket günlüğü</i>: ham veri paketleri paket veritabanına kopyalanır</li>
+<li><i>Kroki düzenleme</i>: <u>Ana pencerede</u> kroki düzenleme aracını etkinleştirir</li>
+<!-- li><i>API key</i>: <a href="page_help.htm">Gemini API key</a> [default non-set]</li -->
+</ul>
+<br><p>
+
+<b>Ölçüm verileri ayarları</b><br>
+<ul>
+<li><i>Dalış modu</i>: "dalış modu" verilerini etkinleştirir - mesafe, azimut ve derinlik</li>
+<li><i>Atış değiştirme</i>: indirilen atışlar için düzenlenebilir değerleri etkinleştirir [B]</li>
+<li><i>Son atışlar</i>: mavi renkle vurgulanabilir ve seçici olarak görüntülenebilir</li>
+<li><i>Son veri zaman aşımı</i>: bir atışın artık "son" sayılmayacağı süre</li>
+<li><i>Kesirli uzatma</i>: açılmış kesitteki ana hatlar için</li>
+<li><i>DistoX geri okuma (backsight)</i> verileri için istasyonları değiştir</li>
+<li><i>Düzlem enterpolasyonu</i>: bir dizi yan ölçümün düzleminin yönü ve eğim açısı (dip)</li>
+<li><a href="page_sensors.htm">Sensörler</a> ölçümleri [A]</li>
+<li><i>Poligon kapanması</i>: hata dengeleme yöntemi [E]</li>
+<li><i>Poligon eşiği</i>: seçici poligon dengelemede kullanılan eşik [E]</li>
+<li><i></i>Android pusula</i>/eğimölçer kullanımı [A]</li>
+<li>Uzaktan kumanda atış <i>zamanlayıcısı</i> [E]</li>
+<li>Uzaktan kumanda zamanlayıcı <i>ses seviyesi</i> [E]</li>
+<li><i>Hatalı (Blunder)</i> ana hat atışı [T]</li>
+<li><i>Yan ölçüm istasyonu yeniden atama</i></li>
+<li><i>Yan ölçüm grup yeniden adlandırma</i></li>
+</ul>
+<br><p>
+
+<b>Yan ölçüm verileri ayarları</b><br>
+<ul>
+<li><i>Yan ölçüm sınıfları</i>: yan ölçümlerin sınıflara ayrılması (H, V, X ve normal)</li>
+<li>Yan ölçüm <i>renklendirme</i></li>
+<!-- <li>Display splays <i>as dot</i> at the endpoint [T]</li> -->
+<li>Plan görünümünde yan ölçümlerin maksimum <i>eğimi</i> [80&deg;] [A]</li>
+<li><i>Yan ölçüm kesikli çizgi modu</i>: yok, eğime göre, azimuta göre, görünüme göre. [yok]</li>
+<li><i>Yan ölçüm kesikli çizgi eğim eşiği</i>: bu eşiğin üzerindeki eğime sahip yan ölçümler kesikli çizilir. Bu, eğime göre kesikli çizimde veya plan görünümünde görünüme göre kesikli çizimde geçerlidir. Ayrıca izdüşüm kesitte, görünüme göre kesikli çizimde izdüşüm yönüyle bu eşiğin altında açı yapan yan ölçümleri kesikli çizmek için de geçerlidir [50&deg;]</li>
+<li><i>Yan ölçüm kesikli çizgi azimut eşiği</i>: azimutu bu eşikten fazla sapan yan ölçümler kesikli çizilir. Bu, azimuta göre kesikli çizimde veya açılmış kesitte görünüme göre kesikli çizimde geçerlidir [60&deg;]</li>
+<li><i>Yan ölçüm kesikli çizgi açı eşiği</i>: enine kesitlerde bu eşikten büyük açı yapan yan ölçümler kesikli çizilir [60&deg;]</li>
+<li><i>Yan ölçüm kesikli çizgi rengi</i></li>
+<li><i>Yan ölçüm nokta rengi</i></li>
+<li><i>En son yan ölçüm rengi</i></li>
+</ul>
+<br><p>
+
+
+<b>Kroki çizim ayarları</b><br>
+<ul>
+<li>Kroki <i>kaydırma ve ölçekleme</i></li>
+<li>Kroki <i>bölme/birleştirme</i> (böl, kopyala, dış hatlar, birleştir)</li>
+<li><i>Kalem (Stylus) boyutu</i> [pxl, 0: yoksay]: kalemle çizerken parmak dokunuşunu filtreler [T]</li>
+<li>Döngüsel listede tutulan kroki <i>yedeklerinin</i> sayısı [5] [A]</li>
+<li>İki yedek arasındaki <i>minimum aralık</i> [60 sn] [A]</li>
+<!-- <li>Automatic inclusion of x-sections in exports [yes]</li> -->
+<li>Krokilerde turuncu renkle gösterilen <i>kayıtlı istasyonlar</i></li>
+<li><i>Yalnızca ana hat yenileme</i>: merkez hattını yalnızca bir ana hat indirildiğinde yeniden hesaplar (ve yeniden çizer) (sürekli veri indirme modunda) [hayır] [T]</li>
+<li><i>Afin dönüşüm</i>: kroki afin dönüşümünü etkinleştirir</li>
+<li><i>Tuval katmanları</i>: yok, öğeye göre, türe göre [yok]</li>
+<li><a href="page_graph_paper_scale.htm">Milimetrik kağıt ölçeği</a> ayarı [0]</li>
+<li><a href="manual11.htm">Eğik enine kesitler</a>: kesit görünümlerinde eğik enine kesitlere izin verilip verilmeyeceği [hayır]</li>
+<li><a href="page_projection.htm">Eğik izdüşüm kesitler</a>: izdüşüm açısının izdüşüm düzlemi normaline göre maksimum değeri.
+80&deg;'nin üzerinde olamaz. 10&deg;'nin altındaysa izdüşüm normaldir. [0]</li>
+<li><i>Çizgi uçlarını kes</i>: <i>Yalnızca kalemle çizim</i> sıfırdan büyük bir değere ayarlandığında uçlardan atılacak çizgi noktası sayısı.</li>
+</ul>
+<br><p>
+
+<i>Yalnızca ana hat</i> yenileme, <i>isteğe bağlı</i> veri indirme modunu etkilemez.
+Ayrıca test kullanıcısı seviyesinde kullanılmaz, çünkü bu seviyede deneysel bir artımlı yenileme mevcuttur.<br><p>
+
+<i>Eğik enine kesitler</i> etkinleştirilirse, kesit görünümlerindeki enine kesit düzlemi bir eğime sahip olabilir.
+Yalnızca 10&deg;'nin katı olan eğimler kullanılır.
+<i>Eğik enine kesitler</i> etkin değilse, <i>HThreshold</i> değerinden fazla açıyla çizilen kesit çizgileri düşey enine kesit, aksi takdirde yatay enine kesit olur.<br><p>
+
+<b>Çizgi ayarları</b><br>
+<ul>
+<li>Çizgileri düzleştirirken minimum <i>köşe açısı</i> (çizgi öğesi düzenleme iletişim kutusunun dördüncü düğmesi) [45&deg;]</li>
+<li>Kübik Bezier parçaları için <i>enterpolasyon doğruluğu</i> [1.0]</li>
+<li>Kübik Bezier parçaları için <i>köşe eşiği</i> [20.0]</li>
+<li>Nokta ayıklama (weeding) için maksimum <i>nokta/parça mesafesi</i> [0.5 m]</li>
+<li>Ayıklama için maksimum <i>parça uzunluğu</i> [2.0 m]</li>
+<li><i>Ayıklama parça tamponu</i>: bir çizgi parçası etrafındaki tampon [10 pxl]</li>
+<li><i>Çizgi/Alan yapıştırma (snap)</i> işlemleri</li>
+<li><i>Parçayı yumuşatma/düzleştirme</i> işlemleri</li>
+<li>Tüm çizgiyi <i>"kayalık" (rocky)</i> yapma işlemi [hayır]</li>
+<li><i>Çoklu yol (Multi-path)</i> işlemleri: yol çoklu seçimi bir nokta işlemi menüsüyle başlatılır.
+Çoklu yol işlemleri şunlardır: sil, seyrelt, birleştir, pafta taşı. "Bitir" hiçbir şey yapmadan çoklu seçimi sonlandırır.</li>
+<!-- li><i>Composite actions</i></li -->
+</ul>
+<br><p>
+
+<!-- <b>Auto wall settings</b><br>
+<ul>
+<li><i>Auto-wall type</i> (none, convex, Delaunay) [none]</li>
+<li><i>Maximum clino</i> for plan-view splays [70&deg;]</li>
+<li><i>Minimum clino</i> for profile-view splays [45&deg;]</li>
+<li><i>Maximum separation</i> of wall points along the shot [0.1]</li>
+<li><i>Maximum concavity</i> [0.1]</li>
+<li><i>Distance</i> between points in the wall-line [1.0]</li>
+</ul>
+<br><p> -->
+
+<b>Cihaz ayarları</b><br>
+<ul>
+<li><i>Bağlantı gecikmesi</i>: cihaza bağlanmayı denemeden önceki gecikme [1/10 sn] [0, gecikme yok] [B]</li>
+<li><i>İkinci cihaz</i>: iki cihazla çalışmanın etkinleştirilip etkinleştirilmeyeceği (yalnızca DistoX) [T]</li>
+<li><i>Veri duraklaması</i>: her verinin indirilmesinden sonraki bekleme süresi [250 ms] [A]</li>
+<li><i>Hazır veri</i>: verinin hazır olması için bekleme süresi [500 ms] [A]</li>
+<li>Uzaktan <i>Lazer açma komutundan</i> sonraki duraklama [1500 ms] [A]</li>
+<li>Uzaktan <i>atış komutundan</i> sonraki duraklama [2000 ms] [A]</li>
+<li><i>Yazılım (Firmware)</i> tutarlılık denetimi [evet] [A]</li>
+<li><i>BRIC modu</i>: yalnızca birincil veriler, tüm veriler veya dizin hariç tüm veriler.
+Tüm veriler seçeneğinde TopoDroid atış dizini olarak <i>BRIC</i>'ten gelen değeri kullanır. [tümü] [T]</li>
+<li><i>BRIC sıfır verileri</i>: sıfır atışların kaydedilip kaydedilmeyeceği [hayır] [N]</li>
+<li><i>BRIC dizini</i>: <i>BRIC</i> atış dizininin atış kimliği (ID) olarak kullanılıp kullanılmayacağı [hayır]. Bir atışın tüm bilgilerinin indirilmesini gerektirir.</li>
+<li><i>SAP5 bit-16 hatası</i>: geçici çözüm [T]</li>
+</ul>
+<br>
+Not: Uzaktan "Lazer aç" ve "Atış" komutlarından sonraki gecikmeler çok kısa olursa komutlar başarısız olabilir.
+<br><p>
+ 
+<b>İçe/Dışa Aktarma ayarları</b><br>
+<ul>
+<li>Zip arşivine <i>araç dosyalarını</i> dahil et</li>
+<li>İçe aktarmada ölçüm <i>veri modu</i> (normal, dalış) [normal]</li>
+<li>csx'i <i>cSurvey-transfer</i> biçiminde dışa aktar (cSurvey 1.20 gerektirir)</li>
+<li><i>İstasyonlar</i>: th2 dosyalarına istasyonları otomatik olarak ekle</li>
+<li><i>LRUD yan ölçüm sayısı</i>: LRUD için kullanılan yan ölçüm sayısı</li>
+</ul>
+<br><p>
+</div>
+
+</body>
+</html>

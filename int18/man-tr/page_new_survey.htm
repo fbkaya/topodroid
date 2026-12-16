@@ -1,0 +1,75 @@
+<html><body>
+
+<h4>YENİ ÖLÇÜM</h4>
+
+Bu iletişim kutusu <u>Ana pencere</u>deki <i>Ekle</i> düğmesinden açılır.<br><p>
+
+Yeni ölçüm için bilgiler:
+<ul>
+<li><i>ad</i></li>
+<li><i>tarih</i></li>
+<li><i>ekip</i></li>
+<li><i>başlangıç istasyonu</i></li>
+<li>manyetik <i>sapma</i> (declination)</li>
+<li>ölçüm <i>açıklaması</i></li>
+<!-- li>at-station <i>x-sections</i>, shared or private</li -->
+<li>dalış <i>veri modu</i> [T]</li>
+</ul>
+<br><p>
+
+<i>Ad</i> zorunludur.
+Ölçüm adları <u>Ana pencere</u>de ölçümleri listelemek için kullanılır ve TopoDroid ölçümleri adlarına göre ayırt eder
+(veritabanında her ölçümün benzersiz bir sayısal kimliği olmasına rağmen).<br>
+Ad veritabanında benzersiz olmalıdır. Dosya sistemi büyük/küçük harfe duyarsız olduğundan yalnızca büyük/küçük harf farkı olan adlar
+farklı sayılmaz. Yeni ölçüm adı, büyük/küçük harf farkı dışında mevcut bir ölçümün adıyla çakışırsa TopoDroid bir uyarı verir.<br><p>
+
+<b>UYARI</b>.
+Kroki adı şu özel karakterleri içeremez: '/', ':', '&lt;', '&gt;', '*', '\', '?', '|', '"'.<br>
+Ölçüm adı boşluk içeremez. Boşluklar '_' (alt çizgi) ile değiştirilir.
+<br><p>
+
+
+<i>Tarih</i> "yyyy.aa.gg" formatında yazılır. Örneğin 6 Ocak 2015 "2015.01.06" olarak yazılır. Varsayılan olarak bugünün tarihine ayarlıdır.<br><p>
+
+<i>Ekip</i>, haritacıların adlarını içeren düz bir metin olabilir ya da daha iyi <i>Therion</i>/<i>Survex</i> dışa aktarımı için adlar
+virgül veya noktalı virgülle ayrılabilir. Ayrılmış ekip adlarını girmek için bir <a href="page_team.htm">iletişim kutusu</a> kullanmak da mümkündür.<br>
+"Ekip adları" ayarı, ekip alanının nasıl girileceğini ve dışa aktarımlarda nasıl işleneceğini belirler.<br>
+<i>Ekip</i> alanı doldurulmalıdır, aksi takdirde kaydederken iletişim kutusu uyarı verir.
+"Kaydet" düğmesine ikinci kez basılarak ekip alanının boş kalması zorlanabilir.<br><p>
+
+<i>Açıklama</i> boştur. Boş bırakılmasında bir sakınca yoktur, ancak ölçümün bir açıklamasını yazmak için zaman ayırmak iyi bir alışkanlıktır.<br><p>
+
+<i>Manyetik sapma</i> varsayılan olarak "ayarlanmamış"tır. Biliyorsanız buraya girebilirsiniz; bilmiyorsanız GNSS ile sabit bir noktanın (örneğin mağara girişinin) koordinatlarını bulduktan sonra internetten bakabilirsiniz [A].
+Manyetik sapma ondalık derece cinsinden girilmelidir.
+Kabul edilen değer aralığı [-360&deg;, 360&deg;] şeklindedir.
+Bu aralığın dışındaki herhangi bir değer "ayarlanmamış" olarak kabul edilir.<br><p>
+
+<!--
+At-station <i>x-sections</i> can be either shared among the survey sketches, or private to each sketch.
+This choice must be made when the survey is created and cannot be modified later because
+it affects the existing sketches.<br><p>
+-->
+
+<b>Düğmeler</b><br>
+<i>Kaydet</i>: yeni ölçüm adı veritabanına eklenir.<br>
+<i>Aç</i>: kaydeder ve hemen <i>Atış listesi</i> penceresini başlatır.<br><p>
+
+<b>Dalış veri modu</b> [T/G]<br>
+Dalış veri modu deneysel bir özelliktir.
+Veriler yalnızca elle ve şu formatta girilebilir:
+<ul>
+<li>BAŞLANGIÇ (FROM) istasyonu</li>
+<li>BİTİŞ (TO) istasyonu</li>
+<li>BAŞLANGIÇ istasyonundaki derinlik</li>
+<li>BAŞLANGIÇ-BİTİŞ yönünün azimutu</li>
+<li>BAŞLANGIÇ ve BİTİŞ istasyonu arasındaki mesafe</li>
+<li>BAŞLANGIÇ istasyonundaki LRUD (isteğe bağlı)</li>
+</ul>
+<br><p>
+
+"Dalış" veri modunda geri atış verileri desteklenmez.
+<br><p>
+
+
+
+</body></html>

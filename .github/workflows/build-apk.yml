@@ -2,7 +2,7 @@ name: Build TopoDroid Turkish APK
 
 on:
   push:
-    branches: [ master, main ]
+    branches: [ master, main, turkish-manual ]
   pull_request:
     branches: [ master, main ]
   workflow_dispatch:
@@ -18,9 +18,15 @@ jobs:
       - name: Validate Turkish localization
         run: python3 utils/check_tr.py
 
-      - name: Link Turkish resources and package symbols
+      - name: Link Turkish resources, manual, and package symbols
         run: |
           ln -sfn ../int18/values-tr res/values-tr
+          if [ -d int18/man-tr ]; then
+            cp int18/man-tr/*.htm assets/man/
+            mkdir -p build/manual/man
+            cp int18/man-tr/*.htm build/manual/man/
+            (cd build/manual && zip -q -r ../man-tr.zip man)
+          fi
           for dir in symbols_anthro symbols_archeo symbols_bio symbols_extra symbols_geo symbols_karst symbols_mine symbols_paleo symbols_speleo; do
             rm -f "res/raw/${dir}.zip"
             (cd symbols-git && zip -q -r "../res/raw/${dir}.zip" "${dir}")
@@ -121,3 +127,11 @@ jobs:
           name: TopoDroid-Turkish-debug-apk
           path: build/outputs/apk/debug/*.apk
           if-no-files-found: error
+
+      - name: Upload Turkish Manual ZIP artifact
+        if: hashFiles('int18/man-tr/*.htm') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: TopoDroid-Turkish-manual-zip
+          path: build/man-tr.zip
+          if-no-files-found: ignore

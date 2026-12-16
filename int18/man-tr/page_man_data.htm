@@ -1,0 +1,66 @@
+<html><body>
+
+<h4>ELLE VERİ GİRİŞİ</h4>
+
+Bluetooth cihazınız yoksa atış verilerini yine de elle girebilirsiniz.
+<i>Ekle</i> düğmesi atış verisi girişi için iletişim kutusunu açar.
+İstasyon adlarını ve atış verilerini (uzunluk, azimut ve eğim) girmelisiniz.
+<!-- The <i>reverse</i> button swaps the stations, ie, reverse the shot. -->
+<br><p>
+
+Yalnızca ters (geri) alanlar doldurulursa (ileri alanlar boş bırakılırsa)
+atış, ters verilerle kaydedilir.<br><p>
+
+Yan ölçüm (splay) atışı eklemek için HEDEF (TO) istasyonuna "." (nokta) veya "-" (tire) girin.
+Bir yan ölçüm atışına LRUD eklenebilir; böylece ek yan ölçüm atışları oluşturulur.
+Bu durumda LRUD değerleri KAYNAK (FROM) istasyonuna göre değerlendirilir.<br><p>
+
+Bir ana hat atışı düzenlenirken aynı istasyonlar arasındaki başka bir ana hattan uzunluk olarak dörtte birden fazla veya açı olarak 15&deg;'den fazla farklılık gösterirse uyarı verilir.<br><p>
+
+Düğmeler:
+<ul>
+<li><b>Kaydet</b> atışı ölçüme ekler ve iletişim kutusunun bir sonraki atışın girişine hazır olması için
+istasyon adlarını artırarak günceller</li>
+<li><b>Tamam</b> atışı ölçüme ekler ve iletişim kutusunu kapatır.</li>
+</ul><br><p>
+
+<b>İstasyon adları</b><br>
+Bir istasyon adı '/', '*', ':' karakterlerini içeriyorsa bunlar sırasıyla '-', '+' ve '-' ile değiştirilir.
+Birden fazla boşluk '_' ile değiştirilir. Ters eğik çizgiler kaldırılır.<br>
+HEDEF (TO) istasyon adı "." veya "-" ise boş ad ile değiştirilir.<br><p>
+
+<b>Yön için Android kullanımı</b><br>
+Azimut ve eğim Android sensörleri kullanılarak ayarlanabilir [G]:<br>
+<img src="btn_compass.png" width="36" border="1" > referans ekseni cihazın uzun kenarının yönüdür.
+Bir zamanlayıcı (varsayılan 10 sn), ölçüm yapmadan önce cihazı yönlendirmenize olanak tanır.<br>
+<img src="btn_photo.png" width="36" border="1" > referans ekseni ekrana dik (içeri doğru) yöndür:
+ekranda HEDEF (TO) istasyonuna bakın ve istasyon artı işaretinin ortasındayken
+zamanlayıcıyı başlatın.<br>
+Sensör doğruluğu düşükse veya sensör hatası varsa bir uyarı gösterilir.<br><p>
+
+<b>LRUD</b><br>
+LRUD değerleri belirtilirse karşılık gelen yan ölçüm (splay) atışları da eklenir.
+Ayrıca bunların KAYNAK (FROM) istasyonuna (varsayılan) mı yoksa HEDEF (TO) istasyonuna mı ait olacağını seçebilirsiniz.<br><p>
+
+Atış eğimi <i>Ana hat WENS eşiği</i> ayarından küçükse LRUD değerleri düşey bir düzlemdedir:
+U (Yukarı) yukarı doğru, D (Aşağı) aşağı doğru, L (Sol) atışın soluna doğru yatay (yani azimutu atış azimutu eksi 90&deg;)
+ve R (Sağ) atışın sağına doğru yataydır.<br><p>
+
+Atış eğimi <i>Ana hat WENS eşiği</i> ayarından büyükse LRUD değerleri yatay bir düzlemdedir:
+L batı, R doğu, U kuzey ve D güneydir.<br><p>
+
+<b>Birimler</b><br>
+Veriler geçerli birimlerle girilmelidir.
+Örneğin uzunluk birimi "fit" ise mesafeler "fit" cinsinden girilmelidir.<br><p>
+
+<div style="font-size=90%">
+<b>Dalış modu</b> [T/G]<br>
+Dalış modunda atış verileri derinlik, azimut ve mesafedir.
+Azimutun, derecelendirmesi saat yönünde artan normal bir pusula ile alındığı varsayılır.
+Girilen azimut değerleri mağaracılık (jeoloji) pusulasıyla alınmış gibi dönüştürülür.
+Örneğin 340&deg; girişi 20&deg;'ye dönüştürülür.<br><p>
+
+Dalış modu ikincil bir ayar üzerinden etkinleştirilir.<br><p>
+</div><br><p>
+
+</body></html>

@@ -1,0 +1,53 @@
+<html><body>
+
+<h4>Yardımcı uygulamalar</h4>
+
+TopoDroid ile çalışırken bazı tamamlayıcı ve yardımcı uygulamaları faydalı bulabilirsiniz:
+<ul>
+<li><i>Proj4</i>, boylam-enlem değerlerini diğer koordinat sistemlerine dönüştürmek için TopoDroid tarafından kullanılan (çok basit) bir koordinat dönüştürücü uygulamasıdır</li>
+<li>Bir <i>GNSS uygulaması</i>. Nokta koordinatlarını almak ve koordinatları TopoDroid'e içe aktarmak için kullanabilirsiniz.</li>
+<li><i>CrowdMag</i>, NOAA Ulusal Jeofizik Veri Merkezi tarafından geliştirilen ve Dünya'nın manyetik alanının mevcut durumu hakkında bilgi almak için faydalı bir uygulamadır.</li>
+<li>fotoğraf çekmek için bir uygulama (genellikle bir <i>Kamera</i> uygulaması bulunur)</li>
+<li>dosyaları incelemek ve yedek kopyalar oluşturmak için <i>MiXplorer</i> gibi iyi bir Dosya Yöneticisi</li>
+<li><i>SQLiteViewer</i> (veya başka bir SQLite yönetici uygulaması), TopoDroid veritabanlarını incelemek için yardımcı olabilir.
+Riski kendisine ait olmak üzere veritabanındaki kayıtlar da değiştirilebilir.</li>
+</ul><br><p>
+
+<b>GNSS uygulamaları</b><br>
+<ul>
+<li><i>GPSTest</i>, "temel GNSS uygulaması" olarak kabul edilir.
+TopoDroid koordinatları bir <i>GPSTest</i> günlük dosyasından okur.
+Koordinatlar panoya da kopyalanabilir ve TopoDroid coğrafi nokta ekleme iletişim kutusuna yapıştırılabilir.</li>
+<li><i>GPX Recorder</i> ve <i>GPS Position</i>: TopoDroid kaydedilmiş izleri (sırasıyla gpx ve csv dosyaları) okur ve son noktanın koordinatlarını kullanır.</li>
+<li><i>GPS Point</i>: TopoDroid, (düz metin) nokta dosyasına dışa aktarılan koordinatları okur.</li>
+<li><i>MobileTopographer</i>: TopoDroid, koordinatları <i>MobileTopographer</i> nokta listesindeki nokta dosyasından okur.
+Ne yazık ki bu uygulama artık ücretsiz değildir.</li>
+</ul><br><p>
+
+Ek olarak, ölçümlerinizi nasıl işlediğinize bağlı olarak şunları yüklemek isteyebilirsiniz:
+<ul>
+<li>bir görüntü görüntüleyici/düzenleyici (genellikle önceden yüklenmiş bir uygulama vardır)</li>
+<li>bir DXF görüntüleyici/düzenleyici</li>
+<li>bir elektronik tablo görüntüleyici/düzenleyici</li>
+<li>bir SVG görüntüleyici</li>
+<li>bir ZIP arşivleyici</li>
+<li><i>GoogleEarth</i></li>
+<li>bir iz dosyası görüntüleyici</li>
+<!-- li><i>AndroWish</i> if you really want to use <i>xtherion</i> on Android (but it will not execute Therion) </li -->
+</ul><br><p>
+
+
+<b>Proj4</b><br>
+TopoDroid, nokta koordinatlarını WGS-84 coğrafi boylam-enlem referans sisteminde saklar.
+Yükseklikler hem elipsoide hem de geoide göre saklanır.<br><p>
+
+Proj4 uygulaması, TopoDroid tarafından WGS-84 ile diğer koordinat sistemleri arasında koordinat dönüştürmek için iki şekilde kullanılır:
+<ul>
+<li>bir noktanın koordinatlarını boylam-enlemden (WGS-84) başka bir koordinat referans sistemine <a href="page_fixed.htm">dönüştürmek</a> için.</li>
+<li>bir noktanın koordinatlarını farklı bir koordinat sisteminde <a href="page_fixed_add.htm">girmek</a> için.</li>
+</ul><br><p>
+
+Koordinat referans sistemleri için proj söz dizimi spatialreference.org adresinde bulunabilir.
+<br><p>
+
+</body></html>

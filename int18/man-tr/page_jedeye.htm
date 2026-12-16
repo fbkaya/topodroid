@@ -1,0 +1,56 @@
+<html><body>
+<h4>JedEye</h4>
+
+<i>JedEye</i>, kuru mağara ölçümleri için tasarlanmış Arduino tabanlı bir el
+cihazıdır. Azimut (pusula), eğim, yatış (roll) ve doğrudan mesafe (lidar)
+ölçer. Kapsamlı kullanım kılavuzu şu adreste yayınlanmıştır:
+<a href="https://sebkister.github.io/JedEye-Documentation/">https://sebkister.github.io/JedEye-Documentation/</a>.
+<br><p>
+
+Cihaz, <i>Next</i> (menü imlecini hareket ettir) ve <i>Select</i> (etkinleştir)
+etiketli iki cihaz içi düğme ile kontrol edilir ve USB-C üzerinden şarj
+edilir.<br><p>
+
+<b>Bluetooth eşleştirme</b><br>
+<i>JedEye</i> yalnızca Bluetooth Low Energy kullanır; PIN tabanlı eşleştirme
+yoktur. TopoDroid'in cihazı görebilmesi için, cihaz içi menüden cihazı
+<i>Distance Meter</i> (Mesafe Ölçer) ekranına geçirin. Ardından
+<i>JedEye_&lt;serial&gt;</i> adıyla yayın yapmaya başlar.<br><p>
+
+TopoDroid'de <i>Cihaz</i> ekranını açın ve menüden <i>BT Tara</i> seçeneğini
+çalıştırın. <i>JedEye</i> listede görünür; eklemek için üzerine dokunun.
+Eşleştirme yalnızca bir kez yapılmalıdır; cihaz tekrar <i>Distance Meter</i>
+ekranına döndüğünde sonraki bağlantılar otomatik olarak kurulur.
+<br><p>
+
+<b>Atış alma</b><br>
+<i>Distance Meter</i> ekranında OLED, geçerli lidar mesafesini ve geçerli
+yön ile eğim değerlerini gerçek zamanlı olarak gösterir. Sağ alt köşedeki küçük
+bir Bluetooth simgesi, BLE yayınının etkin olduğunu belirtir.<br><p>
+
+Cihazda bir ölçüm almak için hedefe doğrultun ve <i>Next</i> / <i>Select</i>
+düğmeleriyle <i>Measure</i> komutunu çalıştırın. Yakalanan değerler tek bir atış
+olarak TopoDroid'e aktarılır. TopoDroid'in atış penceresi açıksa, yeni atış
+listede hemen görünür ve diğer herhangi bir ana hat atışı gibi otomatik olarak
+istasyon adı atanır.
+<br><p>
+
+TopoDroid ayrıca <i>JedEye</i> cihazını uzaktan da kontrol edebilir. Bağlıyken,
+atış penceresindeki Bluetooth düğmesine dokunmak <i>lazer açık</i>,
+<i>lazer kapalı</i>, <i>atış</i> ve <i>cihazı kapat</i> seçeneklerini içeren bir
+açılır pencere açar. <i>Atış</i>, cihaza dokunmadan <i>JedEye</i>'ın ölçüm alıp
+göndermesini sağlar; cihaz bir üçayak üzerine monte edildiğinde veya ulaşılması
+zor bir yerdeyken oldukça kullanışlıdır.<br><p>
+
+<b>Bağlantı modu</b><br>
+<i>JedEye</i> her zaman <i>sürekli</i> (continuous) modda bağlıdır. Her ölçüm
+alındığı anda TopoDroid'e aktarılır. Cihaz bağlı değilken alınan atışlar
+tamponlanmaz veya daha sonra yeniden <i>iletilmez</i>; <i>JedEye</i> en iyi,
+Android cihazına tüm oturum boyunca bağlı kalabileceği durumlarda kullanılır.<br><p>
+
+<b>Pil</b><br>
+<i>JedEye</i> dahili bir pille çalışır ve USB-C üzerinden şarj olur.
+Mevcut pil seviyesi cihazın <i>Info</i> ekranında ve ana ekranda küçük bir
+simge olarak gösterilir.<br><p>
+
+</body></html>

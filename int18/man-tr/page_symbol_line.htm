@@ -1,0 +1,57 @@
+<html><body>
+<h4>ÇİZGİ ARAÇLARI</h4>
+
+"Çizgi" araçları metin dosyalarında tanımlanır.<br><p>
+
+Üç çizgi aracı ("user", "section" ve "wall") programda yerleşik olarak bulunur.
+Diğerleri TopoDroid'in özel <i>line</i> klasöründen yüklenir.
+Bu dizin, dağıtım apk dosyasında paketlenmiş çizgi araçlarıyla doldurulur.
+İhtiyacınız olmayan araçları silebilir, değiştirmek istediklerinizi düzenleyebilir ve
+apk içinde sağlanmayan yenilerini ekleyebilirsiniz.<br><p>
+
+Çizgi aracı dosyası, çizim aracının özelliklerini belirten satırlar içerir:
+<ul>
+<li>"symbol line" satırı [zorunlu]</li>
+<li>"name NAME": burada NAME çizginin varsayılan adıdır [zorunlu]</li>
+<li>çevrilmiş adlar, ör. "name-es ..." [isteğe bağlı]</li>
+<li>"th_name NAME": burada NAME <i>Therion</i> adıdır. Dosya adı, olası "u" ön eki olmadan <i>Therion</i> adıyla aynı olmalıdır [zorunlu]</li>
+<lI>"group GROUP": bu çizginin ait olduğu grubu belirtir [isteğe bağlı, varsayılan grup yok]</li>
+<li>"color rgb alpha" (onaltılık biçimde rgb ve alpha; örneğin '0x00ff00' yeşil, '0xff' tamamen opaktır) [rgb zorunlu, alpha isteğe bağlı; belirtilmezse 0xff alınır]</li>
+<li>"clippable mode": çizginin dış hatta nasıl kırpılacağı: uçta ("yes"), her iki uçta ("both") [isteğe bağlı, varsayılan kırpılamaz]</li>
+<li>"width SIZE": <i>çizgi genişliği</i> ayarı birimlerinde çizgi genişliği [isteğe bağlı, varsayılan 1]</li>
+<li>"dash PATTERN": örnek "15 5" [isteğe bağlı kesikli çizgi deseni]</li>
+<li>"style STYLE": burada STYLE 'straight' veya 'xN' olabilir [isteğe bağlı]</li>
+<li>"effect": çizgi yol efektini başlatır, ardından yol komutları gelir ve şu satırla kapatılır:</li>
+<li>"endeffect"</li>
+<li>"roundtrip VALUE" [isteğe bağlı, SVG-roundtrip için VALUE 1 (walls_shp), 2 (walls_sym), 3 (detail_shp), 4 (detail_sym) olabilir - varsayılan 3]</li>
+<li>"level" view_flag [isteğe bağlı, yoksa 1]</li>
+<li>"endsymbol"</li>
+</ul>
+
+<b>Ad (Name)</b><br>
+Adların nasıl belirtileceği konusunda <a href="page_symbol_point.htm">Nokta Aracı</a> sayfasına bakın.
+<br><p>
+
+<b>Grup (Group)</b><br>
+Bu öznitelik, eksik bir sembolü grup sembolüyle değiştirmek için kullanılır.<br><p>
+
+<b>Kesikli çizgi (Dash)</b><br>
+"dash" yönergesi, çizginin kesikli bir şemayla çizileceğini belirtir.
+Örneğin "dash 15 5", çizginin 5 birimlik boşluklarla ayrılmış 15 birimlik parçalar halinde çizileceği anlamına gelir.
+<br><p>
+
+<b>Stil (Style)</b><br>
+"style" yönergesi, seyrek noktalar kullanarak çizgi çizmek için kullanılır.<br>
+"style x3", çizginin her üç noktadan biri kullanılarak çizileceği anlamına gelir. Bunun etkisi çizginin daha az "kıvrımlı" olmasıdır.<br>
+Düz parçalar istiyorsanız "style straight" kullanın.
+<br><p>
+
+<b>Efekt yolu (Effect path)</b><br>
+Bu seçenek, karmaşık stile sahip çizgileri tanımlamak için kullanılır.<br><p>
+
+<b>Tuval görünümleri</b> (katmanlar)<br>
+"level" özniteliği, bu çizgi öğeleri için etkinleştirilen görünümlerin bayrak değerine sahiptir.<br>
+Bayrak değeri; 1 (temel), 2 (taban), 4 (dolgular), 8 (tavan) ve 16 (kalıntılar/yapılar) sayılarının toplamıdır.
+<br><p>
+
+</body></html>

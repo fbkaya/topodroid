@@ -1,0 +1,53 @@
+<html><body>
+
+<h4>UZATMA REFERANSI</h4>
+
+Bu iletişim kutusu, <u>Ölçüm Verileri penceresindeki</u> veya <u>Çizim penceresindeki</u> <u>Azimut</u> düğmesinden açılır.<br><p>
+
+Uzatma referansı, merkez hattı ana hatlarına kesit "uzatma" (extend) yönünü atamak için kullanılır.<br>
+"Uzatma" yönü yan ölçümler (splay) için otomatik olarak ayarlanmaz.<br><p>
+
+<i>Azimut</i> düğmesi, ya geçerli uzatma referansı yönüne yönlendirilmiş bir daire içinde uzun bir ok ya da sola veya sağa bakan kısa bir ok (sabit "uzatma" için) gösterir.<br>
+Kesit "uzatma" yönü "uzatma referansı" kullanılarak hesaplandığında, referanstan 90&deg;'den az farklılık gösteriyorsa sağa ayarlanır. Aksi takdirde sola ayarlanır.
+<br><p>
+
+<i>Manuel uzatma referansı</i> ayarı etkinleştirildiğinde, <i>Azimut</i> düğmesinin yalnızca iki durumu vardır: SOL veya SAĞ.
+Düğmeye dokunmak ikisi arasında geçiş yapar. Yeni atışların uzatma yönü düğmenin durumuna göre ayarlanır.<br><p>
+
+Bu iletişim kutusunda şunlar bulunur:
+<ul>
+<li>"uzatma referansı" <b>azimutu</b></li>
+<li>değerini -180 ile 180&deg; arasında değiştirmek için kaydırıcı</li>
+<li>azimut sayısal değerini 0 ile 360 arasında girmek için <b>metin alanı</b></li>
+<li><b>pusula</b>: Android manyetik sensörlerini kullanarak (uzun kenarın yönünü kullanarak) değeri ayarlar</li>
+<li><b>sol</b>: "uzatma" yönünü SOL (-1) olarak zorlar</li>
+<li><b>sağ</b>: "uzatma" yönünü SAĞ (+1) olarak zorlar</li>
+<li><b>tamam</b>: "uzatma" için azimutu kullanır</li>
+</ul>
+<br><p>
+
+<b>Kroki uzatma referansı modu</b><br>
+Uzatma referansı azimutu bir krokinin plan görünümünde de değiştirilebilir [E].
+<i>Azimut</i> düğmesine uzun dokunmak pencereyi "uzatma referansı" moduna geçirir. Bu modda parmağı ekranda kaydırmak referans azimutunu döndürür (tuval kaydırılmaz).
+Bu moddan çıkmak için parmağınızı ekrandan kaldırın.<br><p>
+
+<b>Ana hat uzatması</b><br>
+Yeni bir atış indirildiğinde TopoDroid onun "uzatma" yönünü otomatik olarak ayarlar.
+Bu, atış iletişim kutusunda "uzatma" yönü "ayarlanmamış" bırakılırsa manuel olarak girilen atışlar için de geçerlidir.
+Varsayılan olarak "uzatma", atışın referans azimutuyla yaptığı açıya bağlı olarak SOL, SAĞ veya DÜŞEY (VERT) olur.<br>
+Açı, 90&deg; eksi <i>uzatma düşey eşiği</i> değerinden küçükse ana hat SAĞA uzatılır.
+90&deg; artı <i>uzatma düşey eşiği</i> değerinden büyükse ana hat SOLA uzatılır.
+Aksi takdirde DÜŞEY (VERT) uzatılır.<br><p>
+
+<i>Uzatma Referansı</i> iletişim kutusu, referans azimutunu saat yönünde veya saat yönünün tersine döndürerek değiştirmeye olanak tanır.
+Alternatif olarak, referans azimutu Android pusula sensörleri kullanılarak ayarlanabilir.
+Sensör doğruluğu düşükse veya sensör arızası varsa bir uyarı gösterilir.
+<br><p>
+
+İletişim kutusundaki uygun düğmeleri seçerek gelecek atışlar için "uzatma" yönünü SOL veya SAĞ olarak sabitlemek de mümkündür.<br><p>
+
+<b>Yan ölçüm uzatması</b><br>
+Yan ölçümlerin (splay) "uzatma" yönü, yan ölçüm istasyonundaki ana hatların uzatma yönüne ve yan ölçüm ile ana hatlar arasındaki azimuta göre belirlenir.
+Yan ölçüm, sanki ana hatlardan geçen en yakın düşey düzleme izdüşürülmüş gibi uzatılır.<br><p>
+
+</body></html>

@@ -1,0 +1,46 @@
+<html><body>
+
+<h4>DistoX/Cavway BELLEĞİ</h4>
+
+Bu iletişim kutusu <u>Cihaz penceresindeki</u> <i>Bellek</i> düğmesinden açılır.<br><p>
+
+<b>Bellek dökümü</b><br><p>
+
+<i>Döküm (Dump)</i> düğmesi DistoX/Cavway belleğinin içeriğini okur.
+Cihaz belleğini doğrudan okumak yavaş bir işlemdir ve bu işlem sırasında cihaz "AÇIK" tutulmalıdır.
+Her seferinde belleğin küçük bir bölümünü, örneğin 20 kaydı okumanız tavsiye edilir:
+sağdaki iki metin alanına başlangıç ve bitiş veri bellek dizinini girin.
+Veriler başlangıç dizininden bitiş dizininden bir önceki dizine kadar okunur.
+DistoX2 için bellek dizinleri 0 dahil, 1064 hariç aralığındadır.<br>
+DistoX sürüm 1 için bellek dizinleri 0 dahil, 4096 hariç aralığındadır.<br>
+Cavway için ... (YAPILACAK)<br>
+<p>
+
+Bir dosya adı girdiyseniz bellek dökümü bir dosyaya da kaydedilir ("dump" klasörüne).<br><p>
+
+Bellek dökümünün sonucu iletişim kutusunun altındaki bir listede gösterilir.
+Her satır şunları içerir:
+<ul>
+<li>bellek konumu</li>
+<li>bir harf kodu: ileri atış ('d'), geri atış ('b'), vektör ('v'), kalibrasyon verisi ('g' veya 'm')</li>
+<li>bellek değerleri.</li>
+</ul>
+<br><p>
+
+Büyük harf kodu henüz indirilmemiş verileri belirtir; "vektör" verileri hariç, bu verilerde büyük harf geri atış (backsight) bayrağını gösterir.<br>
+Atışlar uzunluk (metre), azimut ve eğim (derece) olarak gösterilir.<br>
+DistoX2'nin "doğruluk" (accuracy) verileri gösterilmez.<br>
+Kalibrasyon verileri için, "Ham Kalibrasyon Verisi" ayarı sıfır değilse bellek verileri insan tarafından okunabilir biçime dönüştürülür, aksi takdirde ham onaltılık (hex) değerler gösterilir.<br>
+Tanınmayan türdeki kayıtlar soru işareti ('?') kodu ile işaretlenir.<br><p>
+
+<!-- anything special to XBLE ? -->
+
+
+<b>Yalnızca DistoX A3 için</b><br>
+<ul>
+<li>Bellek imleçlerini <b>Oku</b></li>
+<li>Bellek imleçlerini <b>Kaydet</b></li>
+<li>Belleğin bir bölümünü <b>Sıfırla</b>, yani "indirilecek" olarak işaretle</li>
+</ul>
+
+</body></html>

@@ -1,0 +1,47 @@
+<html>
+<body>
+
+<h4>COĞRAFİ NOKTA EKLEME</h4>
+
+Bu iletişim kutusu <a href="page_fixed_list.htm">Coğrafi Noktalar</a> penceresindeki <i>Ekle</i> düğmesinden açılır.<br><p>
+
+Bu iletişim kutusunda altı metin alanı bulunur:
+<ul>
+    <li><b>ad</b> (istasyon)</li>
+    <li><b>boylam</b></li>
+    <li><b>enlem</b></li>
+    <!-- li>ellipsoidic altitude</li -->
+    <li><b>jeoit yüksekliği</b> [m]</li>
+    <li><b>doğruluk</b> [m]</li>
+    <li><b>açıklama</b></li>
+</ul>
+
+<p>Adın bir ölçüm istasyonu olması gerekmez.<br><p>
+
+<i>Boylam</i> alanının solunda, boylamın doğu (pozitif) mu yoksa batı (negatif) mı olduğunu belirlemek için bir düğme bulunur. Düğmeye dokunmak "E" (Doğu) ve "W" (Batı) arasında geçiş yapar.<br><p>
+
+<i>Enlem</i> alanının solunda, enlemin kuzey (pozitif) mi yoksa güney (negatif) mi olduğunu belirlemek için bir düğme bulunur. Düğmeye dokunmak "N" (Kuzey) ve "S" (Güney) arasında geçiş yapar.<br><p>
+
+Boylam ve enlem, derece-dakika-saniye (dd:mm:ss.ss) veya ondalık derece olarak girilebilir.
+İki nokta üst üste için alternatif ayırıcılar boşluk, tek tırnak ve derece sembolüdür.
+Ondalık nokta için alternatif ayırıcılar virgül ve eğik çizgidir.
+<br><p>
+
+Boylam ve enlem negatif işaret alabilir.<br><p>
+
+Yükseklikler metre cinsinden girilir. Yükseklikler jeoide göre referans alınır ve negatif olabilir.<br><p>
+
+Düğmeler:
+<ul>
+<li><b>Pano</b>: panoya "lat,long[,alt]" biçiminde kaydedilmiş koordinatlar panodan ilgili metin alanlarına kopyalanır. Bu düğme ile koordinatları almak için <i>GPSTest</i> uygulamasını kullanabilirsiniz (<i>GPSTest</i>'te verileri panoya kaydederken yükseklik seçeneği işaretlenmiş olmalıdır).</li>
+<li><b>Görüntüle</b>: noktayı göstermek için bir harita uygulamasını (yüklü bir harita uygulamanız varsa) çağırır.</li>
+<li><b>Proj4</b> ile koordinatları başka bir Koordinat Referans Sisteminde (CRS) girebilirsiniz. <i>Proj4</i> uygulaması çağrılır; CRS'yi seçmeniz ve sol tarafa koordinatları girmeniz gerekir: boylam/Doğu, enlem/Kuzey ve jeoit yüksekliği.
+Yükseklik ve kartografik koordinat birimleri metredir.
+Coğrafi koordinat birimleri ondalık derece veya derece-dakika-saniye olabilir.
+Ardından dönüştürme okuna dokunduğunuzda koordinatlar coğrafi WGS84'e dönüştürülür ve TopoDroid'e geri gönderilir.</li>
+<li><b>Kaydet</b>: sabit istasyon verileriyle veritabanına bir kayıt ekler.</li>
+</ul>
+<br><p>
+
+</body>
+</html>

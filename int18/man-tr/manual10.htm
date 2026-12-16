@@ -1,0 +1,200 @@
+<html><body>
+<h3>[10] KROKİ ÇİZİMİ</h3>
+
+Tuval, merkez hattını ve yan ölçümleri (splay) gösterir. Bir (veya iki) parmakla sürüklenerek hareket ettirilebilir, iki parmakla yakınlaştırılıp uzaklaştırılabilir.
+Plan görünümünde manyetik Kuzey, kesit görünümünde ise düşey yön yukarı doğrudur.
+Tuvali döndürmek mümkün değildir.<br><p>
+
+<i>Çiz</i> düğmesine dokunun: uygulama <b>çizim</b> moduna geçer ve düğme parlak yeşil renkle vurgulanır. Artık parmağınızla çizim yapabilirsiniz (iki parmak hâlâ kaydırma ve yakınlaştırma yapar). <i>Geri al</i> ve <i>Yinele</i> düğmeleriyle son çizilen veya silinen nesneleri iptal edebilir ve tekrar geri getirebilirsiniz.<br><p>
+
+Üç tür çizim aracı vardır: nokta (simgeler), çizgi, alan (gölgeli bölge).
+Etiketler bir "nokta" aracıdır.
+<br><p>
+
+En son kullanılan altı çizim aracının listesi ekranın altındaki araç çubuğunda gösterilir.
+<!-- If the triple toolbar setting is enabled, there are three toolbars, for points, lines and areas. -->
+Bir aracı seçmek için alt araç çubuğundaki simgesine dokunun.
+<!-- With the single toolbar, a --><i>Araçlar</i> düğmesine dokunmak "noktalar", "çizgiler" ve "alanlar" arasında geçiş yapar.<br>
+Bu düğmeye uzun dokunmak alt araç çubuğunun dönme sırasını tersine çevirir.<br><p>
+
+Çizim modundayken, ayarlarda bu işlevler etkinleştirilmişse kroki tuvalin köşelerinden sürüklenerek de taşınabilir ve yakınlaştırma kontrolleriyle yakınlaştırılabilir. Bu, iki parmak hareketlerine gerek kalmadan kalemle (stylus) çalışmanıza olanak tanır.<br><p>
+
+
+<b>Nokta araçları</b><br>
+Nokta araçları simgesel sembollerdir. Krokiye bir sembol eklemek için noktayı koymak istediğiniz yerde tuvale dokunun.<br>
+Nokta yönlendirilebilirse, ayarlanan yönelimle (simge seçici iletişim kutusundaki kaydırıcı ile seçilebilir) çizilir.
+Bu yönelim, ekrana dokunup istenen yöne doğru hafifçe sürükleyerek geçersiz kılınabilir.
+Daha fazla sürükleyerek kullanıcı yönelimin yanı sıra simge ölçeğini de ayarlayabilir. Daha uzun bir sürüklemeyle nokta sembolü görünür ve yönü ile boyutu ayarlanabilir.<br><p>
+
+<img src="point_gesture.png" alt="Nokta öğesi çizimi" width="140" border="1">
+<br><p>
+
+<b>Etiketler</b><br>
+"Etiket" noktaları biraz özeldir. Yeni bir "etiket" noktası eklediğinizde, etiket metnini girmek için klavye açılır.
+Metin girişi tuvale dokunarak veya pencereyi kapatarak sonlandırılır.<br>
+Metin daha sonra "etiket" noktası düzenlenerek değiştirilebilir.<br>
+<i>Uyarı</i>: gezinme çubuğundaki aşağı oku, metin girişini sonlandırmadan klavyeyi gizler.<br>
+<p>
+
+<b>Çizgi araçları</b><br>
+Çizgi araçları çizgi çizme stilleridir.
+Çizgilerin bir yönelimi vardır: düzenleme modunda bir çizgi seçildiğinde, yönelimi sol tarafı gösteren sarı bir çentikle gösterilir.<br><p>
+
+Çizgi kalınlığı <i>ayarlardan</i> biridir. Merkez hattı/yan ölçümler ve çizim çizgi kalınlığı için ayrı seçenekler vardır.<br><p>
+
+<b>Kesit çizgileri</b><br>
+"Kesit" çizgisi özeldir; her zaman bakış yönünü gösteren kısa bir çentiğe sahip düz bir doğru parçası olarak oluşturulur.
+Kesit çizgisinin ucuna bağlı bir "kesit" noktası otomatik olarak eklenir. Bu noktanın "pafta" (scrap) seçeneği çizgi paftasına önceden ayarlanmıştır ve kesit çizgisini sildiğinizde bu nokta da silinir.<br><p>
+
+"Kesit" çizgileri <i>silgi</i> aracıyla silinemez.
+Bir "kesit" çizgisini kaldırmak için <i>düzenle</i> aracıyla seçin ve "sil" düğmesiyle silin.<br><p>
+
+Noktaları, diğer çizgilerin noktaları gibi tuvalde taşınamaz ve kaldırılamaz.
+Nokta bazlı işlemler "kesit" çizgilerinin uç noktalarına uygulanmaz.<br><p>
+
+<b>Alan araçları</b><br>
+Alan araçları bölge tarayıcılarıdır. Bir alan çizmek için sınırını çizin. Çok hassas olmanız gerekmez, TopoDroid bunu kapatacaktır.<br>
+Su alanı özeldir; çünkü bir göletin yüzeyi genellikle yatay olduğundan, kesit krokisinde ve enine kesitlerde "yatay olarak kapatılabilir". Bir su alanı çizmek için (kesit krokisinde) yalnızca göletin alt taban çizgisini çizin.<br><p>
+
+<b>Geri al, yinele, sil ve düzenle</b><br><p>
+
+Çizim hataları düzeltilebilir. <i>Geri al</i> düğmesi son öğeyi kaldırır. Aradaki tüm çalışmayı kaybetmeden çok önce çizilmiş bir çizgiyi veya sembolü silmek için iki seçenek vardır: <i>silme</i> modu ve <i>düzenleme</i> modu.<br><p>
+
+<i>Silgi</i> çok sezgiseldir: istasyonlar, atışlar ve kesit çizgileri hariç parmağınızı üzerinden geçirdiğiniz her şeyi siler. Tıpkı kağıt üzerindeki gerçek bir silgi gibidir: bir çizginin ortasından geçirirseniz yalnızca orta kısmı siler (böylece iki çizgi kalır). Ancak silme işlemi yalnızca tek bir türdeki öğeleri (noktalar, çizgiler veya alanlar) silecek şekilde filtrelenebilir.<br><p>
+
+<i>Düzenle</i> [A] düğmesi o kadar sezgisel değildir, ancak nokta bazlı düzenleme işlemlerine izin verdiği için çok güçlüdür. Bu modda çizilen tüm öğeler küçük yeşil noktalar olarak gösterilir. Düzenlenecek öğeyi seçmek için yeşil noktalarından birine dokunun (simgelerin yalnızca bir noktası vardır). Birbirine yakın birden fazla nokta varsa hepsi seçilir (ve pembe bir daire ile gösterilir), ancak düzenleme için yalnızca biri seçilir (büyük yeşil daire). İstediğiniz bu değilse, <i>önceki/sonraki</i> düğmeleriyle seçili noktalar arasında geçiş yapın.<br>
+
+"Kesit" çizgilerinin uç noktaları hariç, çizilen öğelerin noktaları sürüklenerek tuval üzerinde taşınabilir.<br>
+
+Düzenleme aracı yalnızca tek bir türdeki noktaları (noktalar, çizgiler, alanlar, atışlar veya istasyonlar) seçecek şekilde filtrelenebilir.<br><p>
+
+Yeşil noktaların boyutu ve seçim yarıçapı iki <i>ayardır</i>.<br><p>
+
+Bezier çizgilerinin parçalarının iki kontrol noktası vardır. Bunlar parça uç noktasıyla birlikte saklanır ve bu uç nokta seçili düzenleme noktası olduğunda iki kontrol noktası pembe daireler olarak gösterilir. Her biri parmakla sürüklenerek hareket ettirilebilir.<br><p>
+
+Seçimi temizlemek için tuvalde başka bir yere dokunun. Öğe silinebilir (kaldırılabilir) veya <a href="page_item_edit.htm">özellikleri</a> değiştirilebilir ("araç" düğmesi). Düzenleme, atışlar ve istasyonlar için de geçerlidir.
+<br><p>
+
+Yönlendirilebilir bir noktayı veya alanı düzenlerken, sırasıyla sembol veya desen, tuvalin üst köşelerinden kaydırma hareketiyle döndürülebilir.<br><p>
+
+Bir ölçüm atışının (ana hat veya yan ölçüm) seçilebilmesi için ortasında yeşil bir nokta bulunur. Kesit görünümünde bir ana hat seçildiğinde, ana hattın "uzatma" (extend) yönünün ters tarafında veya ana hat düşey uzatılmışsa her iki tarafında yatay sarı bir çizgi parçası da görüntülenir. Ana hattın uzatma yönü bu çizgi parçasının sol veya sağ ucuna ya da ortasına dokunarak ayarlanabilir.<br><p>
+
+
+<h4>Çizgi stili</h4>
+TopoDroid'de beş çizgi stili vardır. Normal stilde [varsayılan] çizgiler çoklu çizgi (polyline) olarak çizilir. İnce stilde çoklu çizgi parçaları daha kısa, kaba stilde ise daha uzundur. Dördüncü stilde çizgiler, parçalar kübik Bezier eğrileri (spline) ile değiştirilerek enterpole edilir. Bu parçalar iki uç noktadan geçer ve eğriliği tanımlamak için kullanılan iki kontrol noktasına sahiptir.
+Beşinci çizgi stilinde çizilen çizgiler bir nokta ayıklama (point-weeding) algoritması kullanılarak basitleştirilir.
+Çizimi DXF sürüm 6 ile dxf olarak dışa aktaracaksanız spline kullanmayın, çünkü bunlar çoklu çizgi olarak dışa aktarılır.<br><p>
+
+<h4>Çizgi/Alan kırpma</h4>
+<i>Çizgi Kırpma</i> ayarı etkinleştirilirse, çizgiler kroki dış hattına göre kırpılabilir.<br>
+Yalnızca "kırpma" özelliğini destekleyen türdeki çizgiler ve alanlar dış hatta göre kırpılır.<br>
+Varsayılan olarak çizgiler ve alanlar kırpılabilir değildir.<br><p>
+
+"Kırpılabilir" (clippable) özniteliği, çizgi sembolünün sondan mı, hem sondan hem baştan mı kırpılacağını yoksa kırpılmayacağını (varsayılan) belirtir.
+Her iki taraftan kırpılırsa, korunan çizgi parçası ortadan başlar ve bir dış hat çizgisiyle karşılaşılana kadar her iki uca doğru uzatılır.
+Aksi takdirde korunan çizgi parçası bir uçtan başlar ve diğer uca doğru uzatılır.<br>
+Kırpma, özellikle kübik (Bezier) eğrilerin varlığında başarısız olabilir.<br><p>
+
+Alanlar yalnızca tek bir dış hat çizgisiyle kesişiyorlarsa kırpılır.
+Alanları kırpmak için sınır, dış hattın dışından başlayıp yine dış hattın dışında bitecek şekilde çizilmelidir.
+Alanlar için "kırpılabilir" özniteliği, alanın "plan" görünümlerinde mi, "kesit" görünümlerinde mi yoksa her ikisinde mi kırpılacağını belirtir.<br>
+Alan sınırı dış hat çizgisini birkaç kez kesecek şekilde çizilirse, alan orta kısma kırpılır.
+<br><p>
+
+<h4>Üzerinden yeniden çizme (Retracing)</h4>
+Yol izleme stili karmaşık değilse (Bezier veya ayıklama değilse), çizgiler ve alanlar "yeniden çizme" (retracing) modunda çizilebilir.
+<br>
+<i>Araçlar</i> düğmesine uzun dokunmak yeniden çizmeyi açar/kapatır.<br>
+Yeniden çizme etkin olduğunda, ilgili <i>araç</i> düğmesindeki çizgi/alan beyaz olur.<br>
+Çizgi yeniden çizme ve çizgi birleştirme birbirini dışlar.<br>
+"Kesit" türündeki ve kapalı çizgi türlerindeki çizgiler yeniden çizilemez.
+<br><p>
+
+Bir çizginin bir kısmını yeniden çizmek için, çizgiye yakın başlayan ve/veya biten bir çizgi çizin.<br>
+Bir çizginin/alanın yeniden çizilen kısmı dönüştürülmez (Bezier spline, ayıklama, seyreltme vb.).
+<br><p>
+
+Alanlar, alanın sınırına yakın başlayıp biten bir çizgi çizilerek "yeniden çizilebilir".
+Bu sınırın iki parçasından kısa olanı yeni çizilen çizgiyle değiştirilir.<br>
+Alan büyütülebilir veya küçültülebilir ve bir içbükeylik doldurulabilir (aşağıdaki şekil).
+<br><p>
+
+Yeniden çizme işlemi geri alınabilir ve yinelenebilir.<br><p>
+
+<img src="area_concavity.png" width="360" border="1">
+<br><p>
+
+<h4>Nokta bazlı düzenleme işlemleri [A]</h4>
+
+Nokta bazlı düzenleme işlemleri (sağdan dördüncü düğme) yalnızca çizim öğelerine uygulanır.
+Düğme; noktalar [P], çizgiler ("kesit" çizgileri hariç) [L] ve alanlar [A] için düzenleme işlemlerinin açılır menüsüne sahiptir:
+<ul style="margin-top=0">
+<li><i>Yakındaki noktaya yapıştır</i> [P,L,A]: noktayı geçerli paftanın en yakın noktasıyla çakışacak şekilde taşır. Yakında nokta yoksa işlem yapılmaz</li>
+<li><i>Yakındaki yan ölçümlere/çizgiye yapıştır</i> [L,A:T]. Çizgiler yeterince yakın olan yan ölçüm uç noktalarından geçecek şekilde biçimlendirilir. Bir alan noktası bir çizgi noktasına yakınsa, alan sınırının ondan önceki ve sonraki parçaları çizgi yolunu izleyen parçalarla değiştirilir. Bu özellik ilgili ayarın etkinleştirilmesini gerektirir</li>
+<li><i>Nokta ekle</i> [L:A]. Tek bir nokta seçildiğinde, yeni nokta seçili noktadan "sonra" eklenir ve seçim kümesine dahil edilir; Önceki-Sonraki düğmeleriyle onu seçebilirsiniz. Bir aralık seçildiğinde, aralıktaki her iki nokta arasına yeni noktalar eklenir. <u>Uzun dokunma</u> seçili noktayı en yakın noktaya taşır ve seçili noktadan "sonra" başka bir nokta ekler [T/G]</li>
+<li><i>Kes</i> [L]: çizgiyi noktadan keser, böylece iki çizgi oluşturur</li>
+<li><i>Düzleştir</i> [L:T]: kontrol noktalarını kaldırarak çizgi parçasını düzleştirir</li>
+<li><i>Yumuşat</i> [L:T]: parça uzunluğunun 1/3 ve 2/3'üne kontrol noktaları ekleyerek çizgi parçasını yumuşatır. Daha fazla düzenleme ile bunlar taşınabilir ve parçaya istenen eğrilik verilebilir</li>
+<li><i>Kaldır</i> [L:A]: çizgi/alan noktasını kaldırır. Seçili çizgi/alan noktası "sil" düğmesine uzun dokunarak da kaldırılabilir.</li>
+<li><i>Ekle (Birleştir)</i> [L:T, "kesit" hariç]: aynı türden başka bir çizgiye ekler. Yalnızca çizgi uç noktaları içindir ve diğer çizginin uç noktası seçili noktaya yakın olmalıdır.</li>
+<li><i>Çoklu seçim</i> moduna gir [P,L,A:T]
+</ul><br><p>
+
+<h4>Çoklu seçim modu [T]</h4>
+Çizim öğeleri çoklu seçimi varsayılan olarak devre dışıdır. "Kroki | Çizgi" ikincil ayarında etkinleştirilebilir.<br>
+Çoklu seçim modu, aynı türden (nokta/çizgi/alan) birden fazla nesneyi seçmeye ve hepsi üzerinde işlem yapmaya olanak tanır:
+<ul style="margin-top=0">
+<li>Seçili öğeleri <i>Sil</i> [P,L,A]</li>
+<li>Seçili öğelerin nokta sayısını <i>Azalt</i> [L,A]</li>
+<li>Seçili öğeleri <i>Birleştir</i> [L]</li>
+<li>Öğeleri başka bir paftaya taşımak için <i>Sakla</i></li>
+<li>Çoklu seçim modundan <i>Çık</i></li>
+</ul><br>
+Çoklu seçim modunda pafta değiştirirseniz çoklu seçim öğeleri dolaylı olarak saklanır.
+Öğeleri başka bir paftaya taşımak için hedef paftayı seçmeli ve herhangi bir nokta seçmeden önce "Geri Yükle" menüsüne basmalısınız.
+<br><p>
+
+<h4>Aralık seçimi</h4>
+Çizgi ve alan noktaları tek tek (nokta seçim modu) veya bir aralık olarak seçilebilir.
+<ul>
+<li><img src="btn_range.png" width="36" border="1"> tek nokta seçimi</li>
+<li><img src="btn_range_soft.png" width="36" border="1"> "yumuşak" aralık seçimi</li>
+<li><img src="btn_range_hard.png" width="36" border="1"> "sert" aralık seçimi</li>
+<li><img src="btn_range_itemwise.png" width="36" border="1"> tüm çizgi/alan seçimi</li>
+</ul><br>
+Bir aralık belirlemek için önce aralığın bir uç noktasını, ardından diğer uç noktasını seçin.
+Aralık turuncu renkle vurgulanır. Orta noktası büyük yeşil noktayı alır ve çizgi aralığının nasıl biçimlendirileceğini kontrol eder.
+Aralığın sert veya yumuşak sınırları olabilir. Sert sınırlarda aralık bir bütün olarak taşınır.
+Yumuşak sınırlarda aralığın uçlarına yakın noktalar, uçtan olan uzaklıklarıyla orantılı bir miktarda taşınır.
+<br>
+Seçim "öğe bazlı", yani tüm öğe şeklinde de olabilir.
+Bu durumda çizgi/alan üzerinde bir nokta seçersiniz ve tüm öğe üzerinde işlem (örneğin kaydırma) yaparsınız.
+<br><p>
+
+<div style="font-size:90%">
+<h4>Yalnızca kalemle (Stylus) çizim [T]</h4>
+Bu özellik ince uçlu bir kalemle (stylus) çizim yaparken faydalıdır.
+<b>Dokunma boyutunu sağlayan cihazlarda</b> kullanılmalıdır.<br>
+Diğer cihazlarda yalnızca kalemle çizim zordur, çünkü bir kıvrımla başlayarak çizginin "yavaş" çizilmesini gerektirir. "Çizgi uçlarını kes" ayarı faydalı olabilir.<br>
+Yönlendirilebilir noktalar önce ters yönde hafifçe "çizilmeli", ardından istenen yönde çizilmelidir.
+<br><p>
+
+Yalnızca kalemle çizim, kalemle çizerken bir parmağınızı ekranda tutmanıza olanak tanır.<br>
+Bu özelliği etkinleştirmek için pozitif bir "kalem boyutu" (stylus size) ayarlamalısınız.
+Piksel cinsinden boyut, kalem ucuyla dokunulan ekran alanı boyutu ile parmak ucuyla dokunulan alan boyutu arasında bir değer olmalıdır.<br>
+Çizgi-nokta aralığı çok küçükse yalnızca kalemle çizim çalışmaz.<br><p>
+
+Yalnızca kalemle çizimde, çoklu parmak hareketleri engellenir.
+Yakınlaştırma kontrolleri etkinleştirilir ve devre dışı bırakılamaz.
+</div><br><p>
+
+
+<a href="page_sketch_station.htm">Kroki istasyonu düzenleme</a><br>
+<a href="page_tools.htm">Çizim araçları</a><br>
+<a href="page_tools_list.htm">Çizim araçları</a> seçicisi<br>
+<!-- a href="page_walls.htm">Auto walls</a><br -->
+<p>
+<a href="manual09.htm">&lt; Çizim penceresi</a> |
+<a href="manual11.htm">Enine kesitler &gt;</a>
+
+</body></html>

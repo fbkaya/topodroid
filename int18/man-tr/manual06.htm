@@ -1,0 +1,219 @@
+<html><body>
+<h3>[6] ÖLÇÜM VERİLERİ PENCERESİ</h3>
+
+<u>Ölçüm Verileri penceresi</u> ölçümdeki atışların listesini gösterir.<br><p>
+
+Başlıkta ölçüm adı ve çoklu/alternatif cihaz toplu modunda aktif cihaz gösterilir.
+Başlık rengi geçerli istasyon atama politikasına bağlıdır:
+<ul>
+<li>mavi: ileri atış politikaları</li>
+<li>koyu mavi: geri atış politikaları</li>
+<li>pembe: "üçayak" (tripod) politikası</li>
+<li>mor: "geri görüş" (backsight) politikası</li>
+<li>kırmızı: "manyetik anomali" politikası</li>
+<li>turuncu: "toporobot" politikası</li>
+</ul><br><p>
+
+Atış özellikleri, atış verilerinin ve istasyon adlarının ön plan ve arka plan renkleriyle gösterilir.
+<br><p>
+
+Atış verisi ön plan rengi:
+<ol>
+<li>[beyaz] "ana hat" (tekrarlanan ölçüm grubunun ilk atışı): bu atışta hem "Başlangıç" hem de "Bitiş" istasyonu ayarlanmıştır</li>
+<li>[gri] tekrarlanan ana hat verisi (bir ana hat atış grubunun sonraki atışları): bu atışlarda istasyonların ayarlanması gerekmez</li>
+<li>[mavi] yan ölçüm (splay): yalnızca tek bir istasyonu vardır, genellikle "Başlangıç" istasyonu</li>
+<li>[yeşil] X-yan ölçüm</li>
+<li>[koyu mavi] Y/D-yan ölçüm (H/V-splay)</li>
+<li>[açık yeşil] tarama yan ölçümü</li>
+<li>[turuncu] boş atışlar, yani istasyonları henüz atanmamış atışlar</li>
+<li>[sarı]: geri ana hat (geri görüş politikası)</li>
+<li>[mor]: boş ana hat</li>
+<li>[açık kırmızı]: değiştirilmiş (kurcalanmış) atış</li>
+</ol><p>
+
+TopoDroid dört tür atışı (farklı renklerle gösterilen) ayırt eder: "ana hat", "tekrarlanan ana hat", "yan ölçüm" ve "boş".
+Ardışık bir dizi atış, mesafe, azimut ve eğim açısından birbirine yakınsa ana hat olarak tanınır.
+Varsayılan olarak en az üç atış olmalıdır. İlk atış "ana hat" olarak işaretlenir (ve istasyonları atanır), diğerleri ise
+"tekrarlanan ana hat" olur. Atışlar yeterince yakın değilse ilki yan ölçüm, diğerleri "boş" olur.<br>
+Yan ölçümler ayrıca "çapraz" (X), yatay (H), düşey (V) ve "tarama" (tarama modunda alınan atışlar) olarak sınıflandırılabilir.
+<a href="page_shot_edit1.htm">Yan ölçüm sınıfları</a> X-H-V varsayılan olarak devre dışıdır [G].<br><p>
+
+Atış verisi arka plan rengi:
+<ul>
+<li>[kırmızımsı] <a href="page_accuracy.htm">güvenilmez</a> atışlar, yani "anormal" alan şiddetine sahip atışlar (yalnızca DistoX2 ve Cavway)</li>
+<li>[turuncu] kısa ana hat</li>
+<li>[gri] yorum eklenmiş atış</li>
+</ul><p>
+
+İstasyon adı ön plan rengi:
+<ul>
+<li>[parlak yeşil] geçerli istasyon</li>
+<li>[kırmızı] eşleriyle tutarsız atış</li>
+</ul><p>
+
+İstasyon adları arka plan rengi:
+<ul>
+<li>[koyu yeşil] son indirilen atışlar</li>
+<li>[gri] "çoklu atış" seçim kümesindeki atış</li>
+<li>[koyu sarı] DistoX geri atış verisi</li>
+<li>[mor] kontrolü başarısız olmuş geri görüş kontrol yan ölçümü</li>
+</ul><p>
+
+Atış verileri: her girdi hakkında daha fazla bilgi için <a href="manual07.htm">ATIŞ LİSTESİ</a> bölümüne bakın.<p>
+
+<img src="shots_list.png" alt="shots list"/><p>
+
+<h4>İstasyon adları</h4>
+İstasyon adları, azimut veya mesafe gibi atışın özellikleridir.
+Ancak bunlardan farklı olarak istasyon adları, merkez hattını oluşturmak üzere atışları birbirine "bağlamak" için kullanılır.
+Bu durum hem merkez hattını hem de krokileri etkiler.<br>
+Bir ana hat istasyonunun adı değiştirildiğinde merkez hattı değişebilir.
+İstasyona bağlı bir enine kesit varsa, merkez hattıyla bağlantısı kesilir (ve daha sonra başka bir istasyona
+bağlanabilir).
+Bir krokinin (plan veya kesit) referans istasyonunun (başlangıç noktası) adı değiştirilirse, krokinin merkez hattıyla bağlantısı kesilebilir.<br><p>
+
+<h4>EYLEMLER</h4>
+<ul style="margin-top:0">
+<li>atış verisine dokunma: atış <a href="page_shot_edit1.htm">düzenleme iletişim kutusunu</a> açar</li>
+<li>atış verisine uzun dokunma: <a href="page_multishot.htm">çoklu atış</a> seçimini başlatır</li>
+<!--li>tap on a shot clino: shot <a href="page_shot_edit2.htm">secondary actions</a></li-->
+<li>bir istasyona dokunma: <a href="page_saved_station.htm">Kayıtlı istasyonlar</a> iletişim kutusunu açar (buradan istasyona ait yan ölçümlerin görüntülenmesini etkinleştirebilirsiniz)</li>
+<li>bir istasyona uzun dokunma: <a href="page_current.htm">"aktif" istasyonu</a> seçer/seçimini kaldırır</li>
+</ul><br><p>
+
+<h4>DÜĞMELER</h4>
+<ul style="margin-top:0">
+<li><img src="btn_download.png"  width="36" border="1"> Veri <a href="page_download.htm">indirme</a></li>
+<li><img src="btn_bluetooth.png" width="36" border="1"> <a href="page_bluetooth.htm">Bluetooth</a></li>
+<li><img src="btn_mode.png"      width="36" border="1"> Veri <a href="page_displaymode.htm">görüntüleme modu</a></li>
+<li><img src="btn_sketch.png"    width="36" border="1"> <a href="page_plot_list.htm">Krokiler</a></li>
+<li><img src="btn_note.png"      width="36" border="1"> Ölçüm <a href="page_survey_notes.htm">notları</a></li>
+<li><img src="btn_plus.png"      width="36" border="1"> <a href="page_man_data.htm">Elle</a> atış verisi ekleme</li>
+<li><img src="btn_azimuth.png"   width="36" border="1"> <a href="page_azimuth.htm">Açılım referans</a> azimutu</li>
+<li><img src="btn_station.png"   width="36" border="1"> <a href="page_saved_station.htm">Kayıtlı istasyonlar</a></li>
+<li><img src="btn_search.png"    width="36" border="1"> <a href="page_search.htm">İstasyon/Ana hat arama</a></li>
+<li><img src="btn_refresh.png"   width="36" border="1"> Veri listesini yenile</li>
+</ul><br><p>
+
+<b>Uzun dokunmalar</b><br>
+<ul style="margin-top:0">
+<li>"İndir": cihaz değiştirme (yalnızca çoklu toplu cihaz modları veya alternatif cihazlı toplu mod için)</li>
+<li>"Kroki": en son krokiyi hemen aç</li>
+<li>"Elle veri": ölçüm aletleri kalibrasyon iletişim kutusu</li>
+<li>"Ara": sonraki sonuca git</li>
+</ul><br><p>
+
+Çoklu atış seçim düğmeleri:<br>
+<ul style="margin-top:0">
+<li><img src="btn_ignore.png"   width="36" border="1"> atış açılımını temizle</li>
+<li><img src="btn_left.png"     width="36" border="1"> atış açılımını <i>sola</i> ayarla</li>
+<li><img src="btn_multishot_flip_extend.png"     width="36" border="1"> atış açılımını ters çevir</li>
+<li><img src="btn_right.png"  width="36" border="1"> atış açılımını <i>sağa</i> ayarla</li>
+<li><img src="btn_multishot_special_actions.png" width="36" border="1"> özel eylemler iletişim kutusu [T]</li>
+<li><img src="btn_delete.png" width="36" border="1"> atışları sil ve <a href="page_shot_paste.htm">atış arabelleğine</a> koy.
+Gizli ikincil ana hat atışları, ilgili ana hat atışı silindiğinde silinir ve <a href="page_shot_paste.htm">atış arabelleğine</a> eklenir</li>
+<li><img src="btn_copy.png"   width="36" border="1"> atışları <a href="page_shot_paste.htm">atış arabelleğine</a> kopyala</li>
+<li><img src="btn_clear.png"  width="36" border="1"> çoklu atış seçimini kapat</li>
+</ul><br><p>
+
+<b>Uyarı</b>
+Ölçümden atış silmek, başlangıç istasyonu olmayan (boşta kalan) krokilere ve bir atışla bağlantısı kopmuş
+medya (ses/fotoğraf) dosyalarına yol açabilir.
+<br><p>
+
+<h4>Kroki iletişim kutusu</h4>
+"Kroki" iletişim kutusu aracılığıyla yeni bir kroki oluşturabilir veya mevcut bir krokiyi açabilirsiniz. Yeni kroki oluşturmak için bir düğme ve geçerli ölçüm krokilerinin iki sütunlu bir listesi vardır. Sol sütundaki öğeler krokiyi plan görünümünde, sağ sütundakiler ise kesit görünümünde açar. Ayrıca <u>Çizim penceresi</u> içinden de krokiler arasında geçiş yapabilirsiniz.<br><p>
+<!--
+If the 3D modelling is enabled there is also a button to create a new 3D model, and the existing 3D models are listed after the sketches.<br><p>
+-->
+
+<h4>MENÜLER</h4>
+<ul style="margin-top:0">
+<li><u>Kapat</u>: geçerli ölçümü kapatır</li>
+<li><u>Ölçüm bilgisi</u>: <u>Ölçüm Bilgisi penceresini</u> açar</li>
+<li><u>Kurtar | Yapıştır</u>: silinen bir öğeyi (atış veya kroki) <a href="page_undelete.htm">kurtarır</a> veya <a href="page_shot_paste.htm">atış arabelleğinden yapıştırır</a> (uzun basma) [N]/[E]</li>
+<li><u>Fotoğraf</u>: bu ölçüm için çekilen fotoğraflar [A]</li>
+<li><u>Ses</u>: bu ölçümde kaydedilen sesler [T]</li>
+<li><u>Sensör</u>: bu ölçüm için alınan sensör verileri [E]</li>
+<li><u>3B</u>: <a href="manual15.htm">3B görüntüleyici</a> [N]</li>
+<li><u>Cihaz</u>: <u>Cihaz penceresini</u> açar</li>
+<li><u>Ayarlar</u></li>
+<li><u>Yardım</u> [N]</li>
+</ul><br><p>
+
+<h4>ÖLÇÜM AYARLARI</h4>
+<ul style="margin-top:0">
+  <li><i>Ekip</i>: varsayılan ölçüm ekibi. Bu değer, yeni bir ölçüm oluşturduğunuzda "Ekip" alanını doldurmak için kullanılır. Kendi adınızı ve genellikle birlikte ölçüm yaptığınız mağaracıların adlarını yazın. [varsayılan boş]</li>
+  <li><i>İstasyon politikası</i>: otomatik <a href="page_station_policy.htm">istasyon adlandırma politikasını</a> seçin. [varsayılan "yan ölçümler+ileri görüş"]</li>
+  <li><i>İstasyon adları</i>: istasyon adlarının türünü belirtir; alfanümerik veya sayısal [varsayılan "alfanümerik"]</li>
+  <li><i>Başlangıç istasyon adı</i>: yeni ölçümler için ilk istasyonun varsayılan adı. <i>Yeni ölçüm</i> iletişim kutusunda değiştirilebilir. [varsayılan 0]</li>
+  <li><i>Küçük resim boyutu</i>: fotoğraf küçük resimlerinin boyutu [varsayılan 200, min 80, maks 400] [A]</li>
+  <li><i>Düzenlenebilir istasyonlar</i>: istasyon adlarının atış listesinde düzenlenip düzenlenemeyeceğini belirler [varsayılan hayır] [E]</li>
+  <li><i>Varsayılan veri dışa aktarımı</i>: varsayılan veri dışa aktarma formatı [varsayılan yok]</li>
+  <li><i>Kroki başlangıç noktası</i>: her zaman aynı başlangıç noktasının önerilip önerilmeyeceği [varsayılan hayır]</li>
+  <!-- li><i>Shared x-sections</i>: whether at-station x-section should be shared by default [default no]</li -->
+  <li><i>BİRİMLER</i>
+    <ul style="margin-top:0; margin-bottom:0">
+    <li><i>Uzunluk birimleri</i>: metre veya fit (0,3048 m) [varsayılan metre]</li>
+    <li><i>Açı birimleri</i>: derece veya grad [varsayılan derece]</li>
+    <li><i>Kroki birimleri</i>: kroki ızgara hücre boyutu; metre, yarda, 2-ft veya 0,1 metre [varsayılan metre]</li>
+    <li><i>Cetvel birimleri</i>: kroki birimleriyle aynı (ızgara hücresi), metre veya fit [varsayılan ızgara hücresi]</li>
+    </ul>
+  </li>
+  <li><i>ATIŞ VERİLERİ</i>
+    <ul style="margin-top:0; margin-bottom:0">
+    <li><i>Ana hat toleransı</i>: bir ana hattın ardışık atışları arasındaki açı toleransı (yüzde) [varsayılan 0,05, min 0]. Uzunluk toleransı, açı toleransı ile uzunluğun çarpımıdır.</li>
+    <li><i>Maksimum atış uzunluğu</i>: daha uzun atışlar "aşırı uzun" sayılır ve "silinmiş" olarak işaretlenir [varsayılan 50 m, min 20 m]</li>
+    <li><i>Minimum ana hat uzunluğu</i>: daha kısa ana hatlar turuncu arka planla vurgulanır [varsayılan 0 m]</li>
+    <li><i>Ana hat atış sayısı</i>: bir ana hat için gereken minimum yakın ardışık atış sayısı [varsayılan 3, min 2, maks 4] [E]</li>
+    <li><i>Atış düşey açılım eşiği</i>: <a href="page_azimuth.htm">atış "açılımının"</a> düşey sayılması için referans azimutuna dik yöndeki azimut aralığı [varsayılan 10, min 0, maks 90] (hem ana hatlar hem de yan ölçümler için kullanılır) [N]</li>
+    <li><i>Ana hat WENS eşiği</i> (<i>Therion</i> "vthreshold"): atış eğimi WENS eşiğini aştığında, elle girilen atışların LRUD değerleri Batı-Doğu-Kuzey-Güney (WENS) olarak kabul edilir [varsayılan 80, min 0, maks 90] [N]</li>
+    <li><i>Elle açılım referansı</i>: elle Sol/Sağ veya <a href="page_azimuth.htm">açılım referans</a> azimutuna göre bağıl [varsayılan bağıl] [A]</li>
+    <li>atış düzenleme iletişim kutusunda <i>önceki/sonraki düğmelerinin</i> gösterilip gösterilmeyeceği [varsayılan evet] [A]</li>
+    <li>elle atış giriş iletişim kutusunda <i>Geri görüş</i> alanları [N] [varsayılan hayır] [A]</li>
+    <li><i>Ana hat atışı geri bildirimi</i>: ana hat atışı tanındığında geri bildirim: "yok", "ses" veya "titreşim" [varsayılan "yok"] [N]</li>
+    <li><i>Ek ayarlar</i>
+      <ul style="margin-top:0; margin-bottom:0">
+        <li><i>Geri atış DistoX</i>: "geri atış" modunda DistoX [varsayılan hayır] [N]</li>
+        <li><i>Poligon kapanması</i> hata dengelemesi. Kapanma hatalarını grafiksel olarak görmeye ve olası ölçüm hatalarını tespit etmeye olanak tanıdığı için dengeleme yapılmaması önerilir [varsayılan "yok"] [N]</li>
+        <li><i>Zamanlayıcı</i>: Android sensörleriyle yön ölçmeden önceki gecikme süresi (saniye) [varsayılan 10, min 0] [E]</li>
+        <li><i>Bip sesi düzeyi</i>: elle atış zamanlayıcısı ve ana hat geri bildirimi için bip sesi düzeyi [varsayılan 50, min 10, maks %100] [E]</li>
+        <li><i>Bip süresi</i>: ana hat geri bildirimi için bip süresi [varsayılan 500 ms] [E]</li>
+      </ul>
+    </ul>
+  </li>
+  <li><i>KONUM <a href="page_fixed_list.htm">ayarları</a></i></li>
+  <li><i>DOĞRULUK <a href="page_accuracy.htm">ayarları</a></i></li>
+</ul><br><p>
+
+<div style="font-size:90%">
+<a href="page_geek.htm">İkincil ayarlar</a>: <i>Son atışlar ve zaman aşımı</i>, <i>Kesirli açılım</i>, <i>Yan ölçüm sınıfları ve renklendirme</i>, <i>Dalış modu</i>, <i>Sensörler</i>.
+</div><br><p>
+
+<u>Ölçüm Verileri penceresinden</u> çıkmak için cihazınızın <i>GERİ</i> düğmesine çift dokunun.<br>
+Otomatik yedekleme etkinse ve varsayılan veri dosya formatı ayarlanmışsa, <u>Ölçüm Verileri penceresi</u> kapatıldığında veriler dışa aktarılır.<br><p>
+
+<b>Uyarı</b>
+Android'deki bir sorun nedeniyle listedeki ilk atış girdisi düzenleme veya dokunma sonrasında güncellenmeyebilir.
+Böyle bir durumda listenin yeniden yüklenmesini istemek için "Yenile" düğmesi kullanılabilir.
+<br><p>
+
+<b>Poligon hatası dengelemesi</b><br>
+Kapanma hatalarını grafiksel olarak görmeye ve olası ölçüm hatalarını tespit etmeye olanak tanıdığı için dengeleme yapılmaması önerilir.
+Varsayılan davranış budur.<br><p>
+
+Bununla birlikte TopoDroid birkaç "poligon hatası dengeleme" politikası uygular.<br>
+<i>Normal</i> politika [E], poligon kapanma hatalarını döngüleri oluşturan ağ dallarına dağıtır.<br>
+<i>Ağırlıklı</i> politikada [E], döngülerin kapanma hataları "dal önemine" göre ağırlıklandırılır.<br>
+<!-- i don't recall exactly how this works -->
+<i>Seçici</i> [T] dengeleme, yalnızca kapanma hatası döngü uzunluğunun belirli bir yüzdesinden ("poligon eşiği" ayarı)
+küçük olan döngülerin düzeltmelerini uygular.
+Eşiğin üzerindeki döngüler mor renkte gösterilir.<br>
+<a href="page_trilateration.htm"><i>Üçgenleme</i> (trilateration)</a>, üçgenin yatay düzleme izdüşümündeki iç açılar toplamını
+180 dereceye zorlayarak üçgen oluşturan atışların azimut açılarını ayarlar.
+<br><p>
+
+<a href="manual05.htm">&lt; Kalibrasyon verileri</a> |
+<a href="manual07.htm">Atış listesi &gt;</a>
+
+</body></html>

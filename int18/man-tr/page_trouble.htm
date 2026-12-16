@@ -1,0 +1,50 @@
+<html><body>
+
+<h4>Cihaz SORUN GİDERME</h4>
+
+<!--
+<b>DistoX scan</b><br>
+TopoDroid may fail to find a DistoX on the first scan, and you might have to try two or three times before the DistoX is found.<br><p>
+
+If the DistoX scan fails repeatedly, you may try a scan with the <i>Settings</i> app. If this app fails to find the DistoX, there is some problem with the bluetooth on your Android or on the DistoX,
+and you will not be able to use TopoDroid with the DistoX.<br><p>
+-->
+
+<b>Cihaz eşleştirme</b><br>
+
+BLE cihazları TopoDroid tarafından keşfedilebilir ve ardından uygulama bunlara bağlanabilir.<br><p>
+Klasik Bluetooth cihazları önce Android ile eşleştirilmelidir.<br>
+Android'i aktif DistoX ile Android <i>Ayarlar</i> bölümünde eşleştirebilirsiniz.<br><p>
+
+Android <i>DistoX</i> PIN kodunu sorarsa 0000 (dört sıfır) girin.<br>
+<i>SAP</i> PIN kodu için 000000 (altı sıfır) girin.<br>
+Android, Bric4 PIN kodunu veya DistoXBLE PIN kodunu sormamalıdır.<br><p>
+
+DistoX ile bir kez eşleştirildikten sonra Android eşleştirmeyi korumalı ve PIN kodunu tekrar istememelidir. DistoX'ten her veri indirdiğinizde PIN istemeye devam ederse, <i>güvensiz</i> (insecure) soket ayarını kullanmayı deneyin.<br><p>
+
+<!-- If you have problem connecting and downloading the data with a DistoX device try enabling the <i>Z6 workaround</i> setting.<br><p> -->
+
+<!--
+<b>DistoXBLE connecting but not downloading</b><br>
+
+This can happen immediately after having enabled the Android Bluetooth.
+The workaround is to switch the DistoXBLE off and on.
+TopoDroid should pick again the connection automatically and start downloading the data.
+<br><p>
+
+<b>DistoXBLE not found in Bluetooth (Samsung)</b><br>
+There is an option in the "developer options" to <i>show unsupported LE devices</i>.
+After turning it on, the DistoXBLE appears among the Bluetooth devices.
+<br><p>
+
+<b>DistoXBLE or BRIC not connecting (One UI)</b><br>
+Enable "developer options" (go to <i>Settings</i> &gt; <i>About phone</i> &gt; <i>Software information</i>
+and tap <i>Build number</i> seven times).
+Then go to <i>Settings</i> &gt; <i>Developer options</i> and scroll down to <i>Bluetooth settings</i>,
+enable <i>Show Bluetooth devices without names</i>.
+Try toggling <i>Allow BLE audio</i> if it is enabled - some devices do not support BLE audio.
+<br><p>
+-->
+
+
+</body></html>

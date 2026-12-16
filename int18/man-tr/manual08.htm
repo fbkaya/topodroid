@@ -1,0 +1,71 @@
+<html><body>
+<h3>[8] ÖLÇÜM BİLGİLERİ PENCERESİ</h3>
+
+<u>Ölçüm Verileri penceresindeki</u> <i>ölçüm bilgileri</i> menüsü <u>Ölçüm Bilgileri penceresini</u> açar. Alternatif olarak <u>Ana penceredeki</u> ölçüm girişine
+uzun dokunarak da açabilirsiniz.<br><p>
+
+Görüntülenen ölçüm bilgileri şunlardır:
+<ul>
+<li>ad (düzenlenemez)</li>
+<li>tarih</li>
+<li>ekip</li>
+<li>manyetik sapma (ayarlanmışsa)</li>
+<li>ölçüm açıklaması</li>
+<!-- li>whether the x-sections are <i>shared</i> among sketches or not</li -->
+<li>veri modunun <i>normal</i> veya <i>dalış</i> olup olmadığı [T]</li>
+</ul>
+<br>
+
+Ölçüm "ekip" alanı boş olmamalıdır, aksi takdirde pencere kapatılırken bir uyarı verir.
+İkinci kez kapatmaya çalışılarak boş bırakılmaya zorlanabilir.<br>
+Manyetik sapma ondalık derece cinsinden girilmelidir.
+İzin verilen değer aralığı [-360&deg;, 360&deg;]'dir.
+Bu aralığın dışındaki değerler "ayarlanmamış" olarak işaretlemek için kullanılabilir.<br><p>
+
+
+<h4>DÜĞMELER</h4>
+<ul style="margin-top=0">
+<li><img src="btn_note.png"   width="36" border="1"> ölçüm notları</li>
+<li><img src="btn_info.png"   width="36" border="1"> ölçüm verileri <a href="page_stat1.htm">bilgisi</a></li>
+<li><img src="btn_3d.png"     width="36" border="1"> 3B görüntüleme (Cave3D) [A]</li>
+<li><img src="btn_gps.png"    width="36" border="1"> <a href="page_fixed_list.htm">coğrafi noktalar</a> [A]</li>
+<li><img src="btn_photo.png"  width="36" border="1"> fotoğraf listesi. Açıklamayı düzenlemek veya fotoğrafı silmek için bir girişe dokunun [A]</li>
+<li><img src="btn_sensor.png" width="36" border="1"> sensör ölçümleri. Yorumu düzenlemek veya ölçümü silmek için bir girişe dokunun [T]</li>
+</ul><br><p>
+
+<h4>MENÜLER</h4>
+<ul style="margin-top=0">
+<li><u>Kapat</u> </li>
+<li><u>Dışa aktar</u></li>
+<li><u>Yeniden adlandır</u> [T]</li>
+<li><u>Sil</u> [A]</li>
+<li><u>Rengi temizle</u>: özel yan ölçüm (splay) renklerini temizle [T]</li>
+<li>Cihaz <a href="page_survey_calib.htm">sapma (offset) değerleri</a> [E]</li>
+<li><a href="page_calib_check.htm">Kalibrasyon kontrol</a> atışları [E]</li>
+<li><a href="page_stations_map.htm">İstasyon adlarını</a> yeniden eşle [T]</li>
+<li><u>Ayarlar</u> (<u>Ölçüm Verileri penceresi</u> ayarları ile aynı)</li>
+<li><u>Yardım</u></li>
+</ul><br><p>
+
+<h4>Dışa aktarma iletişim kutusu</h4>
+Dışa aktarma iletişim kutusu, dışa aktarma formatlarının bir seçim listesini içerir: <i>Compass</i>, <i>cSurvey</i>, <i>Survex</i>, <!-- i>PocketTopo</i -->, <i>Polygon</i>,
+<!-- i>GHTopo</i -->,
+<!-- i>Grottolf</i -->, <i>Therion</i>, <i>Topo</i>, <i>VisualTopo</i>, <i>Walls</i> ve <i>WinKarst</i>. Ayrıca veriler <i>DXF (LibreCAD)</i>, <i>CSV</i> metin dosyası ve <i>shapefile (QGIS)</i> olarak da dışa aktarılabilir.
+Ölçümde sabit bir istasyon varsa <i>KML (GoogleEarth)</i>, <!-- i>GeoJSON</i>, <i>track</i> file (PLT) --> ve <i>GPX</i> izi olarak dışa aktarılabilir. Hiçbir ölçüm istasyonu sabit değilse bu dışa aktarma başarısız olur. Son olarak, ölçümün tüm verilerini içeren bir <i>ZIP</i> arşivi dışa aktarabilirsiniz.<br><p>
+
+TopoDroid'in ölçüm verilerini çeşitli dışa aktarma formatlarında nasıl yazacağını kontrol eden bir dizi dışa aktarma ayarı vardır.<br><p>
+
+<h4>Silme iletişim kutusu [A]</h4>
+Silme iletişim kutusu, ölçümü silmek için onay ister. Ölçümü silme işlemi geri alınamaz: zip arşivi hariç ölçüm ve ilişkili tüm veriler (fotoğraflar, notlar, çizim dosyaları vb.) silinir. Ölçümü silmeden önce yedek bir <i>ZIP</i> arşivi dışa aktardığınızdan emin olun.<br><p>
+
+<h4>Yeniden adlandırma iletişim kutusu</h4>
+Bu iletişim kutusuyla ölçümü yeniden adlandırabilirsiniz. Belirtilen adda bir ölçüm zaten varsa yeniden adlandırma başarısız olur.<br><p>
+Veritabanındaki bilgiler, notlar dosyası, ikili çizim dosyası ile görüntü ve ses dizini yeniden adlandırılır.
+Ancak çizim dosyalarındaki kesit "paftası" (scrap) referansları, dosyalar tekrar açılana kadar güncellenmez.
+Bu nedenle tüm çizimleri tek tek "açıp kapatmanız" önerilir.
+<br><p>
+
+<a href="manual07.htm">&lt; Atış listesi</a> |
+<a href="manual09.htm">Çizim penceresi &gt;</a>
+
+</body></html>

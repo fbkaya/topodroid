@@ -1,0 +1,58 @@
+<html><body>
+<h4>ALAN ARAÇLARI</h4>
+
+"Alan" araçları metin dosyalarında tanımlanır.<br><p>
+
+İki alan aracı ("user" ve "water") programda yerleşik olarak bulunur.
+Diğerleri TopoDroid'in özel <i>area</i> klasöründen yüklenir.
+Bu dizin, dağıtım apk dosyasında paketlenmiş alan araçlarıyla doldurulur.
+İhtiyacınız olmayan araçları silebilir, değiştirmek istediklerinizi düzenleyebilir ve
+apk içinde sağlanmayan yenilerini ekleyebilirsiniz.<br><p>
+
+Alan aracı dosyası, çizim aracının özelliklerini belirten satırlar içerir:
+<ul>
+<li>"symbol area" satırı [zorunlu]</li>
+<li>"name NAME": burada NAME alanın varsayılan adıdır [zorunlu]</li>
+<li>çevrilmiş adlar, ör. "name-es ..." [isteğe bağlı]</li>
+<li>"th_name NAME": burada NAME <i>Therion</i> adıdır. Dosya adı, olası "u" ön eki olmadan <i>Therion</i> adıyla aynı olmalıdır [zorunlu]</li>
+<li>"color rgb alpha" (onaltılık biçimde rgb ve alpha; örneğin '0x0000ff' mavi, '0x99' yarı saydamdır) [zorunlu]</li>
+<li>"close-horizontal" [isteğe bağlı, yoksa false]</li>
+<li>"orientable" [isteğe bağlı, yoksa false]</li>
+<li>"clippable type": burada type "plan", "profile" veya "both" olabilir [isteğe bağlı, varsayılan kırpılamaz]</li> 
+<li>"level" view_flag [isteğe bağlı, yoksa 1]</li>
+<li>"bitmap WIDTH HEIGHT X_TILE Y_TILE": bit eşlem (bitmap) deseninin başlangıcı. Döşeme modları M (ayna/mirror) veya R (tekrar/repeat) olabilir. Bu satırı, bit eşlem piksellerini (1: ön plan, 0: arka plan) içeren WIDTH uzunluğunda HEIGHT satır izlemelidir.</li>
+<li>"endbitmap": bit eşlemin sonunu işaretler</li>
+<li>"roundtrip VALUE" [isteğe bağlı, SVG-roundtrip için VALUE 1 (walls_shp), 2 (walls_sym), 3 (detail_shp), 4 (detail_sym) olabilir - varsayılan 3]</li>
+<li>"endsymbol"</li>
+</ul>
+
+<b>Ad (Name)</b><br>
+Adların nasıl belirtileceği konusunda <a href="page_symbol_point.htm">Nokta Aracı</a> sayfasına bakın.
+<br><p>
+
+<b>Yatay kapatma (Close-horizontal)</b><br>
+Bu öznitelik ayarlanırsa, alan sınırı kesit görünümünde ve enine kesitlerde yatay olarak kapatılır.<br>
+Çizilen çizginin son noktasının Y koordinatı ilk noktanınkine yakınsa,
+alan sınırı, Y koordinatı ilk noktanınkine yakın olan ilk noktada kesilir.
+Bu sayede düz yatay üst (veya alt) profile sahip alanlar çizebilirsiniz.<br>
+Çizilen çizginin uç noktalarının Y koordinatları çok farklıysa, sınır eğik bir doğru parçasıyla kapatılır.<br><p>
+
+Şu anda bu öznitelik yalnızca yerleşik "water" (su) aracı için ayarlanmıştır.<br><p>
+
+<b>Bit eşlem (Bitmap) deseni</b><br>
+Bu seçenekle, örneğin kaya oluşumlarını ayırt etmek için bir arka plan deseni belirtebilirsiniz.<br><p>
+
+Alan desenleri varsayılan sembol setinde kullanılmaz.
+Performans açısından döşeme ("bitmap" özniteliğiyle tanımlanan) yerine gölgelendirme ("color" özniteliğiyle tanımlanan) tercih edilir.<br><p>
+
+Bu öznitelik apk içinde paketlenmiş hiçbir araçta kullanılmaz.<br><p>
+
+<b>Yönelim (Orientation)</b><br>
+"orientable" özniteliği ayarlanırsa, alan deseni alan düzenleme iletişim kutusu aracılığıyla döndürülebilir.<br>
+
+<b>Tuval görünümleri</b> (katmanlar)<br>
+"level" özniteliği, bu alan öğeleri için etkinleştirilen görünümlerin bayrak değerine sahiptir.<br>
+Bayrak değeri; 1 (temel), 2 (taban), 4 (dolgular), 8 (tavan) ve 16 (kalıntılar/yapılar) sayılarının toplamıdır.
+<br><p>
+
+</body></html>

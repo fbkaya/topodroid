@@ -1,0 +1,73 @@
+<html>
+<body>
+
+<h4>KROKİ ATIŞI</h4>
+
+Bu iletişim kutusu, <u>Çizim penceresinde</u> ("düzenleme" modunda) bir ölçüm atışını seçip <u>Öğe</u> düğmesine dokunduğunuzda açılır.
+<br><p>
+
+Atış özellikleri:
+<ul>
+<li>uzunluk, azimut ve eğim.
+Atışın bir <b>işareti</b> varsa, bu <a href="page_shot_edit1.htm">atış düzenleme iletişim kutusundaki</a> gibi sembollerle gösterilir:
+(*) özellik, (&#8741;) sırt, (v) geri ölçüm ve (o) genel işaret.</li>
+<li><b>istasyonlar</b></li>
+<li><b>atış türü</b> (D ileri, B geri, M manuel).</li>
+<li><b>açıklama</b></li>
+<li>kesit <b>uzatması (extend)</b>: "sol" (-1), "düşey" (0) veya "sağ" (+1)</li>
+<li>kesit <b>kesirli uzatma</b> kaydırıcısı (yalnızca açılmış kesit görünümü ana hatları) [T]</li>
+<li><img src="btn_duplicate.png"  width="36" border="1"> "yineleme" bayrağı</li>
+<li><img src="btn_surface.png"  width="36" border="1"> "yüzey" bayrağı</li>
+<li><img src="btn_comment.png"  width="36" border="1"> "yorumlu" bayrağı</li>
+<li><img src="btn_backsight.png"  width="36" border="1"> "geri atış" bayrağı</li>
+<li>merkez hattını <b>gizleme</b> onay kutuları (yalnızca ana hatlar)</li>
+<li>etkinse renk (yalnızca yan ölçüm)</li>
+</ul>
+<br><p>
+
+
+Ana hat, kardeş atışlarla tutarsızsa <b>atış türü</b> turuncu, olası bir manyetik sorun varsa kırmızı görünür.
+<br><p>
+
+<b>Kaydet</b> değişiklikleri onaylar ve iletişim kutusunu kapatır.<br>
+Bir ana hat atışı düzenlenirken aynı istasyonlar arasındaki başka bir ana hattan uzunluk olarak dörtte birinden veya 15&deg;'den fazla farklılık gösterirse bir uyarı verilir.<br><p>
+
+<b>İptal</b> ve <u>Geri</u> tuşu değişiklikleri kaydetmeden iletişim kutusunu kapatır.<br><p>
+
+<b>Merkez hattını gizleme</b><br>
+Ana hat atışlarında, merkez hattının istasyonlardan herhangi birinin tarafındaki görünümünü gizlemek için onay kutuları bulunur.
+Gizleme yapılan istasyonlar çizimde kırmızı veya mor olarak gösterilir. Gizleme işlemi, istasyonun düzenleme iletişim kutusu aracılığıyla geri alınır.<br><p>
+
+<b>Ana hat uzatması (extend)</b> [E]<br>
+Açılmış kesitte ana hatlar genellikle ya sola, ya düşey ya da sağa doğru çizilir (veya hiç çizilmez).
+Bu seçenekler arasındaki tercih "uzatma" (extend) değeridir; bu değer ana hattın sola (-1), düşey (0) veya sağa (+1) doğru uzatılacağını belirtir.
+Açılmış kesit görünümünde bir ana hat seçildiğinde orta noktasından geçen yatay bir çubuk çizilir.
+Kullanıcı orta noktadan çubuk boyunca kaydırarak ana hattın "uzatma" yönünü hızlıca değiştirebilir.
+<br><p>
+
+<b>Atış kesirli uzatması</b> [T]<br>
+Yalnızca -1 (sol), 0 (düşey) ve 1 (sağ) tam sayı değerleri yerine -1.5 ile 1.5 arasında bir "kesirli uzatma" değeri ayarlamak da mümkündür.
+Varsayılan olarak "uzatma" bir tam sayı değerine sahiptir ve kesirli kısım sıfırdır.
+"Uzatma" onay kutularının altındaki kaydırıcı, atışın "uzatma" değerinin tam sayı kısmını ve kesirli kısmını değiştirir.<br><p>
+
+Atışın "uzatma" değerinin kesirli kısmı şu durumlarda sıfırlanır:
+<ul>
+<li>atış uzatması çoklu atış eylemiyle ayarlandığında ("çevir" eylemi hariç)</li>
+<li>atış uzatması <u>Çizim penceresinde</u> sarı uzatma çizgisi kullanılarak değiştirildiğinde</li>
+<li>atış uzatması atış düzenleme iletişim kutusunda (<u>Ölçüm Verisi penceresinde</u>) değiştirildiğinde</li>
+<li>atış uzatması TopoDroid tarafından atandığında</li>
+</ul><br><p>
+
+Kesirli uzatma ayarlamak için ilgili ayarı etkinleştirmeniz gerekir.
+Çoğu harita çizim programı kesirli "uzatma"yı desteklemediğinden bu ayar varsayılan olarak devre dışıdır.
+<br><p>
+
+<b>Yan ölçüm özel rengi</b> [T]<br>
+Her yan ölçüm atışına özel bir renk atanabilir. Renk veritabanında saklanır ve bu nedenle krokiler arasında paylaşılır.<br>
+Yan ölçüm renklendirmesi bir ayar [G] ile belirlenir: devre dışı, renk seçici ile seçilebilir veya bir renk paletinden seçilebilir.<br>
+Renk iletişim kutusunda yan ölçümün özel rengini temizlemek için bir düğme de bulunur.
+<br><p>
+
+
+</body>
+</html>

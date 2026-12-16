@@ -1,0 +1,135 @@
+<html><body>
+
+<h4>ÖLÇÜM İÇE AKTARMA</h4>
+
+Bu iletişim kutusu, <u>Ana penceredeki</u> <i>İçe aktar</i> düğmesine dokunarak açılır.<br><p>
+
+TopoDroid, ölçüm verilerini TopoDroid zip arşivlerinden veya harici dosyalardan içe aktarır.<br>
+Dosyaları veya zip arşivlerini içe aktarmak için "İçe aktar" düğmesine dokunun.
+Dosyalar ve zip arşivleri sistem dosya yöneticisi aracılığıyla seçilir.<br>
+Dosya adı iki nokta üst üste ':' içermemelidir.<br><p>
+
+İletişim kutusu, "zip" arşivlerinin yanı sıra desteklenen içe aktarma dosya biçimlerinin listesini gösterir:
+<ul>
+<li><i>Compass</i> ".dat"</li>
+<li><i>Survex</i> ".svx"</li>
+<li><i>Therion</i>. Yalnızca veri ".th"</li>
+<li><i>VisualTopo</i> ".tro" ve ".trox"</li>
+<li><i>Walls</i> ".srv"</li>
+<li><i>TopoRobot</i> ".text"</li>
+<!-- li><i>PocketTopo</i>, including sketches ".top"</li -->
+<!-- li><i>CaveSniper</i> ".csn"</li -->
+<li><i>BRIC</i> ve <i>Cavway</i> csv ".csv"</li>
+</ul><br>
+
+Bazı biçimler için birkaç bayrak aracılığıyla içe aktarmayı özelleştirmek mümkündür.<br>
+
+<i>TopoDroid</i> içinde aynı ada sahip bir ölçüm zaten varsa dosya içe aktarma başarısız olur.<br><p>
+İçe aktarılacak dosya sistem içerik sağlayıcısıyla seçilir.<br>
+Dosya uzantısı yukarıda listelenenlerden biri değilse dosya içe aktarma başarısız olur.<br><p>
+
+<!-- b>Warning</b>
+The files to import must be picked from the filesystem, not from a "media container".<br><p -->
+
+Dosyadan içe aktarma sırasında LRUD değerleri x-splay'lere dönüştürülür (yeşil renkle gösterilir).<br><p>
+
+
+<b>Compass içe aktarma</b> ".dat"<br>
+<ul>
+<li><i>LRUD</i> etkinleştirilirse LRUD değerleri içe aktarılır ve yan ölçüm (splay) atışlarına dönüştürülür</li>
+<li><i>Önce ana hat (Leg first)</i> etkinleştirilirse LRUD yan ölçümleri ana hattan sonra yerleştirilir</li>
+<li><i>Dalış veri modu</i> <i>Compass</i> dosyasında dalış veri modu için etkinleştirin [T]</li>
+</ul><br><p>
+
+İlgili ayar etkinse [G], <i>TopoDroid</i> içe aktarılan compass ölçümünü <i>normal</i> veri modundan <i>dalış</i> veri moduna dönüştürür [T].<br><p>
+
+<b>Survex içe aktarma</b> ".svx"<br>
+Not: <i>Survex</i> sözdizimi kısmen desteklenir.<br>
+
+Yalnızca "normal", "topofil" ve "passage" veri modları bir ölçüde işlenir.
+Özellikle "passage" veri modunda, yan ölçümlere dönüştürülemedikleri için "left" ve "right" değerleri kullanılmaz.<br>
+
+TopoDroid yalnızca tek ölçüm oturumlarına sahiptir. Bu nedenle çok oturumlu dosyaların verileri tek bir oturumda birleştirilir.
+<br><p>
+
+<b>Therion içe aktarma</b> ".th"<br>
+Not: <i>Therion</i> sözdizimi tam olarak desteklenmez.<br>
+
+Yalnızca "normal" veri modunda verilere sahip <i>Therion</i> ölçüm dosyaları içe aktarılabilir.<br>
+Karşılaşılan ilk "date" (tarih) içe aktarma için kullanılır.
+Herhangi bir "date" belirtilmemişse ölçüm tarihi geçerli tarih olarak ayarlanır.<br>
+"team" (ekip) adları ve rolleri düzgün şekilde işlenmez.<br>
+"declination" (manyetik sapma) komutu dikkate alınır, ancak tarihli ise tarihler işlenmez.
+Veri azimutları manyetik sapma değeriyle düzeltilir.<br>
+"grid-angle" komutu yoksayılır.<br>
+Tanınan istasyon işaretleri ("mark") "fixed", "painted" ve "temporary" değerleridir.<br>
+Atış bayrakları ("flag") "duplicate", "surface", "artificial" ve "approximate" değerleridir.<br>
+İstasyon kısa adlarında çakışma yoksa dosya "kısa adlarla" içe aktarılabilir.
+Aksi takdirde tam adlarla, yani ölçüm yoluyla nitelendirilmiş istasyon adlarıyla içe aktarılmalıdır.<br>
+"centerline" içindeki "grade" komutu yoksayılır.
+"centerline" dışındaysa "grade" ile "endgrade" arasındaki her şey atılır.<br>
+"comment" ile "endcomment" arasındaki her şey atılır.<br>
+"scan" ile "endscan" arasındaki her şey atılır.<br>
+TopoDroid "map" ve "scrap" öğelerini içe aktarmaz. Tüm çizim öğeleri yoksayılır.<br><p>
+
+TopoDroid "input" komutunu destekler. Dosya adı ".th" ile bitmiyorsa dosya adına uzantı eklenir.<br>
+Bu nedenle, en üstteki Therion dosyasından başlayarak tüm Therion projeleri tek bir ölçüm olarak içe aktarılabilir.<br>
+İstasyonlar için tam adların kullanılması gerekir.<br>
+Tarihler uzun bir zaman aralığına yayılıyorsa ölçüm dosyalarında "declination" komutu bulunmalıdır.<br><p>
+
+İşlemeyle ilgili komutlar (<i>layout</i>, <i>source</i>, <i>export</i> vb.) desteklenmez.<br><p>
+
+<i>Therion</i> içe aktarma seçenekleri:
+<ul>
+<li><i>Therion yolu</i> en üst ölçüm adını istasyon adlarına ekler. İç ölçümlerde belirsizliği gidermek için ad her zaman eklenir</li>
+<li><i>LRUD</i> LRUD değerlerini yan ölçüm (splay) olarak içe aktarmaya ekler</li>
+</ul>
+<br><p>
+
+<b>VisualTopo içe aktarma</b> ".tro" ve ".trox"<br>
+Not: <i>VisualTopo</i> sözdizimi kısmen desteklenir.<br>
+
+<i>VisualTopo</i> (tro trox) içe aktarma seçenekleri:
+<ul>
+<li><i>LRUD</i> etkinleştirilirse LRUD değerleri içe aktarılır ve yan ölçüm atışlarına dönüştürülür</li>
+<li><i>Önce ana hat (Leg first)</i> etkinleştirilirse LRUD yan ölçümleri ana hattan sonra yerleştirilir</li>
+</ul><br>
+
+TopoDroid, "trox" biçiminde <i>Clino</i> yerine <i>Prof</i> içeren <i>VisualTopo</i> ölçümlerini de içe aktarabilir.
+Veriler <i>dalış</i> veri modunda saklanır.<br><p>
+
+<b>Walls içe aktarma</b> ".srv"<br>
+Not: <i>Walls</i> sözdizimi kısmen desteklenir.<br>
+
+Bir <i>Walls</i> dosyasından veri içe aktarmak bağlantısız bir ölçüme yol açabilir.<br><p>
+
+<b>TopoRobot içe aktarma</b> ".text"<br>
+TopoRobot içe aktarma oldukça deneyseldir.<br><p>
+
+<!--
+<b>PocketTopo import</b> ".top"<br>
+TopoDroid imports both the survey data and the sketches.
+This import maps PocketTopo colors to TopoDroid drawing tools (points and lines).
+The mapping can be modified through a setting.<br><p>
+-->
+
+<!--
+<b>CaveSniper import</b> ".csn"<br>
+<br><p>
+-->
+
+<b>BRIC ve Cavway csv içe aktarma</b> ".csv"<br>
+<i>BRIC</i> ve <i>Cavway</i> csv içe aktarma deneyseldir.<br>
+
+<i>BRIC</i> csv dosyalarından içe aktarılan ölçüm verileri yalnızca mesafe, azimut ve eğim içerir.<br>
+Diğer bilgileri eklemek için içe aktarmadan sonra ölçüm verilerinin düzenlenmesi gerekir.<br><p>
+
+Ölçüm verileri, <i>CavwayAssist<i> programıyla oluşturulan <i>Cavway</i> csv dosyalarından içe aktarılabilir.<br><p>
+
+<!--
+<b>N.B.</b>
+Import may fail (and crash the app) due to failure on the database that TopoDroid cannot intercept.
+If this happens delete the partially imported survey and retry to import it.<br><p>
+-->
+
+</body></html>

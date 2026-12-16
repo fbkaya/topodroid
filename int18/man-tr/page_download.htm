@@ -1,0 +1,43 @@
+<html><body>
+
+<h4>VERİ İNDİRME</h4>
+
+<i>İndir</i> düğmesi, veri indirmek için cihazla bağlantı başlatır.
+Bağlantı etkinken düğme kırmızı kalır. <i>İsteğe bağlı</i> (on-demand) indirme modunu kullanıyorsanız alınacak başka veri kalmadığında bağlantı kapatılır.
+<i>Sürekli</i> (continuous) indirme modunda, cihaz ile Android arasındaki Bluetooth bağlantısı kesilene kadar bağlantı açık kalır (ve veriler alınır alınmaz sürekli indirilir). Hangi modun sizin için daha uygun olduğu alışkanlıklarınıza bağlıdır.
+<i>İsteğe bağlı</i> modda gelen verilerle dikkatiniz dağılmadan çizime ve diğer işlere odaklanabilir, verileri indirdiğinizde
+onlara odaklanabilirsiniz (mavi renkle vurgulanırlar). Öte yandan <i>isteğe bağlı</i> indirme verileri almak için duraklamalar gerektirir
+ve arada birkaç atış yaptıysanız bu duraklamalar özellikle uzun sürer.<br><p>
+
+<i>İsteğe bağlı</i> modda cihazla Bluetooth bağlantısı koptuğunda (ör. cihaz Android'den fazla uzaklaştığında veya kapatıldığında)
+veri indirme kesintiye uğrar.
+<i>Sürekli</i> modda TopoDroid birkaç saniyede bir cihaza yeniden bağlanmayı dener.<br><p>
+
+<u>Ölçüm Verileri penceresi</u> kapatıldığında veri indirme bağlantısı sonlandırılır. Pencere duraklatıldığında
+(ekran kapandığında) indirme bağlantısı kesilmez. İndirme bağlantısı <i>sürekli</i> modda etkinken bir çizim açarsanız
+bağlantı korunur ve veriler indirilmeye (ve çizimde gösterilmeye) devam eder.<br><p>
+
+<i>SAP</i>, <i>BRIC</i> ve <i>JedEye</i> için veriler her zaman <i>sürekli</i> modda indirilir.<br><p>
+
+<b>DistoXBLE</b><p>
+
+<b>Android Bluetooth</b> etkinleştirildikten (yani açıldıktan) hemen sonra DistoXBLE'den ilk veri indirme denemesi başarısız olabilir.
+Bu durumda DistoXBLE'yi kapatıp açın ve verileri tekrar indirmeyi deneyin.<br><p>
+
+<b>BRIC</b><br>
+
+<i>BRIC</i>'ten veri indirme yalnızca temel değerlerle (mesafe, azimut, eğim ve birkaç ek veri) sınırlı olabilir veya
+<i>BRIC</i> protokolünün aktardığı tüm bilgileri içeren eksiksiz modda yapılabilir.<br><p>
+
+Eksiksiz protokol, atışın "indeks" bilgisini içerir. TopoDroid bunu alırsa ve <i>BRIC</i> veri modu indeksi de kullanacak şekilde ayarlıysa,
+veritabanı tablosunda veri indeksi olarak <i>BRIC indeksini</i> kullanır.
+Veri indeksi benzersiz olması gerektiğinden, TopoDroid veritabanında zaten bulunan bir indekse sahip bir atış alırsa
+<i>BRIC indeksi</i> yerine veri indeksi için yeni bir değer kullanır.<br>
+
+<i>BRIC</i> indeksi, <i>Gelişmiş menü | Bellek temizleme</i> <i>BRIC</i> komutuyla sıfırlanabilir.<br>
+
+<i>BRIC indeksinin</i> kullanımını devre dışı bırakmak [G] ve TopoDroid'in veri indeksine artan değerler atamasını sağlamak mümkündür.<br><p>
+
+<!-- u>WARNING</u>. The first shot after a <i>BRIC4</i> "memory clear" does not arrive to TopoDroid.<br><p -->
+
+</body></html>

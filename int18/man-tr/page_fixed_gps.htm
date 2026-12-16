@@ -1,0 +1,38 @@
+<html><body>
+
+<h4>GNSS COĞRAFİ NOKTASI</h4>
+
+Bu iletişim kutusu, <a href="page_fixed_list.htm">Coğrafi noktalar</a> penceresindeki <i>GNSS</i> düğmesinden açılır.<br><p>
+
+GNSS kullanmak için Android "Konum" servisinin etkin olması gerekir.
+Güvenlik nedenleriyle TopoDroid gibi genel bir uygulama GNSS'i kendi başına etkinleştiremez.
+Etkin değilse TopoDroid, ("Ayarlar" uygulaması üzerinden) etkinleştirmek isteyip istemediğinizi soran bir pencere gösterir.
+Pil ömründen tasarruf etmek için işiniz bittiğinde kapatmayı unutmayın.
+<br><p>
+
+Alanlar:
+<ul>
+<li><b>istasyon</b> adı</li>
+<li><b>açıklama</b></li>
+</ul>
+
+Düğmeler:
+<ul>
+<li><b>GNSS</b> coğrafi nokta konum belirlemesini başlatır/durdurur</li>
+<li><b>Görüntüle</b> noktayı bir harita uygulamasında gösterir</li>
+<li><b>Kaydet</b> noktayı kaydeder</li>
+</ul>
+
+Uydu ararken "GNSS" düğmesi kırmızı (veya yeşil) olur ve görüş alanındaki uydu sayısını gösterir.
+Yeterli uydu görüş alanına girdiğinde düğme yeşil olur ve koordinatlar aşağıda görüntülenir.
+Koordinat değerleri sabitlenene ve konum doğruluğu gösterilene kadar beklemelisiniz.
+Ardından "GNSS" düğmesine tekrar dokunarak GNSS konum alımını durdurun.<br><p>
+
+Bildirilen doğruluk telefon donanımına ve çevre koşullarına bağlıdır.<br>
+API-26 öncesi Android sürümlerinde yalnızca yatay doğruluk gösterilir.
+Android API-26 ve sonrasında hem yatay hem de düşey doğruluk gösterilir.<br><p>
+
+<b>Ayarlar</b><br>
+Hassas konum süresi: uygulamanın bir coğrafi noktanın hassas konumunu belirlemek için ne kadar süre çalışacağı [varsayılan 60 sn].<br><p>
+
+</body></html>

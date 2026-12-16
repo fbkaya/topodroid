@@ -1,0 +1,36 @@
+<html><body>
+
+<h4>TopoDroid ALT DİZİNLERİ</h4>
+
+Ölçüm verilerinin, kalibrasyon verilerinin ve çizimlerin nasıl depolandığına dair bazı arka plan bilgileri aşağıdadır.<br><p>
+
+Uygulama varsayılan temel dizinini <i>birincil harici depolamada</i> "Documents/TDX" olarak oluşturur.
+Uygulamayı kaldırdığınızda bu dizin silinmez.
+Bu dizinde uygulama, ölçüm verilerini, ölçüm çizim dosyalarını ve diğer ölçüm dosyalarını depolayan "distox14.sqlite" SQLite veritabanı ile birlikte "TopoDroid" ölçüm klasörünü oluşturur.<br><p>
+
+Uygulama ayrıca farklı dosya türleri için alt dizinler oluşturur.<br>
+Aşağıdaki alt dizinler yalnızca uygulamanın özel dizininde, yani
+<i>birincil harici depolamadaki</i> "Android/data/com.topodroid.TDX/files" içinde oluşturulur.
+<ul style="margin-top: 0">
+<li><b>bin</b>: donanım yazılımı (firmware) dosyaları (DistoX v. 2 ve BLE)</li>
+<li><b>ccsv</b>: dışa aktarılan kalibrasyonların CSV metin dosyaları (DistoX, Cavway)</li>
+<li><b>dump</b>: bellek döküm dosyaları (DistoX, Cavway)</li>
+<li><b>point</b>: nokta sembolü çizim araçları dosyaları</li>
+<li><b>line</b>: çizgi sembolü çizim araçları dosyaları</li>
+<li><b>area</b>: alan sembolü çizim araçları dosyaları</li>
+<li><b>man</b>: kullanım kılavuzu çevirisi</li>
+</ul>
+"bin", hem TopoDroid içinde bulunan fabrika dosyalarını hem de bir DistoX2'den okunan donanım yazılımı dökümlerini depolamak için kullanılır.<br>
+Kalibrasyon verilerini ve cihaz bilgilerini içeren "device10.sqlite" veritabanı bu dizindedir.<br><p>
+
+<!-- A <b>zip</b> folder is created in the project folder "TDX/TopoDroid". -->
+Her ölçüm için (ölçüm adıyla adlandırılmış) aşağıdaki klasörleri içeren bir ölçüm klasörü oluşturulur:
+<ul style="margin-top: 0">
+<li><b>audio</b>: <i>sesli</i> yorumlar (wav dosyaları)</li>
+<li><b>note</b>: ölçüm notları metin dosyası</li>
+<li><b>photo</b>: ölçüm fotoğrafları (jpg dosyaları)</li>
+<li><b>tdr</b>: ikili çizim dosyaları</li>
+<li><b>out</b>: dışa aktarılan dosyalar</li>
+</ul>
+
+</body></html>

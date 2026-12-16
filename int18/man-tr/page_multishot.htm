@@ -1,0 +1,36 @@
+<html>
+<body>
+
+<h4>ÇOKLU ATIŞ DÜZENLEME</h4>
+
+Bu iletişim kutusu, çoklu atış modundayken <u>Ölçüm Verileri penceresindeki</u> "ampul" düğmesiyle açılır.<br><p>
+
+Şu işlemlere sahiptir:
+<ul>
+<li>atış istasyonlarını yeniden numaralandırma. Seçilen ilk atış bir ana hat olmalıdır.<br>
+    İlk atışın istasyonları yeniden numaralandırmayı başlatmak için kullanılır. İletişim kutusunda değiştirilebilirler.
+    Her iki istasyon da girilirse, seçilen ilk atış bir ana hat olur ve sonraki seçili atışlar tutarlı bir şekilde yeniden numaralandırılır.
+    Yalnızca BAŞLANGIÇ (FROM) istasyonu girilirse (ve HEDEF (TO) istasyonu boş bırakılırsa), tüm atışlar yan ölçüm (splay) olarak yeniden numaralandırılır.
+</li>
+<li>istasyonları yer değiştirme</li>
+<li>atışlara (yapılandırılmış birimde) bir uzunluk <b>sapması (offset)</b> (pozitif veya negatif) ekleme. 0.1 m'den büyük bir sapma, atışları "değiştirilmiş" (tampered) olarak işaretler, yani kırmızı renkte görüntülenir</li>
+<li>yan ölçümleri renklendirme [T]<br>
+    Yalnızca yan ölçümler seçilmişse yan ölçüm rengi ayarlama etkindir, aksi takdirde devre dışıdır.<br>
+</li>
+<li>yan ölçümleri normal (-), enine kesit (X), yatay (H) veya düşey (V) olarak işaretleme. [T]</li>
+<li>yan ölçümleri plan görünümünde, kesit görünümünde veya her ikisinde gizleme. [T]</li>
+<li>atışlara uyan düzlemi hesaplama (yalnızca <u>Düzlem enterpolasyonu</u> seçeneği etkinse) [T]<br>
+    Tabaka düzleminin doğrultu ve eğim açısının (strike ve dip) hesaplanması, seçilen tüm atışların aynı BAŞLANGIÇ (FROM) istasyonuna sahip olmasını gerektirir. Aksi takdirde devre dışıdır.
+    Sonuç iletişim kutusunda gösterilir ve seçilen ilk atışın yorumuna eklenir (zaten varsa değiştirilir).
+</li>
+</ul>
+<br><p>
+
+Yan ölçüm renklendirme, işaretleme ve gizleme yalnızca seçilen tüm atışlar yan ölçüm ise ve "yan ölçüm renklendirme" ayarı etkinse kullanılabilir.
+<br><p>
+
+Tabaka düzlemi hesaplama yalnızca "düzlem uydurma" ayarı etkinse kullanılabilir.
+<br><p>
+
+</body>
+</html>

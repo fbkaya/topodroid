@@ -1,0 +1,76 @@
+<html><body>
+<h3>[12] GENEL BAKIŞ PENCERESİ</h3>
+
+<u>Genel Bakış penceresine</u>, <u>Çizim penceresinin</u> <i>genel bakış</i> menüsünden ulaşabilirsiniz.
+<br><p>
+
+<u>Genel Bakış penceresi</u>, <u>Çizim penceresinin</u> görünümüne bağlı olarak tüm çizimleri plan veya açılmış kesit görünümünde bir arada gösterir.
+<u>Genel Bakış penceresi</u> normal modda (tuval kaydırma ve yakınlaştırma) veya ölçme modunda olabilir.<br><p>
+
+<b>DÜĞMELER</b><br>
+<ul style="margin-top=0">
+<li><img src="btn_measure.png" width="36" border="1"> pencereyi "ölçme moduna" alır</li>
+<li><img src="btn_mode.png" width="36" border="1"> referans. Merkez hattı, yan ölçümler (splay), istasyon adları, çizim ızgarası ve ölçek çubuğunun görünümünü açıp kapatma penceresi.</li>
+<li><img src="btn_angle.png" height="36" border="1"> ölçüm. "Açı" modunda iki nokta arasındaki mesafe ve açı; "çoklu çizgi" modunda düğüm noktalarına dokunularak çizilen çoklu çizginin toplam uzunluğu ölçülür</li>
+<li><img src="btn_undo.png" width="36" border="1"> geri al. Çoklu çizginin son noktasını kaldırır</li>
+</ul>
+<br><p>
+
+Pencere <i>ölçme modundayken</i> ilk düğme parlak yeşil renkte görünür.
+Bu modda çizim, ekranın köşelerinden sürüklenerek kaydırılabilir
+ve yakınlaştırma düğmeleriyle (etkinse) yakınlaştırılabilir.
+<br><p>
+
+<h4>Doğru parçası ölçümü</h4>
+<u>Genel Bakış penceresi</u> ölçme modundayken tuval üzerindeki iki nokta arasındaki mesafeyi ölçebilirsiniz.
+Bunun için önce ilk noktaya dokunun: bu nokta pembe daire içinde artı işareti olarak gösterilir. Ardından
+ikinci noktaya dokunun: bu nokta mavi bir artı işaretiyle gösterilir ve 2B mesafe, X ve Y eksenleri boyunca farklar ile azimut (plan) veya eğim (açılmış kesit) değerleriyle birlikte başlık çubuğunda görünür.
+Mesafe birimi varsayılan olarak çizim ızgarası birimidir (metre, yarda, 2-ft veya dm), ancak ilgili ayarla m veya ft olarak değiştirilebilir.
+Açı, geçerli açı birimindedir (derece veya grad).<br>
+Sonraki her dokunuş ikinci noktayı (ve ölçüm değerlerini) değiştirir.<br><p>
+
+Ölçümü bitirmek için "ölçme modu" düğmesine dokunun.<br><p>
+
+Mesafe tuval düzleminde hesaplanır. Plan görünümünde bu yatay mesafedir. Açılmış kesit görünümünde Y ekseni farkı kot (yükseklik) farkıdır.<br><p>
+
+<h4>Çoklu çizgi ölçümü</h4>
+"Çoklu çizgi" ölçümü, mağaranın "uzunluğu" hakkında merkez hattının uzunluğundan daha anlamlı bir tahmin elde etmek için kullanışlıdır.
+Çoklu çizginin başlangıcına dokunun; sonraki dokunuşlar çoklu çizginin düğüm noktalarını işaretler.
+Hata yaparsanız son noktaları tek tek kaldırmak için <i>geri al</i> düğmesine dokunun.<br><p>
+
+Başlık çubuğunda iki uç nokta arasındaki mesafe, çoklu çizgi uzunluğu, uç noktalar arasındaki X-Y yer değiştirmesi ve açı gösterilir.<br><p>
+
+<img src="polyline.png" alt="polyline measure">
+<br><p>
+
+<b>MENÜLER</b><br>
+<ul style="margin-top=0">
+<li>Pencereyi kapat</li>
+<li>Dışa aktar [T]</li>
+<li>Ayarlar</li>
+<li>Yardım</li>
+</ul>
+<br><p>
+
+<b>Dışa aktar</b><br>
+Genel bakış aşağıdaki biçimlerde dışa aktarılabilir:
+<ul>
+<li><i>Therion</i></li>
+<li>SVG</li>
+<li>DXF (<i>LibreCAD</i>)</li>
+<li>shapefile (<i>QGIS</i>)</li>
+<li>xvi (<i>xtherion</i>)</li>
+<li>PDF</li>
+</ul><br>
+
+<i>Therion</i> dışa aktarımında her çizim bir "pafta"ya (scrap) eşlenir.
+Diğer dışa aktarma biçimlerinde çizimler tek bir çizim içine yerleştirilir.<br>
+İstasyon noktaları <i>Therion</i> dışa aktarımına otomatik olarak dahil edilmez; yalnızca kullanıcı tanımlı istasyonlar eklenir.<br>
+SVG, DXF, shapefile, PDF ve xvi dışa aktarımlarına istasyonlar otomatik olarak eklenir.<br>
+"Kesit" (section) noktaları varsa enine kesitler de dahil edilir.
+<br><p>
+
+<a href="manual11.htm">&lt; Enine kesitler</a> |
+<a href="manual13.htm">İçe/Dışa Aktarma &gt;</a>
+
+</body></html>

@@ -1,0 +1,105 @@
+<html><body>
+<h3>[1] GİRİŞ</h3>
+
+<h4>Kullanım profili</h4>
+TopoDroid arayüzü, etkinleştirilen eylem sayısına göre farklılık gösteren beş kullanım profiline sahiptir.
+<ul style="margin-top=0">
+<li><b>Temel</b> düzeyde [B] çizim yalnızca çizgilerle sınırlıdır ve düzenleme eylemleri yoktur.</li>
+<li><b>Normal</b> düzey [N], ayrıntılı bir mağara ölçümü için gerekli tüm işlevleri içerir.</li>
+<li><b>Gelişmiş</b> düzey [A], ek olarak gelişmiş işlevlere sahiptir.</li>
+<li><b>Uzman</b> düzey [E], tüm işlevleri içerir.</li>
+<li><b>Test edici</b> düzeyi [T] yalnızca test amaçlıdır. Kısmen hata ayıklanmış, test edilmemiş özellikler içerir ve uygulamanın çökmesine neden olabilir.</li>
+<li><b>Geliştirici</b> düzeyindeki [D] özellikler yalnızca uygulamanın hata ayıklama (debug) derlemesinde etkindir.</li>
+</ul><br>
+
+Varsayılan olarak TopoDroid'de yalnızca <b>normal</b> işlevler etkindir; ancak programdan çıkmadan ihtiyaçlarınıza göre düzey değiştirebilirsiniz.
+Bu kılavuz TopoDroid'in tamamını açıklamaktadır.
+"Temel" düzeyin üzerindeki özellikler (genellikle) düzeyin baş harfi ile işaretlenmiştir: [N], [A], [E] veya [T].<br><p>
+
+<h4>Pencereler</h4>
+TopoDroid, diğer uygulama etkinliklerine geçebileceğiniz bir <u>Ana pencere</u>ye sahiptir. Başlıca etkinlikler şunlardır:
+<ul style="margin-top=0">
+<li><b>Ölçüm</b> veri yönetimi (<u>Ölçüm Bilgisi</u> ve <u>Ölçüm Verileri</u> pencereleri).</li>
+<li><b>Çizim</b> hazırlama (<u>Çizim penceresi</u>), Ölçüm penceresinin bir alt penceresidir.</li>
+<li><b>3B görüntüleyici</b>.</li>
+<li><b>Cihaz</b> işlevleri (<u>Cihaz penceresi</u>).</li>
+<li>DistoX/Cavway <b>Kalibrasyonu</b> (<u>Kalibrasyon Bilgisi</u> ve <u>Kalibrasyon Verileri</u> pencereleri), Cihaz penceresinin bir alt penceresidir.</li>
+<li><b>Mağara projeleri</b>.</li>
+</ul><br>
+
+<img src="windows.png"><br><p>
+
+TopoDroid pencerelerinin üst kısmında en sık kullanılan eylemler için kaydırılabilir bir düğme çubuğu, sağ üst köşede ise bir menü düğmesi bulunur.
+İletişim kutularında genellikle bir onay düğmesi (<i>Tamam</i> veya <i>Kaydet</i>) yer alır.
+Her ikisi de mevcutsa, <i>Tamam</i> girilen verileri kaydeder ve iletişim kutusunu kapatır; <i>Kaydet</i> ise verileri kaydeder ve yeni bir giriş için iletişim kutusunu açık tutar.<br>
+İletişim kutularında ayrıca bir <i>geri</i> (veya <i>iptal</i>) düğmesi bulunabilir. Bu düğme yoksa, Android'in <i>GERİ</i> düğmesi değişiklikleri kaydeder ve iletişim kutusunu kapatır.
+Aksi takdirde yalnızca iletişim kutusunu kapatır.<br><p>
+
+
+<h4>Yardım ve kullanıcı kılavuzu</h4>
+TopoDroid pencerelerinin sağ üst köşesinde bir menü düğmesi (üç dikey nokta) bulunur. Son menü öğesi, pencere düğmelerinin ve menülerinin işlevleri hakkında hızlı yardım açar.
+Hızlı yardım iletişim kutusunun sağ üst köşesinde, kullanıcı kılavuzunu ilgili sayfadan açan bir "kitap" düğmesi vardır.
+Simgeye uzun dokunmak kılavuzu ilk sayfadan açar.<br>
+Android cihazınızda bir <i>Menü</i> tuşu varsa, kılavuz sayfasını açmak için bunu da kullanabilirsiniz.<br>
+<br><p>
+
+İletişim kutuları için donanım <i>Ses Açma</i> tuşu, <i>Kullanıcı Kılavuzu</i>nu ilgili sayfadan açar.
+Android cihazınızda bir <i>Menü</i> tuşu varsa, bunu da kullanabilirsiniz.<br>
+Eylem düğmeleri satırı biraz daha koyu renkli olan iletişim kutularında, bu satıra uzun dokunarak kılavuz sayfası açılabilir.<br><p>
+
+
+<h4>Ayarlar</h4>
+TopoDroid çok sayıda ayara sahiptir.
+Bunlar kategorilere ve alt kategorilere ayrılmıştır:
+<ul>
+<li>Genel</li>
+<li>İçe/Dışa Aktarma</li>
+<li>Ölçüm verileri</li>
+<li>Çizim</li>
+<li>Cihazlar ve kalibrasyon</li>
+<li>3B görüntüleyici</li>
+<!-- li>Cave projects</li -->
+</ul><p>
+
+<u>Tercihler penceresi</u>nde görüntülenen ayarlar kullanım profiline bağlıdır.<br><p>
+
+Sayısal ayarların minimum ve maksimum değerleri olabilir.
+Girilen değer sınırların dışındaysa, ayara ilgili sınır değeri atanır.<br><p>
+
+Uygulama ayarları düz metin biçiminde "settings.txt" dosyasına dışa aktarılabilir.
+Dosya, uygulamanın özel Files klasöründe saklanır.
+Ayarlar daha sonra bu dosyadan değerler içe aktarılarak sıfırlanabilir.<br><p>
+
+
+<div style="font-size: 90%">
+Özel/ileri düzey ayarlar [G] ile işaretlenmiştir.
+Bunlar <a href="page_geek.htm">İkincil ayarlar</a> bölümünde toplanmıştır.
+</div>
+<br><p>
+
+
+<h4>Metin ve Düğme boyutu</h4>
+"Metin Boyutu" ayarı, özellikle ölçüm listesi, atış listesi ve kalibrasyon verileri listesi olmak üzere liste metin girişlerinin boyutunu belirler.<br>
+Düğmelerin boyutu için beş seçenek vardır: "küçük", "normal", "orta", "büyük" ve "çok büyük". "Normal" boyut cep telefonları (5" ekran) için uygundur ve varsayılandır. "Büyük" boyut tabletler (7" ekran) içindir.<br><p>
+
+<h4>Çizim araçları (palet)</h4>
+TopoDroid, dahili olarak çok sayıda çizim aracıyla birlikte gelir.
+Varsayılan olarak yalnızca en temel araçlar etkindir.
+İhtiyaç duydukça <u>Ana pencere</u>deki <i>palet</i> düğmesi ile daha fazla aracı etkinleştirebilirsiniz.
+Bu sayede TopoDroid'in "sembol diline" azar azar alışabilirsiniz.
+<br><p>
+
+Palete ek çizim aracı setleri yüklenebilir [G].
+Ayrıca özel araçlar oluşturulup palete eklenebilir ve kullanılmayan araçlar kaldırılabilir.<br><p>
+
+
+<a href="page_subdirs.htm">TopoDroid alt dizinleri</a><br>
+<a href="page_database.htm">TopoDroid veritabanları</a><br>
+<a href="page_aux.htm">Yardımcı uygulamalar</a><br>
+
+<p>
+
+<a href="manual00.htm">&lt; Ön Söz</a> |
+<a href="manual02.htm">Ana pencere &gt;</a>
+
+</body></html>
