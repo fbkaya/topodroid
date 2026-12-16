@@ -11,6 +11,7 @@ name-pt ralo
 name-ro drenaj
 name-ru водосток
 name-sk odtok
+name-tr drenaj_kanalı
 th_name drain
 group water-flow
 color 0x3399ff

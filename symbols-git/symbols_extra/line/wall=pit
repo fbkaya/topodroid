@@ -10,6 +10,7 @@ name-hu aknafal
 name-pt parede_poço
 name-ro perete_puț
 name-ru стена_отвеса
+name-tr kuyu_duvarı
 th_name wall:pit
 group wall
 color 0xff0000 0xff

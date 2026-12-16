@@ -1,0 +1,27 @@
+<html><body>
+
+<h4>SON HARİTA</h4>
+
+Bu bölüm, son haritayı hazırlamak için <i>Therion</i> veya <i>cSurvey</i> kullanımını açıklamaktadır.<br><p>
+
+<b>Therion</b><br>
+<i>Therion</i> projesini derlemek istiyorsanız, aşağıdaki kadar basit olabilecek bir <i>thconfig</i> dosyası sağlamanız gerekir:<br>
+<code>
+   source my_survey.th
+<br>
+   export map -proj plan -o my_cave_p.pdf
+<br>
+   export map -proj extended -o my_cave_s.pdf
+</code><br><p>
+
+Ölçüm verilerini <i>Therion</i> ".th" dosyası olarak, ölçüm çizimlerini ise <i>Therion</i> ".th2" dosyaları olarak dışa aktarmış olmanız gerekir.<br>
+Veri dosyası, çizim dosyalarını dahil etmek için komutlar içerir. Ancak bunlar yorum satırı halindedir ve başlarındaki yorum işaretini kaldırmanız gerekir.<br>
+Veri dosyası, her çizim (pafta/scrap) için bir harita tanımlama komutları içerir. Basit ölçümler için bunları yorum satırı olarak bırakabilirsiniz.<br><p>
+
+Alternatif olarak çizimleri <i>Therion</i> ".xvi" dosyaları olarak dışa aktarabilir ve <i>xtherion</i> kullanarak yeniden çizebilirsiniz.<br><p>
+
+<b>cSurvey</b><br>
+Çizimi <i>cSurvey</i> ".csx" dosyası olarak dışa aktarın.<br>
+Dışa aktarılan dosyayı <i>cSurvey</i> ile açın: veri tablosu ölçüm verileriyle doldurulmuş ve çizimler <i>cSurvey</i> çizim tuvalinde düzgün bir şekilde hizalanmış olarak açılacaktır.<br><p>
+
+</body></html>

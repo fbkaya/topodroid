@@ -1,0 +1,141 @@
+<html>
+<body>
+
+<h4>DistoX BAŞVURU KILAVUZU</h4>
+
+<i>Burada DistoX işlevlerinin bir özeti yer almaktadır.<br>
+Resmi kullanıcı kılavuzlarına http://paperless.bheeb.ch adresinden ulaşabilirsiniz.</i>
+<br><p>
+
+PIN kodu:<br>
+DistoX otomatik olarak eşleşmezse dört sıfırdan oluşan "0000" PIN kodunu kullanın.<br><p>
+
+Hata kodları:<br>
+<ul>
+<li>252: sıcaklık çok yüksek</li>
+<li>253: sıcaklık çok düşük</li>
+<li>255: sinyal çok zayıf</li>
+<li>256: sinyal çok güçlü</li>
+<li>257: arka plan ışığı çok fazla</li>
+<li>260: lazer ışını kesildi</li>
+</ul>
+<br><p>
+
+Temel işlevler:<br>
+<ul>
+<li>DIST: açma / lazeri başlatma / ölçüm yapma</li>
+<li>CLR: geçerli işlemi iptal etme, lazeri kapatma</li>
+<li>CLR (2 sn): cihazı kapatma</li>
+<li>MEM: bellek kayıtları</li>
+<li>REF: mesafe referansını değiştirme</li>
+</ul>
+<br><p>
+
+<h3>DistoX2 /DistoXBLE - X310</h3>
+
+<ul>
+<li>TIMER (lazer açık): zamanlayıcıyı başlatma (otomatik ölçüm)</li>
+<li>TIMER (lazer kapalı): zamanlayıcı aralığını ayarlama (PLUS/MINUS ile)</li>
+<li>SMART: ek ölçüm bilgisi</li>
+<li>FUNC: cihaz bilgisi</li>
+</ul>
+<br><p>
+
+İki saniye (tuşlara birlikte basılı tutma):<br>
+<ul>
+<li>DIST (lazer açıkken): ölçüm yapma</li>
+<li>CLR: kapatma</li>
+<li>CLR-SMART: kalibrasyon modunu açma/kapatma</li>
+<li>CLR-MEM: gönderilmemiş belleği temizleme</li>
+<li>CLR-FUNC: Bluetooth'u açma/kapatma</li>
+<li>CLR-MINUS: kilitli kapatma</li>
+<li>REF: ön referans</li>
+<li>REF-FUNC: arka referans</li>
+<li>REF-PLUS: ekran ışığını açma/kapatma</li>
+<li>REF-MINUS: bip sesini açma/kapatma</li>
+<li>MEM: mesafe birimleri</li>
+<li>MEM-SMART: açı birimleri (deg/grad)</li>
+<li>MEM-FUNC: sessiz modu açma/kapatma (atış aktarılmaz)</li>
+<li>MEM-MINUS: geri atış (backsight) modunu açma/kapatma [2.4]</li>
+<li>SMART-MINUS: üçlü atış kontrolünü açma/kapatma [2.4]</li>
+<li>DIST-PLUS: sürekli ölçüm, CLEAR ile kapatma [2.6]</li>
+</ul>
+<br><p>
+
+Beş saniye (tuşlara birlikte basılı tutma):<br>
+<ul>
+<li>FUNC-SMART: pil türünü değiştirme</li>
+<li>FUNC-CLR-MEM: fabrika ayarlarına sıfırlama</li>
+<li>DIST-PLUS-MINUS (cihazı açarken): önyükleyici (bootloader) modu</li>
+</ul>
+<br><p>
+
+
+Ek ölçüm bilgisi (SMART tuşu):<br>
+<ol>
+<li>azimut, yatay (H) mesafe, düşey (V) mesafe, mesafe</li>
+<li>yuvarlanma (roll), eğim açısı (dip)</li>
+<li>M, G</li>
+<li>dahili ivmeölçer ham x,y,z (*)</li>
+<li>ayrı ivmeölçer ham x,y,z (*)</li>
+<li>manyetik ham x,y,z (*)</li>
+</ol>
+<br>
+
+<ol>
+<li>birleşik ivmeölçer x,y,z</li>
+<li>manyetik x,y,z</li>
+<li>dahili ivmeölçer x,y,z (*)</li>
+<li>ayrı ivmeölçer x,y,z (*)</li>
+</ol>
+<br>
+(*) yalnızca son veri için, bellek verileri için değil<br><p>
+
+Cihaz bilgisi (FUNC tuşu):<br>
+<ol>
+<li>pil</li>
+<li>donanım/aygıt yazılımı (hw/fw) sürümü, seri numarası</li>
+<li>ekran ışığı seviyesi (1:10) [2.3]</li>
+<li>bip sesi tonu (0:5) [2.6]</li>
+<li>uç parça (endpiece) sapması (-126:127) [2.3]</li>
+</ol>
+<br><p>
+
+<h3>DistoX - A3</h3>
+
+<ul>
+<li>AREA (arka ref.): sürekli azimut+eğim gösterimi (*)</li>
+<li>AREA+REF (ön ref.): sürekli yuvarlanma (roll)+eğim açısı (dip) gösterimi (*)</li>
+<li>AREA+AREA: aygıt yazılımı (firmware) sürümü ve seri numarası</li>
+<li>UNITS: ekran ışığını açma/kapatma</li>
+<li>AREA+AREA+REF+REF+CLR: sessiz modu açma/kapatma</li>
+<li>MEM[10 kez]+UNITS: kalibrasyon modunu açma/kapatma</li>
+</ul>
+(*) Bu modda ölçüm almayın
+<br><p>
+
+İki saniye:<br>
+<ul>
+<li>UNITS (arka ref. modunda): mesafe birimleri</li>
+<li>UNITS (ön ref. modunda): açı birimleri / BT döngüsü</li>
+</ul>
+<br>
+
+Beş saniye (tuşlara birlikte basılı tutma):<br>
+<ul>
+<li>CLR-PLUS: bip sesini açma/kapatma</li>
+</ul>
+<br>
+
+"Açı birimleri / Bluetooth" döngüsü (UNITS tuşu)<br>
+<ul>
+<li>pusula kapalı, BT kapalı</li>
+<li>pusula açık (deg), BT kapalı</li>
+<li>pusula açık (grad), BT kapalı</li>
+<li>pusula açık (deg), BT açık</li>
+<li>pusula açık (grad), BT açık</li>
+</ul>
+<br><p>
+
+</body>
+</html>

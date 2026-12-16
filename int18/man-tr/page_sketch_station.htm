@@ -1,0 +1,85 @@
+<html><body>
+
+<h4>ÇİZİM İSTASYONU</h4>
+
+Bu iletişim kutusu, <u>Kroki çizim</u> penceresinde <i>Özellikleri düzenle</i> düğmesine dokunduğunuzda açılır.
+İstasyonun çizim başlangıç noktasına göre konumunu — Doğu, (manyetik) Kuzey ve Z (yukarı doğru) — ve istasyon açıklamasını (düzenlenebilir alan) görüntüler [T].
+<br>
+
+İşlemler:
+<ul>
+<li>istasyon açıklamasını girin veya düzenleyin ve kaydedin [T]</li>
+<li>istasyonu "etkin" yapın, yani ölçüme bu istasyondan devam edin.</li>
+<li>gizlenmiş merkez hattını gösterin (varsa)</li>
+<li>istasyondaki yan ölçümlerin (splay) gösterilmesini/gizlenmesini zorlayın</li>
+<li>istasyonda enine kesit düğmeleri</li>
+<li><a href="page_saved_station.htm">kayıtlı istasyon</a> iletişim kutusuna gidin [A]</li>
+</ul>
+
+<b>Etkin istasyon</b><br>
+"Etkin" istasyon, bir sonraki indirilen atışların bağlanacağı istasyondur. Bir ana hat indirildiğinde (veya eklendiğinde) yeni istasyon "etkin" istasyon olur. "Etkin" istasyonu değiştirerek ölçümün ortasındaki bir istasyondan ölçüme devam edebilirsiniz. Etkin istasyon, atış veri listesinde yeşil renkle gösterilir.<br><p>
+
+<b>Merkez hattını gizleme</b><br>
+Merkez hattının bazı bölümlerini gizlemek, ölçüm karmaşık olduğunda veya kendi üzerine bindiğinde kullanışlıdır.
+Bu durumda bir istasyonun ötesinde kalan kısmı gizleyerek yalnızca merkez hattının ilgili bölümünü görmek faydalıdır.
+Bir istasyonun ötesindeki merkez hattı gizlendiğinde, istasyon vurgulanır:
+gizlenen merkez hattı istasyon ile çizim başlangıç istasyonu arasında kalıyorsa mor, aksi halde kırmızı renkte görünür.
+"Kırmızı" bir istasyonun arkasındaki merkez hattı bölümünde bulunan istasyonlar otomatik olarak <i>Therion</i> istasyon noktası olarak kaydedilmez. Bu nedenle, çizim başlangıç istasyonunu pafta (scrap) içinde seçip istasyonları engel (barrier) olarak işaretleyerek pafta dosyasında gereksiz istasyonların yer almasını önleyebilirsiniz.
+<br>
+Merkez hattının görünümü, ana hat atışlarının özellik düzenleme iletişim kutusu aracılığıyla sınırlandırılabilir.
+İstasyonun ötesindeki merkez hattı gizlendiğinde, istasyon düzenleme iletişim kutusunda bunu geri alıp tekrar göstermek için bir düğme bulunur.<br><p>
+
+<img src="hiding_stations.png" alt="istasyonları gizleme"><br><p>
+
+<b>İstasyon yan ölçümleri (splays)</b><br>
+İstasyon yan ölçümlerinin görünümü, çizimin genel ayarını geçersiz kılacak şekilde zorlanabilir.
+Gösterme zorlanırsa, yan ölçümler genel olarak gizli olsalar bile gösterilir.
+Gizleme zorlanırsa, yan ölçümler genel olarak görüntüleniyor olsalar bile gösterilmez.<br>
+Bu bayrak yan ölçümlerin düzenleme seçimini ETKİLEMEZ; yeşil seçim noktaları her zaman
+genel ayara göre görüntülenir.<br><p>
+
+<b>İstasyonda enine kesit (At-station x-section)</b><br>
+İstasyonlarda enine kesitler oluşturulabilir.
+Plan görünümünde bunlar düşey düzlemdedir (düzlemleri azimut ile belirlenir).
+Profil görünümünde enine kesitin bir eğimi olabilir. Ancak "istasyonlar" onay kutuları aracılığıyla seçildiklerinde,
+ana hatların eğimi belirtilen bir değerin (bir ayar) altındaysa düşey, aksi halde
+yatay olurlar.
+<br>
+
+İstasyona yalnızca iki ana hat bağlıysa, enine kesitin düzlemi TopoDroid tarafından
+iki ana hat arasındaki açının açıortayı olarak çıkarılabilir. Yalnızca tek bir ana hat varsa düzlem ana hata diktir.
+Enine kesitin bakış yönündeki belirsizliği gidermek için,
+yönü yakındaki iki istasyon (veya istasyonun kendisi ile yakındaki istasyon) arasında bir ok olarak belirten iki düğme vardır.
+<br>
+
+Son düğme ile kullanıcı enine kesit yönünü
+<!-- pointing with the <a href="page_photo_dialog.htm">TopoDroid camera</a>, -->
+Android pusulası ile seçebilir.
+<br><p>
+
+<!--
+At-station x-sections can be "private" to the sketch in which they have been defined or shared
+among all the sketches. In the latter case, in all the sketches the edit dialog of the station opens
+the same x-section. In the former case, an at-station x-section is re-opened only through
+the station edit dialog in the sketch where it has been defined.<br><p>
+
+In either case the x-section is exported only in the sketch that contains the section-point,
+ie, in the sketch where is has been defined.<br><p>
+
+The choice between "private" and "shared" at-station x-sections is made when the survey is created
+and cannot be modified afterward. When at-station x-sections are private, you may enter a nickname to
+distinguish x-sections at the same station in different sketches.
+<br><p>
+-->
+
+Plan görünümündeki bir istasyon enine kesitinin adı "survey_name", "xs", "station_name"
+ve enine kesitler özel (private) ise "sketch_name" bileşenlerinden oluşur. Örneğin "survey-xs-0-1p".
+Profil görünümündeki bir istasyon enine kesitinin adında "xs" yerine "xh" bulunur.
+<br><p>
+
+İstasyonda enine kesitler de tıpkı kesit çizgisi enine kesitleri gibi bir açıklamaya sahip olabilir.<br><p>
+
+<i>Kesit noktasını</i> (section-point) silmek, istasyon enine kesitini kaldırmaz.<br>
+İstasyon enine kesiti yalnızca istasyon iletişim kutusu aracılığıyla silinir.<br><p>
+
+</body></html>

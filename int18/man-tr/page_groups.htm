@@ -1,0 +1,43 @@
+<html><body>
+
+<h4>KALİBRASYON VERİ GRUPLARI</h4>
+
+Bu iletişim kutusu, <u>Kalibrasyon Verileri penceresindeki</u> <i>Grup</i> düğmesinden açılır.<br><p>
+
+Kalibrasyon katsayılarını hesaplamadan önce, kalibrasyon verileri aynı azimut ve eğime (ancak farklı yuvarlanma açısına) sahip veri gruplarına ayrılmalıdır.<br>
+Yanlış bir grup atamasının kalibrasyon katsayılarının hesaplanmasında başarısızlığa yol açabileceğini unutmayın (genellikle algoritmada çok fazla yineleme nedeniyle).<br><p>
+
+Gruplar 1'den başlayan bir tam sayı ile tanımlanır.<br>
+Numarası 0 veya negatif olan bir veri listelenir,
+ancak negatif gruplu veriler kalibrasyon katsayılarının hesaplanmasından hariç tutulur.<br><p>
+
+Tek sayılı gruplardaki veriler mavi, çift sayılı gruplardaki veriler turuncu renkle gösterilir.
+0 veya negatif gruplu veriler gri renkle gösterilir.<br><p>
+
+"Silinmiş" olarak işaretlenen veriler normalde listelenmez ve listelenseler bile hem grup atamasından
+hem de katsayı hesaplamasından hariç tutulurlar.<br><p>
+
+Her kalibrasyon verisine grup numarasını elle atayabilir (<i>Kalibrasyon verisi düzenleme</i> iletişim kutusuyla)
+veya TopoDroid'in grup numaralarını sizin yerinize atamasına izin verebilirsiniz.
+<br><p>
+
+İki otomatik grup atama politikası vardır:
+<ol>
+<li><i>TopoDroid</i>: her grup için dörder veri;</li>
+<li><i>PocketTopo</i>: ilk 16 veri için dörder dörder (dört grup), ardından her veri kendi başına bir gruptur;</li>
+<!-- li>groups based on the relative angle distance (direction difference).</li -->
+</ol>
+<br>
+İki politika eşdeğer kalibrasyonlar verir, ancak
+<i>TopoDroid</i> politikasıyla uygulama, kalibre edilmiş verilerin beklenen değerlerden sapmasını daha fazla veri üzerinde hesaplayabilir
+ve artık hatalar için daha dolgun bir histogram oluşturabilir.
+<br><p>
+
+Eylemler:
+<ul>
+<li><i>Grupları sıfırla</i>: tüm veri grupları sıfırlanır</li>
+<li><i>Tamam</i>: gruplar atanır (yalnızca grubu olmayan silinmemiş verilere)</li>
+</ul>
+<br><p>
+
+</body></html>

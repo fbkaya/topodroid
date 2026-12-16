@@ -4,6 +4,7 @@ name-pt sondagem_fechada
 name-ru скважина_закрытая
 name-ro foraj-închis
 name-hu fúrólyuk-lezárt
+name-tr kapalı_sondaj
 th_name borehole-closed
 color 0xff9933
 csurvey 0 0 0

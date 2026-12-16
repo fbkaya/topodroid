@@ -1,0 +1,65 @@
+<html><body>
+
+<h4>KROKİ İSTATİSTİKLERİ</h4>
+
+Bu iletişim kutusu, <u>Çizim penceresindeki</u> (plan veya kesit görünümü) <i>İstatistikler</i> menüsünden açılır.
+Hem veri indirgeme istatistiklerini hem de kroki ile ilgili istatistikleri görüntüler.<br><p>
+
+Veri indirgeme istatistikleri şunlardır:
+<ul>
+<li><i>Ana hatlar</i>: (normal) ana hat sayısı, kroki ana hatları toplam uzunluğu, kesit ve plan görünümü mağara ana hatları toplam uzunlukları.</li>
+<li><i>Yinelenen atışlar</i>: yinelenen ana hat sayısı ve bunların toplam uzunluğu.</li>
+<li><i>Yüzey atışları</i>: yüzey ana hatları sayısı ve bunların toplam uzunluğu.</li>
+<li><i>Yan ölçümler</i>: yan ölçüm (splay) sayısı ve kroki yan ölçüm sayısı.</li>
+<li><i>İstasyonlar</i>: istasyon sayısı ve kroki istasyon sayısı.</li>
+<li><i>Ana hat sigma</i>: tekrarlanan atışlar arasındaki ortalama konum hatası.</li>
+<li><i>Ölçüm uzunluğu</i>: işaretlenmiş veya tekrarlanan ana hatlar hariç ana hatların uzunluğu.</li>
+<li>
+  <i>Bağlantısız atışlar</i>: krokiye bağlı olmayan atışların sayısı (varsa) ve bunların toplam uzunluğu.
+  Bu satıra dokunmak bağlantısız atışların listesini içeren iletişim kutusunu açar.</li>
+<li>
+  <i>Döngüler</i>: varsa döngü sayısı (geri atış döngüleri dahil).
+  Bu öğe yalnızca tanımlı en az bir poligon (döngü) varsa gösterilir.
+</li>
+<li>
+  <i>Bileşenler</i>: 1'den büyükse bağlantısız ölçüm bileşenlerinin sayısı.
+  Ana hatların tümü tek bir ölçümde birbirine bağlıysa bu değer 1'dir.
+</li>
+<li><i>Kroki başlangıç istasyonu</i>: kroki başlangıcı (sıfır istasyonu).</li>
+<li><i>Kroki uzunluğu</i>: merkez hattı uzunluğu.</li>
+<li><i>3D uzunluk</i>: kesit görünümü (3D) merkez hattı uzunluğu.</li>
+<li><i>Plan uzunluğu</i>: plan görünümü merkez hattı uzunluğu.</li>
+<li><i>B D K G</i>: kroki uzanımı (Batı, Doğu, Kuzey ve Güney).</li>
+<li><i>Kroki kot farkı</i>: kroki merkezine (yeniden merkezlenmedikçe kroki başlangıcı) göre hem pozitif hem de negatif kroki kot farkları.</li>
+<li><i>Mağara kot farkı</i>: kroki başlangıcına göre mağara kot farkı.</li>
+<li><i>Açı hataları</i>: aynı ana hattın atışları arasındaki ortalama açı hatası [derece].</li>
+<li>poligon sayısı, kapanma dengelemesinde kullanılanlar ve kullanılmayanlar</li>
+</ul>
+
+<p>
+Diyez işareti (#) ile ayrılmış iki değer olduğunda, ilk değer toplam ölçüm değeridir; ikincisi ise veri indirgeme değeridir, yani krokinin referans istasyonunu içeren bağlı bileşenin değeridir.
+Ölçüm merkez hattı verileri birden fazla bağlı bileşen içerdiğinde bu iki değer farklı olur.
+</p>
+
+Her poligon (döngü) için:
+<ul>
+<li>kapanma atışı</li>
+<li>poligon atış sayısı</li>
+<li>kapanma hatası: toplam poligon uzunluğu üzerinden 3D hata uzunluğu</li>
+<li>yatay ve düşey hata uzunlukları</li>
+<li>yüzde hata: hata ile poligon uzunluğu arasındaki oran</li>
+<li>tahmini atış açı hatası [derece]. Bu, hatanın atış sayısının kareköküyle çarpılıp uzunluğa bölünmesiyle elde edilir.
+Radyan cinsinden sonuç dereceye dönüştürülür.</li>
+</ul>
+<br><p>
+
+Poligon kapanması girişine dokunmak, metni kapanma hatası ile poligon istasyonları listesi arasında değiştirir.<br><p>
+
+Uzunluklar, uygulama ayarlarında belirlenen birimdedir.<br><p>
+
+<b>Kot farkları</b><br>
+Kroki yeniden merkezlenmedikçe kroki merkezi, kroki başlangıcıdır.<br><p>
+Mağara kot farkı, "yüzey", "yinelenen" veya "yorumlanmış" olmayan ölçüm verilerini içerir.
+Yan ölçümleri (splay) de içerir; bu nedenle "yüzey" yan ölçümleri aldıysanız bunları "yüzey" olarak işaretlemeniz gerekir.<br><p>
+
+</body></html>

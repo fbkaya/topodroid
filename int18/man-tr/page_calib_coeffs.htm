@@ -1,0 +1,51 @@
+<html><body>
+
+<h4>KALİBRASYON KATSAYILARI</h4>
+
+Bu iletişim kutusu, <b>G</b> ve <b>M</b> vektörleri için doğrusal kalibrasyon dönüşümlerinin 24 katsayısını (her biri için 12 katsayı) ve doğrusal olmayan terimlerin 3 katsayısını (yalnızca DistoX2 v. 2.3 veya üzeri) görüntüler.<br><p>
+
+Üç farklı durumda kullanılır:
+<ul>
+<li><u>Cihaz penceresi</u>ndeki <i>Oku</i> düğmesi, DistoX/Cavway cihazından okunan katsayıları görüntüler.</li>
+<li><u>Kalibrasyon Bilgisi penceresi</u>ndeki <i>Oku</i> düğmesi, veritabanında saklanan katsayıları görüntüler.</li>
+<li><u>Kalibrasyon Verileri penceresi</u>ndeki <i>Hesapla</i> düğmesi, hesaplanan katsayıları görüntüler.</li>
+</ul>
+
+Kalibrasyon bilgileri (hatalar, yinelemeler, eğim açısı) mevcutsa iletişim kutusu ayrıca şunları da gösterir:
+<ul>
+<li>kalibrasyon verilerinin artık hatalarına ait histogram,</li>
+<li>ortalama hata [derece]</li>
+<li>özgün algoritmanın "delta" değeri</li>
+<li>hata dağılımının standart sapması [derece]</li>
+<li>azami hata [derece],</li>
+<li>kalibrasyon hesaplamasının aldığı yineleme sayısı,</li>
+<li>manyetik alan ile düşey arasındaki ortalama açı [derece]</li>
+<li>her gruptaki verilerin G vektörleri kullanılarak hesaplanan yatış (roll) açıları ile M vektörleri kullanılarak hesaplananlar arasındaki ortalama fark [derece]</li>
+<li>yalnızca çift sensörlü cihazlar için, iki sensör arasındaki cihaz yönü farklarının istatistikleri (ortalama, standart sapma ve azami [derece]).</li>
+</ul><br><p>
+
+Bazı kalibrasyon bilgileri bilinmiyorsa 0 değeri gösterilir.<br><p>
+
+Azimut-eğim hata dağılımının normal olduğu varsayıldığında, hataların standart sapması ortalama değerin yarısından biraz fazla olmalıdır.<br><p>
+
+Bir kalibrasyon verisinin hatası, kalibrasyon düzeltmesi hesaba katıldıktan sonra veri yönü ile verinin ait olduğu grubun ortalama yönü arasındaki açıdır. Hatalar derece cinsinden raporlanır.<br><p>
+
+Histogramın yatay ekseninde 0.5&deg; (sarı çizgi), 1.0&deg; (kırmızı çizgi) ve 1.5&deg; işaretleri bulunur.<br>
+Dikey eksende ise 10 ve 20 işaret çizgileri yer alır.<br><p>
+
+Özgün algoritmanın "delta" değeri, kalibre edilmiş G-M vektörleri ile en aza indirme koşulunu sağlayan vektörler arasındaki artık farkların karekök ortalamasıdır.
+Kalibrasyon doğruluğu (cihazın hassasiyeti) hakkında bir tahmin verir:
+"delta", derece cinsinden doğruluğun kabaca 5/4'ü kadardır.<br><p>
+
+İletişim kutusu ayrıca kalibrasyon algoritması tarafından hesaplanan manyetik eğim açısını (dip) [derece] gösterir.<br><p>
+
+Kalibrasyon katsayılarının hesaplanmasından sonra, iletişim kutusunda katsayıları DistoX/Cavway cihazına <b>yazmak</b> için bir düğme bulunur.<br>
+Veri yön dağılımı %95'in altındaysa veya kalibrasyon ortalama hatası 0.5&deg;'nin üzerindeyse bir uyarı verilir.
+<br><p>
+
+<b>Cavway</b> için, birinci sensör setinin kalibrasyon katsayıları ile ikinci sensör setinin katsayıları arasında geçiş yapan bir düğme bulunur.<br>
+Raporlanan hatalar birinci sensör setinin kalibrasyonuna aittir. Devre kartı yerleşimi nedeniyle birinci sensör seti daha az manyetik etkiye maruz kalır.
+Yine de, iyi bir kalibrasyon için iki sensör setinin verileri arasındaki yön farkları çok küçüktür.<br><p>
+
+
+</body></html>

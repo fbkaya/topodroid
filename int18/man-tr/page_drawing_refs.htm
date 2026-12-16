@@ -1,0 +1,75 @@
+<html>
+<body>
+
+<h4>KROKİ REFERANSLARI</h4>
+
+Bu iletişim kutusu <u>Çizim penceresindeki</u> <i>Referans</i> düğmesinden açılır.<br><p>
+
+Sütun şu kroki referanslarını içerir:
+<ul>
+<li><b>ana hatlar</b>, ölçüm merkez hattı (beyaz)</li>
+<li><b>yan ölçümler</b> (gri)</li>
+<li><b>son</b> yan ölçümler [G]</li>
+<li><b>istasyon</b> adları (mor)</li>
+<li><b>kroki ızgarası</b>, metrik veya yarda</li>
+<li><b>ölçek çubuğu</b>, referans ölçek çubuğu ve manyetik Kuzey/Yukarı oku</li>
+<!-- li><b>outline</b>, outline of another sketch</li -->
+<li><b>referansları sabitle</b>, çizimi atışlardan bağımsız olarak kaydırmaya izin verir (dikkatli olun!!)</li>
+<li><b>mevcut pafta</b>, yalnızca mevcut paftanın kaydırılıp kaydırılmayacağı</li>
+</ul><br><p>
+
+
+"Son" yan ölçümler ayarlanabilir bir renkle vurgulanabilir (varsayılan açık mavi) [G].
+<i>İsteğe bağlı</i> indirme modunda bunlar en son indirilen yan ölçümlerdir.
+<i>Sürekli</i> modda ise son vurgulama aralığı boyunca indirilen tüm yan ölçümlerdir.
+<br><p>
+
+Üç kroki ızgarası vardır:
+<ol>
+<li>1 birim aralıklı ızgara (koyu gri)</li>
+<li>10 birim aralıklı ızgara (gri)</li>
+<li>100 birim aralıklı ızgara (açık gri)</li>
+</ol>
+<br>
+Kroki ızgara birimleri 1m, 1y, 2ft, 0.1m olabilir. Varsayılan 1 m'dir.<br>
+TopoDroid yalnızca kroki görünümünün yakınlaştırma düzeyine uygun ızgaraları gösterir.
+<br><p>
+
+Ölçek çubuğu kroki ızgara birimlerine (m, y, ft, dm) uyarlanır ve manyetik Kuzey/Yukarı yönünü gösteren küçük bir ok içerir.
+Ölçüm manyetik sapması ayarlanmışsa, gerçek Kuzey manyetik Kuzeye göre sapma açısında açık mavi bir çizgi olarak gösterilir.
+Manyetik sapma küçükse mavi Kuzey çizgisi manyetik Kuzey okuna çok yakın olur.
+Ölçek çubuğu üzerindeki etiket, istasyon adlarıyla aynı boyuttadır.<br><p>
+
+<b>Kroki dış hatları</b><br>
+Başka krokiler varsa,
+başka bir krokinin <a href="page_scrap_outline.htm">dış hattı</a> da çizim için referans olarak kullanılabilir.<br><p>
+
+Bir enine kesitin dış hattı ilgili kesit noktasında görüntülenebilir.<br>
+<!-- The display of the outline is turned on and off through the edit dialog of the section-points.<br> -->
+Kroki kapatıldığında tüm dış hatların görünümü temizlenir.<br><p>
+
+<b>Kroki kaydırma ve ölçekleme</b><br>
+Ek bir onay kutusu [E/G], çizimi iki parmakla dokunarak kaydırırken referansın sabit tutulup tutulmayacağını belirler.
+<!-- This is used to adjust a sketch imported from PocketTopo to the reference
+in the case it gets imported with a translation. -->
+Kroki üç parmakla dokunarak yakınlaştırılabilir.
+<br><p>
+
+<b>Tuval görünümleri</b> (katmanlar)<br>
+
+Tuval görünümleri etkinleştirildiğinde [G], sağda görünümleri açıp kapatmak için başka bir sütun bulunur.<br>
+Bir çizim öğesi, AÇIK olan en az bir görünüme aitse görüntülenir.<br>
+<b>Temel</b> (B) görünümü her zaman AÇIKTIR. Diğer görünümler şunlardır:
+<ul>
+<li><b>Taban</b> (F)</li>
+<li><b>Oluşumlar</b> (D)</li>
+<li><b>Tavan</b> (C)</li>
+<li><b>Yapay Öğeler</b> (A)</li>
+</ul>
+<br><p>
+
+Görünümler yukarıda belirtildiği gibi B, F, D, C ve A büyük harfleriyle gösterilir.<br>
+Anımsatıcı adların anlamsal bir zorunluluğu yoktur.<br><p>
+
+</body>
+</html>

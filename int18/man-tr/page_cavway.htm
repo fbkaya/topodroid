@@ -1,0 +1,148 @@
+<html><body>
+<h4>CAVWAY BAŞVURU KILAVUZU</h4>
+
+<i>Burada <i>Cavway</i> işlevlerinin bir özeti yer almaktadır.<br>
+Resmi kullanım kılavuzlarına şu adresten ulaşabilirsiniz: https://cavedevice.com</i>
+<br><p>
+
+<i>Cavway</i> cihazında beş düğme vardır:
+<ul>
+<li>"DIST"</li>
+<li>"Sol" (&lt;)</li>
+<li>"Sağ" (&gt;)</li>
+<li>"Bellek/Onayla" (M)</li>
+<li>"Temizle" (CLR)</li>
+</ul>
+
+<i>Cavway</i> cihazını açmak için "DIST" düğmesine basın.
+Kapatmak için "CLR" düğmesine basılı tutun.
+<i>Cavway</i>, <i>Idle off</i> seçeneğiyle tanımlanan hareketsizlik süresinin ardından kendiliğinden kapanır.
+<br><p>
+
+<i>Cavway</i> cihazını kapatıp kilitlemek için "CLR" ve "&gt;" düğmelerine basılı tutun.
+Kilidi açmak için "DIST" düğmesine bastıktan sonra iki saniye içinde "M" düğmesine basın.<br><p>
+
+<i>Cavway</i> arayüzü menü tabanlıdır ve birkaç ekran sayfasından oluşur.<br><p>
+
+<b>Düğme İşlevleri</b><br>
+<ul>
+<li>"DIST": lazeri açar; ölçüm alır</li>
+<li>"&lt;" ve "&gt;" çoğunlukla menülerde gezinmek için yön tuşu olarak kullanılır</li>
+<li>ölçüm modunda, lazer kapalıyken "&lt;" veya "&gt;" tuşuna dokunmak cihazı bellek moduna geçirir.</li>
+<li>"M" menü sayfasına girer ve çoğunlukla seçimleri onaylamak için kullanılır.</li>
+<li>"CLR" önceki ekrana döner.</li>
+<li>"&lt;" tuşuna uzun dokunma geçerli ölçümün ayrıntılarını gösterir</li>
+<li>"&gt;" tuşuna uzun dokunma tüm atışlardaki iletilmedi işaretini temizler</li>
+</ul>
+
+<b>Ölçüm</b><br>
+Lazeri açmak için "DIST" tuşuna basın. Ölçüm almak için tekrar basın. Okumalar ekranda gösterilir.
+<i>Cavway</i> bir anomali (iki sensör setinin okumaları arasında bir tutarsızlık) algılarsa, ekranda bir
+hata mesajı gösterir.<br><p>
+
+<b>Bellek modu</b>
+Bu modda <i>Cavway</i> beş atışın değerlerini (mesafe, azimut ve eğim) gösterir.
+İlk sütunda bir hata algılandıysa "E", kalibrasyon atışları için ise "C" yer alır.
+Henüz aktarılmamış atışların sağında "*" işareti vardır.
+Ana hat atışları kalın yazılır.<br>
+
+İmleç altındaki atışın arka planı koyudur. "&lt;" ve "&gt;" düğmeleri listede yukarı ve aşağı kaydırır.
+"M" tuşuna basıldığında imleç altındaki atışın ayrıntıları gösterilir: okumalar, algılanan hatalar ve G/M/dip değerleri.<br><p>
+
+<b>Menü modu</b><br>
+İlk menü ekranında beş menü bulunur:
+<ul>
+<li>"Calibration", kalibrasyon başlatmak için</li>
+<li>"Clr. Unsent", tüm atışlardaki iletilmedi işaretini temizlemek için</li>
+<li>"Options", cihaz ayarlarını değiştirmek için</li>
+<li>"Info", cihaz bilgilerini görmek için (fw, hw, seri numarası, pil voltajı vb.)</li>
+<li>"Advan. Menu", ikinci menü ekranına geçmek için</li>
+</ul>
+<p>
+
+İkinci menü ekranında şunlar bulunur:
+<ul>
+<li>"Shot Options", atış ayarları</li>
+<li>"Calib. Options" (Kalibrasyon Seçenekleri)</li>
+<li>"Time", tarih ve saati ayarlamak için</li>
+<li>"Units" (Birimler)</li>
+<li>"Factory Reset" (Fabrika Ayarlarına Sıfırla)</li>
+</ul>
+<p>
+
+Cihaz seçenekleri şunlardır:
+<ul>
+<li>"Reference" noktası: arka, (uzatma) kuyruk, üçayak vidası, ön, özel</li>
+<li>"Shot delay", 0 ile 9 saniye arası</li>
+<li>"Screen backlight", 0 (arka ışık yok) ile 10 arası</li>
+<li>"Volume" (bip sesi), ON veya OFF</li>
+<li>"Ide timeoff", 60, 120, 180, 240, 300 saniye</li>
+</ul>
+"&lt;" ve "&gt;" düğmeleri seçenekler arasında gezinir. "M" düğmesi ayarın değerleri arasında geçiş yapar.<br><p>
+
+Atış seçenekleri şunlardır:
+<ul>
+<li>"Error detection", ON veya OFF</li>
+<li>Ana hat tanımlaması için "Angle difference"</li>
+<li>"ABS G/M" hata sınırı</li>
+<li>"Dip" hata sınırı</li>
+<li>"Reset to default" (Varsayılana sıfırla)</li>
+<li>"Reset statistics" (İstatistikleri sıfırla)</li>
+</ul><p>
+
+Kalibrasyon seçenekleri şunlardır:
+<ul>
+<li>"Error detection", ON veya OFF</li>
+<li>"Group detection" açı sınırı</li>
+</ul><p>
+
+<b>Kalibrasyon</b><br>
+"Calibration" menüsü <i>Cavway</i> cihazını kalibrasyon moduna geçirir.
+Bu modda cihaz, aynı gruptaki atışlar arasındaki açı farkı küçük olduğu sürece ham okumaları dörderli gruplar hâlinde kaydeder.
+Dörtten fazla atış alınırsa cihaz yalnızca son dördünü kaydeder.<br>
+Dörtlü bir grup tamamlandığında, farklı bir yöne atış yapıldığında yeni bir grup başlatılır.<br>
+Grup yönlerinin dağılımı ekranda biri pozitif eğimler, diğeri negatif eğimler için olmak üzere
+iki daire ile gösterilir.<br>
+Grup atış sayısı "&gt;" düğmesine basılarak sıfırlanabilir.<br>
+<i>Cavway</i> en fazla 25 grup kaydeder.<br>
+"M" düğmesi kalibrasyon katsayılarının hesaplanmasını başlatır. Ardından hesaplama sonuçlarını gösterir:
+ortalama açı hatası, standart sapma ve maksimum açı hatası.<br>
+"M" düğmesine bir kez daha basılması hesaplanan katsayıları kaydeder.<br>
+"CLR" düğmesi kalibrasyon modundan çıkar.<br><p>
+
+<h4>Gelişmiş kullanım</h4>
+<b>Atış zamanlayıcısı</b><br>
+Zamanlayıcı ile atış almak için 'DIST' tuşuna uzun basın.<br>
+Zamanlayıcı kalibrasyon verisi almak için de kullanılabilir.<br><p>
+
+<b>Yan ölçüm işaretleri</b><br>
+Lazer açıkken "M" düğmesine basarak kullanıcı, alınmakta olan atışı işaretlemek için dört bayraktan birini seçebilir.<br>
+İşaret adı ekranda görünür. 'M' tuşuna tekrar basmak dört işaret arasında geçiş yapar.
+Sonraki bir atış için 'M' tuşuna ilk basıldığında en son kullanılan işaret gösterilir.
+Atışı işaretlemek istemiyorsanız 'CLR' tuşuna basın; bu işlem lazeri de kapatır.<br><p>
+
+Dört işaret şunlardır: <i>generic</i> (genel), <i>feature</i> (özellik), <i>border</i> (sınır) ve <i>backsight</i> (geri görüş).<br>
+TopoDroid işaretli yan ölçümlere özel renkler atar:
+<i>generic</i> yeşil, <i>feature</i> sarı, <i>border</i> mor, <i>backsight</i> mavi.
+<br><p>
+
+<b>Tarama modu</b><br>
+Tarama moduna girmek için lazer açıkken 'M' ve 'DIST' tuşlarına iki saniye basılı tutun.<br>
+Alternatif olarak, lazer açıkken "&gt;" tuşuna iki saniye basarak da tarama moduna girilebilir. Hangi
+düğme(ler)e basılacağı bir ayardır.<br>
+Başka bir ayar veri toplama hızını belirler. "low" (düşük) olarak ayarlanırsa <i>Cavway</i> yalnızca hedef nokta üzerinde sabit tutulduğunda atış alır.
+"high" (yüksek) olarak ayarlanırsa verileri daha sık toplar. Varsayılan "medium" (orta) hızdır.<br><p>
+
+TopoDroid bir taramanın tüm atışlarını gruplar ve atış listeleme penceresinde yalnızca ilk atışı gösterir.<br><p>
+
+<b>Anlık sensör değerleri</b><br>
+Lazer açıkken '&lt;' tuşuna basılırsa ekran sırasıyla şunları gösterir:
+<ul>
+<li>alan değerleri ve eğim açısı (dip)</li>
+<li>M sensörlerinin okumaları</li>  
+<li>G sensörlerinin okumaları</li>
+<li>iki sensör için azimutlar, eğimler, yuvarlanmalar (roll), G ve M'nin mutlak değerleri ve dip açısı</li>
+</ul>
+<br><p>
+
+</body></html>

@@ -1,0 +1,57 @@
+<html><body>
+
+<h4>DistoX NASIL KALİBRE EDİLİR</h4>
+
+DistoX kullanılmadan önce kalibre edilmelidir. Kalibrasyon, sensör eksenlerinin tam dik olmamasını, lazer yönüyle hizalama sapmasını ve elektroniğin manyetik alan üzerindeki etkilerini hesaba katan bir veri dönüşümüdür.<br><p>
+
+Bu dönüşümün katsayılarını hesaplamak için, sensörlerin ham okumalarını kaydeden bir dizi "doğru" kalibrasyon verisi almanız gerekir. Bu işlem DistoX "kalibrasyon modundayken" gerçekleşir.<br><p>
+
+Kalibrasyon verileri manyetik etkilerden uzak bir yerde, örneğin bir mağarada veya ormanda alınmalıdır.
+DistoX'i etkileyebilecek metal nesnelere ve elektronik cihazlara dikkat edin.<br><p>
+
+Veriler tüm yönleri kapsamalıdır ve her yön için lazer ekseni etrafında farklı dönüşlerde dört verilik bir grup almalısınız.<br>
+En iyi yöntem, sekiz grup bir küpün köşeleri yönünde ve altı grup yüzlerin merkezleri yönünde olmak üzere her biri dört veriden oluşan 14 grup almaktır. Her gruptaki dört veri, birinden diğerine geçerken DistoX'i 90&deg; döndürerek alınmalıdır. 14 gruptan fazla veri alabilirsiniz; ne kadar çok olursa o kadar iyidir.<br>
+En azından, yatay düzlemde 90&deg; açıyla dört yönde (sanki bu yönler bir küpün merkezinden dört yan yüzün merkezine gidiyormuş gibi) farklı yuvarlanma (roll) açılarıyla dört verilik dört grup almalısınız.
+<i>PocketTopo</i> grup politikası kullanılıyorsa diğer 40 verinin çok dikkatli alınması gerekmez, çünkü bunlar bireysel veri olarak işlenir.
+Daha fazla bireysel kalibrasyon verisi alabilirsiniz.<br><p>
+
+Bir grubu oluşturacak kalibrasyon verileri özenle alınmalıdır. Hatalı grup verileri kötü bir kalibrasyonla sonuçlanır.
+Bu nedenle lazeri hedefleme doğruluğunun istenen kalibrasyon doğruluğundan daha iyi olması için sabit noktalar (örneğin duvarda veya bir ağaçta bir nokta) ve yeterince uzak mesafeler (birkaç metre) kullanın (5 m'de 2 cm yaklaşık 0.2&deg;'dir).<br><p>
+
+Kalibrasyon verilerini aldıktan sonra bunları TopoDroid ile indirin. İndirmek için tüm kalibrasyon verilerini almayı beklemeniz gerekmez: bazı verileri indirdiğinizde bunlar kalibrasyonda zaten bulunanlara eklenir.
+Bu nedenle yanlışlıkla dört yerine beş veri alırsanız, verileri indirin ve birini TopoDroid içinde silin.<br><p>
+
+Kalibrasyonu hesaplamadan önce TopoDroid'e kalibrasyon verilerinin gruplara nasıl ayrıldığını, yani grupların verilere nasıl atandığını bildirmelisiniz.
+Gruplar pozitif sayılarla gösterilir. Grup numarası sıfır olan veya grubu olmayan bir veri kalibrasyonu hesaplamak için kullanılmaz.
+Silinen verilerin grubu -1'dir ve genellikle listede gösterilmez.<br><p>
+
+TopoDroid grupları otomatik olarak atamak için iki politika uygular:
+<ul>
+<li><i>TopoDroid</i>: tüm veriler dörderli gruplara ayrılır. Varsayılan politika budur</li>
+<li><i>PocketTopo</i>: dörderli dört grup ve ardından bireysel veriler</li>
+<!-- li>"data group assignment based on the angle discrepancy between data</li -->
+</ul>
+<br>
+Grup numaraları kalibrasyon verileri düzenlenerek atanabilir veya değiştirilebilir. Veri düzenleme iletişim kutusunu açmak için listedeki bir veri girişine dokunun.
+<br>
+
+Gruplar tanımlandığında kalibrasyonu hesaplayabilirsiniz.
+İletişim kutusu, kalibrasyon katsayılarının yanı sıra ortalama hatayı (ve orijinal algoritmanın "delta" değerini), hatanın standart sapmasını ve maksimum hatayı gösterir.
+Ayrıca kalibrasyon verileri için hata dağılımını gösteren bir histogram bulunur. Bu grafikte iki düşey çizgi vardır: 0.5&deg;'de sarı bir işaret ve 1.0&deg;'de kırmızı bir işaret.<br><p>
+
+<img src="calib_data.png" >
+<br>
+
+Özetlemek gerekirse, DistoX'i kalibre etmek için yapmanız gerekenler:
+<ul>
+<li>DistoX'i kalibrasyon moduna alın</li>
+<li>kalibrasyon verilerini alın</li>
+<li>verileri uygulamaya indirin</li>
+<li>verilere grupları atayın (otomatik veya manuel)</li>
+<li>kalibrasyon katsayılarını hesaplayın</li>
+<li>katsayıları DistoX'e yükleyin</li>
+<li>DistoX'i normal moda geri döndürün</li>
+</ul>
+<br><p>
+
+</body></html>

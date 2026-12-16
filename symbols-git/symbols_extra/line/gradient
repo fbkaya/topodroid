@@ -3,6 +3,7 @@ symbol line
 name gradient
 name-bg градиент
 name-hu gradiens
+name-tr eğim_oku
 th_name gradient
 style straight x0
 color 0xcccccc 0xff

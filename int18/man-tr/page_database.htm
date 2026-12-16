@@ -1,0 +1,47 @@
+<html><body>
+<h4>TopoDroid VERİTABANLARI</h4>
+
+Veritabanlarındaki bilgilerin ve verilerin düzeni hakkında kabaca bir fikre sahip olmak faydalıdır. TopoDroid'deki çalışma birimleri ölçümler ve kalibrasyonlardır. Bir ölçüm, mağaranın bir bölümüne ait tek bir ölçüm oturumudur. Bir kalibrasyon ise tek bir DistoX/Cavway kalibrasyonudur.<br>
+Ölçümler "distox14.sqlite" veritabanında saklanır. Her proje klasöründe bu veritabanından bir tane bulunur.<br>
+Kalibrasyonlar, cihaz bilgileriyle birlikte "device10.sqlite" veritabanında saklanır. Bu veritabanı geneldir ve TopoDroid'in özel "files" klasöründe yer alır.<br>
+<p>
+
+Ölçüm veritabanındaki en önemli tablo şudur:
+<ul>
+<li><b>surveys</b>: ölçüm bilgileri</li>
+</ul><br>
+<i>surveys</i> kayıtları ölçüm adını, tarihini, ekibi, manyetik sapmayı, başlangıç istasyonu adını ve varsa bir açıklamayı saklar.<br>
+
+Ölçümlerle ilişkili tablolar şunlardır:
+<ul>
+<li><b>shots</b>: ölçüm verileri</li>
+<li><b>stations</b>: kayıtlı istasyonlar</li>
+<li><b>plots</b>: 2B çizimler; planlar, kesitler, enine kesitler</li>
+<li><b>photos</b>: ölçüm atışlarıyla ilişkilendirilmiş fotoğraflar</li>
+<li><b>audios</b>: ölçüm atışlarıyla ilişkilendirilmiş sesli notlar</li>
+<li><b>sensors</b>: ölçüm atışlarıyla ilişkilendirilmiş sensör ölçümleri</li>
+<li><b>fixeds</b>: (coğrafi konumlu istasyonlar / sabit noktalar)</li>
+<!-- li><b>sketches</b>: 3D models</li -->
+</ul><br><p>
+
+Cihaz veritabanındaki en önemli tablolar şunlardır:
+<ul>
+<li><b>devices</b>: cihaz bilgileri</li>
+<li><b>calibs</b>: kalibrasyon bilgileri</li>
+</ul><br>
+
+<i>calibs</i> kayıtları kalibrasyon adını, tarihini, cihazı, algoritmayı ve son hesaplamanın sonuçlarını (katsayılar, ortalama hata, maksimum hata, yineleme sayısı) içerir.<br><p>
+
+Kalibrasyonlarla ilişkili veri tablosu:
+<ul>
+<li><b>gms</b>: kalibrasyon verileri</li>
+</ul><br><p>
+
+Son olarak her veritabanında şu tablo bulunur:
+<ul>
+<li><b>configs</b>: yapılandırma değerleri</li>
+</ul><br><p>
+
+Veritabanındaki veri düzeni hakkında daha fazla bilgi edinmek için bir SQLite görüntüleyici ile veritabanını inceleyebilirsiniz.<br><p>
+
+</body></html>

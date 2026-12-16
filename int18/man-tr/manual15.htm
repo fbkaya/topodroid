@@ -1,0 +1,336 @@
+<html><body>
+<h3>[15] 3B GÖRÜNTÜLEYİCİ</h3>
+
+TopoDroid 3B görüntüleyici mağara içinde kullanılmak üzere tasarlanmıştır ve internet bağlantısı gerektirmez.<br>
+Ayrıca diğer dosya formatlarını da yükleyebilir: <i>Therion</i> (th, thconfig), <i>Loch</i> (lox), <i>Compass</i> (dat, mak), <i>Survex</i> (3d) ve <i>VisualTopo</i> (tro, trox).<br><p>
+
+3B model, <i>Veri Penceresindeki</i> bir menüden veya
+<i>Ölçüm Bilgileri Penceresindeki</i> bir düğmeden açılabilir.<br>
+Bir mağara projesinin 3B modeli, <i>Proje Penceresindeki</i> bir düğmeden açılabilir.
+<br><p>
+
+Model, bir referans Kartezyen ızgarası (mavi kuzey, yeşil doğu) veya eksen üçlüsü (pembe yukarı) ile gösterilir.
+Ölçüm sapması ayarlanmışsa veya ölçümde sabit nokta varsa manyetik sapma düzeltmesi uygulanır.
+TopoDroid'in manyetik sapmayı hesaplamak için yalnızca 2000 yılından sonraki tarihlere ait tabloları içerdiğini unutmayın.<br>
+
+Veride (ölçüm veya mağara projesi) sabit noktalar varsa, bunlar modeldeki noktaların koordinatlarını
+hesaplamak için kullanılır.
+Sabit noktalar kartografik (izdüşüm) koordinatlara sahipse, Kartezyen ızgara izdüşüm koordinat sistemindedir.
+Kartografik referans sistemlerindeki koordinatlar meridyen yakınsamasını dikkate alır.<br>
+Sabit noktalar yalnızca coğrafi (WGS84) koordinatlara sahipse,
+koordinatlar ekvatora ve başlangıç meridyenine göre referans alınır ve ilk sabit noktadan olan farklar kullanılarak hesaplanır:
+sırasıyla enlem çarpı meridyen yarıçapı ve boylam çarpı paralel yarıçapı.<br>
+<br><p>
+
+Koordinat dönüşümü yapılmaz. Bu nedenle bir mağara projesindeki tüm ölçümlerin
+aynı koordinat sisteminde coğrafi referanslı olması gerekir.
+<br><p>
+
+
+
+<h4>DÜĞMELER</h4>
+<ul style="margin-top:0">
+<li><img style="border:1px solid black" width="36" height="36" src="btn_3d_turn.png"><img style="border:1px solid black" width="36" height="36" src="btn_3d_move.png"><img style="border:1px solid black" width="36" height="36" src="btn_3d_light.png"> <i>Mod</i>: modeli döndürür, modeli taşır veya (DEM varsa) ışığı taşır. İki parmak her zaman modeli ölçeklendirir ve kaydırır.</li>
+<li><img style="border:1px solid black" width="36" height="36" src="btn_3d_orthogonal.png"><img style="border:1px solid black" width="36" height="36" src="btn_3d_perspective.png"> <i>Görünüm</i>: ortografik veya perspektif.</li>
+<li><img style="border:1px solid black" width="36" height="36" src="btn_mode.png">Görüntüleme modu</li>
+<li><img style="border:1px solid black" width="36" height="36" src="btn_3d_color.png"><i>Renk</i>: merkez hattı renk kodlaması: beyaz, ölçüme göre, kot farkına (denivelasyon) göre veya yüzey altındaki derinliğe göre.</li>
+<li><img style="border:1px solid black" width="36" height="36" src="btn_polyline.png"><i>Ana hat görünümü</i>: gösterilecek ana hat türlerini seçmek için iletişim kutusu</li>
+</ul><br>
+<br><p>
+
+<b>Görüntüleme modu</b><br>
+Görüntüleme modu iletişim kutusu hangi öğelerin görüntüleneceğini belirtmenize olanak tanır:
+<ul>
+<li><i>İstasyonlar</i>: nokta veya ad olarak</li>
+<li><i>Yan ölçümler (Splay)</i>: çizgi parçası veya uç nokta olarak</li>
+<li><i>Referans</i> çerçevesi: yatay ızgara, yalnızca eksenler veya gizli</li>
+<li><i>Duvarlar</i></li>
+<li><i>Yüzey</i> DEM ve doku</li>
+<li>Enine kesit <i>Fotoğrafları</i> (hem ana hat hem de istasyon enine kesitleri)</li>
+</ul>
+
+İki düğmenin uzun dokunma işlevi vardır:
+<ul>
+<li><i>Görünüm</i>: Perspektifin odak parametresini ayarlayın.</li>
+<li><i>Renk</i>: Ölçüm renklerini değiştirin ve gösterilecek veya gizlenecek ölçümleri seçin. Android 9 ve öncesinde ölçüm gizli olsa bile istasyon adları gösterilir.</li>
+</ul>
+<br><p>
+
+<h4>MENÜ</h4>
+<ul style="margin-top:0">
+<li><i>Dosya aç</i>: bir ölçüm dosyasının 3B modelini açar.</li>
+<li><i>Dışa aktar</i>: Dışa aktarma iletişim kutusu.</li>
+<li><i>Bilgi</i>: Ölçüm 3B bilgisi.</li>
+<li><i>3B Gül diyagramı</i>: 3B yönlerin dağılımı.</li>
+<li><i>Gül diyagramı</i>: Azimut yönlerinin dağılımı.</li>
+<li><i>Sıfırla</i>: Birim yakınlaştırmada dikey üst görünüme sıfırlar.</li>
+<li><i>Bakış açısı</i>: üst, kuzey, doğu, güney ve batı arasından bir bakış açısı seçin. Örneğin "güney", mağaraya Güney'den bakmak anlamına gelir.</li>
+<li><i>Yüzey</i>: Saydamlık ve DEM dosyası. Merkez hattının yüzeye izdüşümü.</li>
+<li><i>Duvar modelleri</i>: 3B duvar rekonstrüksiyonu oluşturur veya temizler. Duvarların plan/kesit izdüşümlerini açıp kapatır</li>
+<li><i>Ara</i>: belirli bir önek ile başlayan istasyonları arar ve istasyon noktaları gösterildiğinde onları vurgular.</li>
+<li><i>Seçenekler</i></li>
+<li><i>Yardım</i></li>
+</ul><br><p>
+
+<b>Dosya girişi</b><br>
+Giriş dosyası formatları şunlardır: <i>Therion</i>, <i>Loch</i>, <i>Compass</i> (dat), <i>Survex</i> (3d) ve <i>VisualTopo</i> (tro, trox)<br>
+Her durumda bu formatların sözdizimi için sınırlı destek bulunmaktadır.<br><p>
+
+<i>Therion</i> veri formatı "normal" olmalıdır. 
+"input" komutu desteklenir, bu nedenle en üst dosyadan başlayarak tüm <i>Therion</i> projelerini yüklemek mümkündür.<br><p>
+
+<i>Loch</i> dosyaları <i>Therion</i> tarafından oluşturulan bağımsız 3B dosyalardır.
+Ayrıca DEM ve yüzey dokusu da içerebilirler.<br><p>
+
+<i>Compass</i> ve <i>VisualTopo</i> dosyaları ölçüm veri dosyalarıdır.<br><p>
+
+
+<h4>SEÇENEKLER</h4>
+<ul style="margin-top:0">
+<!-- li><i>Work Directory</i>: Folder containing the survey files</li -->
+<li>
+  <u>3B Görüntüleyici</u>:
+  <ul>
+  <li><i>Ufuk altı görünüm</i>: ufkun altındaki bakış açılarına izin verilip verilmeyeceği [h].</li>
+  <li><i>İstasyon noktaları</i>: istasyon noktalarının (yeşil) her zaman görüntülenip görüntülenmeyeceği [h].</li>
+  <li><i>İstasyon noktası boyutu</i>: istasyon noktalarının yarıçapı [8 pxl].</li>
+  <li><i>İstasyon metin boyutu</i>: istasyon adlarının boyutu [20 pt].</li>
+  <li><i>Seçim yarıçapı</i>: İstasyonlar için seçim yarıçapı [1.0]</li>
+  <li><i>Mesafe mesajı</i>: iletişim kutusu yerine mesafe mesajı göster [h]</li>
+  <!-- li><i>Station dialog</i>: whether to open the station dialog for the selected station instead of box [n].</li -->
+  <li><i>Üst ızgara</i>: Kartezyen ızgarayı üstte göster [h].</li>
+  <li><i>Izgara kapsamı</i>: ölçüm etrafındaki Kartezyen ızgara kapsamı miktarı [10 hücre]. Bu ayar, 3B görüntüleyici bir sonraki açıldığında geçerli olur.</li>
+  <li><u>DEM</u>:
+    <ul>
+    <li><i>DEM tamponu</i>: Bir DEM dosyasından yüzey modeli yüklenirken ölçüm etrafındaki yüzey modeli kapsamı.</li>
+    <li><i>DEM maks. boyut</i>: lox dosyalarında her yön için yüzey DEM'inin maksimum boyutu [400 hücre].</li>
+    <li><i>DEM küçültme</i>: çok büyükse DEM'in nasıl küçültüleceği (alt örnekleme veya kırpma) [alt örnekleme].</li>
+    <li><i>doku kökü</i>: depolama klasörünün dosya sistemi yolu ["/sdcard/"].</li>
+    </ul>
+  </li>
+  <li><u>Duvar Modeli</u> (bazı ayarlar belirli duvar modelleri için geçerlidir):
+    <ul>
+    <li><i>Yan ölçüm (Splay) kullanımı</i>: Hangi yan ölçümlerin kullanılacağı (hiçbiri, normal, enine kesitler) [normal]</li>
+    <li><i>Tüm yan ölçümler</i>: Duvarlar için tüm yan ölçümlerin kullanılıp kullanılmayacağı</li>
+    <li><i>İzdüşürülmüş yan ölçümler</i>: Normal bir düzleme izdüşürülmüş yan ölçümlerin kullanılıp kullanılmayacağı [h]</li>
+    <li><i>Yan ölçüm eşiği</i>: atışın dışında tutulacak yan ölçümler [0.5]</li>
+    <li><i>Üçgenleri böl</i>: Kesişen duvar üçgenlerinin bölünüp bölünmeyeceği</li>
+    <li><i>Noktaları rastgeleleştir</i>: Yan ölçümlere küçük bir rastgele vektör ekle</li>
+    <li><i>Duvarları uzat</i>: Duvar noktalarını ana hat boyunca küçük bir miktar kaydır</li>
+    <li><i>Powercrust</i>: Algoritma "delta" parametresi</li>
+    </ul>
+  </li>
+  </ul>
+</li>
+</ul><br><p>
+
+<b>BAŞLIK SATIRI</b><br>
+Başlık çubuğu görüntüleme parametrelerini gösterir:
+<ul>
+<li><i>C</i> ve <i>A</i>: bakış açısının eğimi (clino) ve azimutu.</li>
+<li><i>S</i>: yakınlaştırma faktörü.</li>
+<li><i>T</i>: modelin X-Y ötelemeleri.</li>
+<li><i>L</i>: ışığın eğimi ve azimutu.</li>
+</ul>
+<br><p>
+
+<b>DIŞA AKTARMALAR</b><br>
+Model; DXF, KML, GPX, STL veya ikili STL, CGAL, ikili LAS ve shapefile olarak dışa aktarılabilir.<br>
+Dışa aktarılan dosya Android dosya yöneticisi ile seçilir.
+<br><p>
+
+Dışa aktarma iletişim kutusunda yan ölçümleri, duvarları, istasyonları ve yüzeyi dahil etme seçenekleri bulunur.
+Tüm öğeler tüm dışa aktarma formatlarında desteklenmez,
+özellikle duvarlar ve yüzey:<br>
+<ul>
+<li>STL: Duvarlar</li>
+<li>GPX: Ana hatlar, Yan ölçümler, İstasyonlar</li>
+<li>KML: Ana hatlar, Yan ölçümler, İstasyonlar, Duvarlar</li>
+<li>SHP: Ana hatlar, Yan ölçümler, İstasyonlar, Duvarlar</li>
+<li>DXF: Ana hatlar, Yan ölçümler, Duvarlar (İstasyon dışa aktarımı henüz uygulanmadı)</li>
+</ul>
+Model ayrıca bir metin dosyasında serileştirilebilir.<br><p>
+
+Projelerin GPX dışa aktarımı, tüm proje ölçümlerini tek bir izde toplayabilir veya
+her ölçüm için ayrı bir iz içerebilir. Bu davranış GPX dışa aktarma ayarı olan "tek iz" (single-track) ile belirlenir.<br><p>
+
+<!--
+The model is exported in a projected metric reference system, centered at the first fixed point.
+The Y axis is the geographic or the magnetic North depending whether the magnetic declination
+is specified or not. If the model is georeferenced the center has an offset computed from the central meridian and
+the equator.<br><p>
+-->
+
+Model coğrafi referanslıysa KML, GPX ve shapefile dışa aktarımları WGS84 coğrafi koordinatlarındadır.<br><p>
+
+<b>IZGARA/ÇERÇEVE</b><br>
+Kartezyen eksenlerin bir ızgarasını/çerçevesini görüntülemek mümkündür:<br>
+<ul>
+<li>ızgara/çerçeve yok</li>
+<li>dikey eksenli yatay (Doğu-Kuzey) ızgara</li>
+<li>dikey eksenli ve seviye çizgili yatay (Doğu-Kuzey) ızgara<li>
+<li>dikey eksenli ve seviye çizgili Doğu ve Kuzey eksenleri<li>
+</ul><br>
+
+Izgara/çerçeve çizgileri yeşil (batı-doğu), mavi (güney-kuzey) ve kırmızıdır (dikey).<br>
+Perspektifte yeşil çizgiler birbirine daha yakın yığıldığı için ızgara çizgileri kuzeye/güneye doğru yeşilimsi görünür.
+Batıya/doğuya doğru ise mavimsi görünür.
+Dört ana yönü ayırt etmeye yardımcı olmak için ızgara çizgileri güneybatı köşesinde hafifçe kırmızımsı olur.<br>
+Varsayılan olarak Kartezyen ızgara ölçümün altındadır, ancak isteğe bağlı olarak üstüne ayarlanabilir.
+Çizgi aralığı (ızgara hücre boyutu) bilgi iletişim kutusundan kontrol edilebilir.
+<br><p>
+
+<b>ÖLÇÜM</b><br>
+Ölçüm yan ölçümleri (splay) gizlenebilir, çizgi veya uç nokta olarak görüntülenebilir.<br>
+Ölçüm ana hatları renksiz olabilir ya da ölçüme göre, kot farkına (kırmızıdan maviye) göre veya
+modelde bir DEM yüzeyi varsa yüzey altındaki derinliğe (maviden kırmızıya) göre renklendirilebilir.<br>
+
+Renksiz olduğunda ölçüm ana hatları beyaz, yüzey ana hatları yeşil, yinelenen ana hatlar turuncu
+ve yorumlu ana hatlar açık mavidir.<br>
+
+"Yüzey", "yinelenen" ve "yorumlu" ana hatlar, <i>Çerçeve</i> düğmesine (son düğme) uzun dokunularak açılan <i>ana hat iletişim kutusu</i> ile açılıp kapatılabilir.
+<br><p>
+
+Ölçüme göre renklendirildiğinde, işaretli yan ölçümler plan/kesit görünümlerinde olduğu gibi kendi işaretlerine göre renklendirilir.
+<br><p>
+
+<b>DUVARLAR</b><br>
+Duvar modeli dosya açıldığında otomatik olarak hesaplanmaz,
+kullanıcı tarafından "duvar" menüsü aracılığıyla talep edilmelidir.
+İki genel model vardır: <i>basit kabuk (simple hull)</i> ve <i>sözde dışbükey kabuk (pseudo convex-hull)</i>;
+ayrıca "yalnızca hata ayıklama" amaçlı <i>powercrust</i> modeli bulunur.
+İlk ikisi yan ölçümler yoğun olmadığında uygundur. Sonuncusu yoğun yan ölçümler içindir.<br>
+
+Duvar modeli yan ölçümlerin sayısına ve kalitesine bağlıdır.
+Zayıf yan ölçümler zayıf bir modelle sonuçlanır.<br>
+
+Hesaplama arka planda yapılır.
+Tamamlandığında duvar, "duvar" düğmesiyle görüntülenebilir.<br><p>
+
+[Yalnızca hata ayıklama] powercrust modeli ayrıca duvarların yatay düzleme (plan görünümü) ve ölçüm boyunca dikey bir perdeye (kesit görünümü) izdüşümünü de içerir. Bunların görüntülenmesi "duvarlar" menüsü aracılığıyla etkinleştirilir.
+<br><p>
+
+<b>YÜZEY</b><br>
+TopoDroid modelleri için bir DEM dosyasından yüzey (Sayısal Yükseklik Modeli) eklenebilir.
+Harici olarak yüklenen <i>Therion</i> veya Loch modelleri yüzey verisi (Sayısal Yükseklik Modeli ve isteğe bağlı olarak bir doku) içeriyorsa, yüzey gri veya doku ile görüntülenebilir.<br>
+Yüzey iletişim kutusunda bir dosyadan DEM yüklemek için bir düğme bulunur.
+Desteklenen formatlar ascii (.asc veya .ascii) ve <i>Therion</i> grid (.grid) formatlarıdır.
+Ayrıca HGT dosyaları için deneysel destek mevcuttur.<br>
+DEM dosyasının yalnızca ilgili bölümü yüklenir. DEM kapsamı modelin alanını örtmelidir.<br>
+
+<p>
+<b>Esri ASCII Formatındaki</b> dosyalar aşağıdaki örnekteki gibi bir başlığa sahip olmalıdır:<br>
+<pre>
+  ncols 374
+  nrows 225
+  xllcorner 7.444608
+  yllcorner 46.947922
+  cellsize 0.000213
+  NODATA_value -99.00
+  567.1 567.2 ...
+  ...
+</pre>
+Satır veya sütun sayısı negatifse veriler ters sıradadır. Bu seçenek orijinal Esri formatında yer almaz!<br><p>
+
+<b>Therion grid</b> dosyaları aşağıdaki örnekteki gibi bir başlık kullanmalıdır ve "#" ile başlayan satırlarda yorum içerebilir:<br>
+<pre>
+  grid 7.444608 46.947922 0.000213 0.000213 374 225
+  567.1 567.2 ...
+  ...
+</pre>
+<br><p>
+
+<b>Koordinat Referans Sistemleri (CRS):</b><br>
+Ölçümün sabit istasyonları ve DEM veri dosyası aynı (kartografik) Koordinat Referans Sisteminde olmalıdır.<br>
+Varsayılan olarak WGS84 kullanılır, bu nedenle koordinatlar ve hücre boyutu derece cinsinden girilmelidir (iyi doğruluk için altı veya daha fazla ondalık basamakla).<br>
+<p>
+Farklı bir CRS kullanmak için tüm sabit istasyonlar, ilgili "Coğrafi Noktalar" iletişim kutusundaki "Dönüştür" düğmesi kullanılarak o diğer CRS'ye dönüştürülmelidir.
+Not: ayrı olarak sunulan "Proj4" uygulaması da yüklü olmalıdır (Play Store'daki sürümü değil, TopoDroid Web Sitesindeki daha güncel sürümü kullanın).
+Gerekli CRS'nin gerçekten kullanımda olduğunu doğrulamak için 3B Görüntüleyicinin BİLGİ (INFO) iletişim kutusunu kontrol edin.<br>
+DEM verileri artık WGS-84 yerine o referans sisteminde olmalıdır (kullanılan CRS'ye bağlı olarak hücre boyutu artık metre cinsinden olabilir).
+</p>
+
+<p>
+Yüzeyin saydamlığı ayarlanabilir. Tamamen opak olduğunda diğerlerinin arkasında kalan yüzey kısımları gizlenir.<br>
+Ölçüm merkez hattının yüzey üzerindeki izdüşümü görüntülenebilir (mavi).<br>
+Modelde bir yüzey olduğunda, yüzey altındaki derinliğe göre renklendirilebilir.
+</p>
+
+<p>
+Modelde bir yüzey DEM'i varsa, yüzey dokusu bir dosyadan yüklenebilir.
+Desteklenen dosya formatları GeoTiff ve OSM'dir.<br>
+GeoTiff dosyası ölçümle aynı Kartografik Koordinat Referans Sisteminde olmalıdır.
+[Teknik not: dosya 24 bit sıkıştırılmamışsa veya bir renk haritası kullanıyorsa Cave3D yalnızca DEM alanını kapsayan kısmı okumaya çalışır, aksi takdirde tüm görüntü okunur ve ilgili alan çıkarılır.]<br>
+OSM dokusu (WGS84) yalnızca TopoDroid'den açılan ölçümler ve mağara projeleri için yüklenebilir.
+Doku OSM çizgilerini görüntüler.
+<br><p>
+
+<b>Not</b>. Doku GeoTiff dosyaları yerel kod tarafından okunur, bu nedenle depolama yol adının (genellikle ':' ile biter)
+dosya sistemi yol adıyla (genellikle "/sdcard/") değiştirilmesi gerekir: bu düzgün belirtilmezse GeoTiff dokusu
+yüklenemez. "storage" önekli GeoTiff dosya adı bir uyarı mesajı (toast) olarak gösterilir.<br><p>
+
+Modelin CRS'sinde Doğu/Kuzey koordinatlarını girerek yüzey üzerinde bir noktayı (sarı nokta) görselleştirmek mümkündür.<br>
+
+TopoDroid'den yüklenen modeller GNSS noktaları da alabilir.
+Uygulamanın <i>Konum</i> hizmetini kullanma izni varsa ve bu hizmet etkinse,
+Android GNSS ile yüzey noktası almak mümkündür.<br>
+Uygulama son 10 noktayı görüntüler.
+<br><p>
+
+<b>İSTASYON İŞLEMLERİ</b><br>
+Varsayılan olarak istasyonlar görüntülendiğinde, istasyon noktasına veya adına dokunularak seçilebilirler.
+Uzun dokunma bir <i>İstasyon iletişim kutusu</i> açar. Kısa dokunma ekranın altında <i>istasyon çubuğunu</i> açar.<br>
+
+Seçilen istasyon kırmızıyla vurgulanır ve koordinatları <i>istasyon iletişim kutusunda</i> 
+veya alttaki mavi <i>istasyon çubuğunda</i> gösterilir.
+Modelde bir DEM varsa, istasyonun yüzey altındaki derinliği de dahil edilir.<br>
+
+<i>İstasyon çubuğundan</i> şunlar yapılabilir:
+<ul>
+<li>istasyonu modelin dönme "merkezi" olarak ayarla</li>
+<li>başka bir istasyona olan mesafeyi "ölç"</li>
+<li><i>istasyon çubuğunu</i> "kapat" ve istasyon seçimini kaldır</li>
+</ul> 
+
+<img style="border:1px solid black" width="36" height="36" src="btn_3d_measure_ruler_off.png"><img style="border:1px solid black" width="36" height="36" src="btn_3d_measure_ruler_on.png">
+Seçilen istasyon ile başka bir istasyon arasındaki mesafeyi ölçmek için <i>istasyon çubuğundaki</i> "ölç" düğmesini işaretleyin
+ve diğer istasyona dokunun.
+İki istasyon arasındaki 3B mesafe, bunun Doğu, Kuzey ve dikey bileşenleri ile düzlemsel 2B mesafe
+bir iletişim kutusunda görüntülenir.
+İki istasyon merkez hattı boyunca bağlıysa, iki istasyon arasındaki pozitif ve negatif "mağara" kot farklarının toplamları
+ve "mağara" mesafesi de gösterilir
+ve aralarındaki mağara yolu yeşille vurgulanır.<br>
+İsteğe bağlı olarak değerler bir iletişim kutusu yerine kısa bir mesaj kutusunda görüntülenebilir.  <br><p>
+
+<img style="border:1px solid black" width="36" height="36" src="btn_3d_measure_station_off.png"><img style="border:1px solid black" width="36" height="36" src="btn_3d_measure_station_on.png"> <i>İstasyon çubuğundaki</i> "istasyon" düğmesi işaretlendiğinde, döndürmeler sırasında istasyonun ekrandaki konumu
+sabitlenir ve
+seçilen istasyon turuncuyla vurgulanır.
+<br><p>
+
+İstasyon ölçümler arasında bir bağlantı ise ("equate" komutu), <i>İstasyon İletişim Kutusu</i> 
+farklı ölçümlerdeki tüm istasyon adlarını listeler.<br> 
+
+<i>İstasyon İletişim Kutusu</i> "kapat" düğmesine tıklanarak veya ekranda dışına dokunularak kapatılır.
+İkinci durumda, ekrana tekrar dokunulana kadar istasyon üzerindeki kırmızı nokta kalır.
+<br><p>
+
+<!--
+<b>SKETCH LIFTING</b> (Experimental)<br>
+With surveys and cave-projects opened from TopoDroid it is possible to "lift" 2D sketches to the 3D model.
+The sketch must be exported (in TopoDroid) in "Cave3D" format. The exported file is in the "c3d" folder
+of TopoDroid. Next a sketch file can be loaded from the 3D viewer, and the sketch is lifted to adapt to the
+3D model.<br>
+
+The sketch dialog displays the list of opened sketches.<br>
+Each item has two checkboxes: the first to switch on/off
+the display of the sketch, the second to remove the sketch. The choices must be confirmed with the "OK" button.<br>
+There is a button to load a new sketch.<br>
+Finally there is a button to rebind the point icons, if they go black.
+<br><p>
+-->
+
+
+<a href="manual14.htm">&lt; Mağara Projeleri</a> |
+<a href="manual16.htm">Dizin &gt;</a>
+
+</body></html>

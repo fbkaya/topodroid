@@ -1,0 +1,2640 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources
+  xmlns:tools="http://schemas.android.com/tools"
+  >
+    <!-- UNUSED string name="topodroid_man">https://sites.google.com/site/speleoapps/home/topodroid/docs</string -->
+    <!-- UNUSED string name="ai" translatable="false">AI</string -->
+    <!-- UNUSED string name="ai_null_chat">Null AI chat</string -->
+    <!-- UNUSED string name="ai_error">AI error %1$s</string -->
+    <!-- UNUSED string name="ai_internet">Warning. AI help requires web connection.</string -->
+    <!-- UNUSED string name="ai_no_internet">No web connection.</string -->
+    <!-- UNUSED string name="ai_no_model">No AI model</string -->
+    <!-- UNUSED string name="ai_prompt">Type your question</string -->
+    <!-- UNUSED string name="ai_invalid_key">Invalid API key</string -->
+    <!-- UNUSED string name="ai_chat_reset">Chat resetted</string -->
+    <!-- UNUSED string name="ai_key_instruction">The API key is stored on the Android internal memory\nand is only sent to Google.\nSearch internet about how to obtain a Gemini API key from Google.</string -->
+    <!-- UNUSED string name="ai_temperature">temperature</string -->
+    <!-- UNUSED string name="ai_max_tokens">max. tokens</string -->
+    <!-- GEMMA3
+    <string name="ai_init_llm">Initialized local model</string>
+    <string name="ai_init_llm_poor">Initialized local model. Degraded performances</string>
+    < UNUSED string name="ai_request">Your request:</string -->
+
+    <!-- UNUSED string name="no_api_key">AI API key has not been set</string -->
+    <string name="no_manual">Kullanım kılavuzu web\'den alınamadı</string>
+    <string name="user_man_ok">Kullanım kılavuzu çevirisi yüklendi</string>
+    <string name="user_man_fail">Kullanım kılavuzu çevirisi yüklenemedi [%1$d]</string>
+    <string name="db_not_ready">Ölçüm veritabanı hazır değil</string>
+
+    <!-- UNUSED string name="string_false">false</string -->
+    <!-- UNUSED string name="string_true">true</string -->
+
+    <!-- UNUSED string name="target_sdk" translatable="false">TopoDroid official app is on https://marcocorvi.altervista.com/TopoDroid.html\nFinish ?</string -->
+    <!-- UNUSED string name="target_sdk_stale" translatable="false">TopoDroid official app is on https://marcocorvi.altervista.com/TopoDroid.html\nThis version cannot access the old folder and must stop.\nSee https://marcocorvi.altervista.org/TopoDroidAndAndroid11.html.</string -->
+
+    <!-- UNUSED string name="desc_user_man">User manual</string -->
+    <!-- UNUSED string name="desc_points">Points</string -->
+    <!-- UNUSED string name="desc_lines">Lines</string -->
+    <!-- UNUSED string name="desc_areas">Areas</string -->
+    <string name="desc_menu">Menü</string>
+    <string name="desc_search_clear">Aramayı temizle</string>
+
+  <string name="r_title">Android-13+ UYARI</string>
+  <!-- UNUSED string name="r_dialog_1">
+On Android-11+ storage access must be granted to TopoDroid.\nYou can do this with the PC program "adb".\nOn Android: enable developer settings and usb-debug.\nConnect Android to the PC with a USB cable.\nOn the PC type "adb shell appops set com.topodroid.TDX MANAGE_EXTERNAL_STORAGE allow".
+  </string -->
+  <string name="r_dialog">Android-13 ile TopoDroid ölçümleri "Android/data" altındaki uygulama özel klasöründe saklamalıdır. Uygulama kaldırıldığında bu klasörün genellikle silindiğini unutmayın. Onaylamak için aşağıdaki alana\n"%1$s"\nyazıp düğmeye dokunun.</string>
+  <!-- UNUSED string name="r_checkboxes">You must confirm the checkbox to continue.</string -->
+<!-- FIXME FIXME FIXME -->
+  <!-- UNUSED string name="r_disclaimer">I agree that the app author(s) are not liable for any damage or loss of data.</string -->
+  <string name="r_continue">DEVAM</string>
+  <string name="r_quit">ÇIKIŞ</string>
+
+    <string name="tdm_title">TopoDroid Yöneticisi</string>
+    <string name="tdm_config_project">project.tdconfig</string>
+    <string name="double_back">Çıkmak için tekrar GERİ tuşuna basın</string>
+    <string name="tdm_disconnected_survey">Bağlantısız ölçüm</string>
+
+    <string name="new_survey_label">Yeni ölçüm</string>
+
+    <!-- UNUSED string name="version_ask">Updating to a new version of TopoDroid.\nDo you want to reinstall drawing tools?</string -->
+    <string name="symbols_ask">Çizim araçları v.%1$s yüklensin mi?\n(Mevcut v.%2$s)</string>
+    <string name="symbols_recover">Çizim araçları kurtarılsın mı?</string>
+    <!-- UNUSED string name="version_check">Last version</string -->
+    <!-- UNUSED string name="version_check_failed">Failed version check</string -->
+    <!-- UNUSED string name="version_check_latest">Version already at latest</string -->
+    <string name="version_check_newer">Yeni sürüm mevcut: %1$d</string>
+
+    <string name="setup_textsize_title">TopoDroid kurulumu. Metin boyutu</string>
+    <string name="setup_buttonsize_title">TopoDroid kurulumu. Düğme boyutu</string>
+    <string name="setup_drawingunit_title">TopoDroid kurulumu. Simge boyutu</string>
+    <string name="setup_done_title">TopoDroid kurulumu. Tamamlandı</string>
+    <string name="setup_buttonsample">Örnek düğme</string>
+
+    <string name="setup_textsize">Metin boyutunu ayarlayın.\nBunu daha sonra ana pencere ayarlarından değiştirebilirsiniz.</string>
+    <string name="setup_buttonsize">Düğme boyutunu ayarlayın.\nBunu daha sonra ana pencere ayarlarından değiştirebilirsiniz.</string>
+    <string name="setup_drawingunit">Çizim simgesi boyutunu ayarlayın.\nBunu daha sonra çizim penceresi ayarlarından değiştirebilirsiniz.</string>
+    <string name="setup_done">Temel kurulum tamamlandı.\n\nÖlçüm cihazına bağlanırken sorun yaşarsanız güvensiz soketi etkinleştirmeyi deneyin.\n\nÇizimlerin görünümü için başka ayarlar da vardır (simge boyutu, etiket boyutu, çizgi kalınlığı vb.); bunları daha sonra ayarlayabilirsiniz.\n</string>
+
+    <string name="POINT">NOKTA</string>
+    <string name="LINE">ÇİZGİ</string>
+    <string name="AREA">ALAN</string>
+    <string name="HELP">YARDIM</string>
+    <string name="STATION">İSTASYON </string>
+    <string name="UP">YUKARI</string>
+    <string name="DOWN">AŞAĞI</string>
+
+    <string name="xsplay">X</string>
+    <string name="hsplay">H</string>
+    <string name="vsplay">V</string>
+
+    <string name="pref_gen">Genel</string>
+    <string name="pref_ui">Kullanıcı Arayüzü</string>
+    <string name="pref_data">Veri</string>
+    <string name="pref_plot">Çizim</string>
+    <string name="pref_3d">3B görüntüleyici</string><!-- lint unused -->
+    <string name="pref_io">Dışa aktar</string>
+    <string name="pref_bt">Bluetooth</string>
+    <string name="pref_cal">Kalibrasyon</string>
+    <string name="pref_xt">Özel işlevler</string>
+
+    <string name="cut">KES</string>
+    <string name="copy">KOPYALA</string>
+    <string name="paste">YAPIŞTIR</string>
+    <string name="copied">%1$s panoya kopyalandı</string>
+
+    <string name="memoryA3">DistoX A3 belleği</string>
+    <string name="memoryX310">DistoX X310 belleği</string>
+    <string name="memoryXBLE">DistoX-BLE belleği</string>
+    <string name="memoryCavway">Cavway belleği</string>
+    <!-- UNUSED string name="memory_data">Device data</string -->
+
+    <string name="thp_user">kullanıcı</string>
+    <string name="thp_label">etiket</string>
+    <string name="thp_section">kesit</string>
+    <string name="thp_section_point">kesit-noktası</string>
+    <string name="thp_picture">fotoğraf</string>
+    <string name="thp_station">istasyon</string>
+    <!-- UNUSED string name="thp_danger">danger</string -->
+    <string name="thl_user">kullanıcı</string>
+    <string name="thl_wall">duvar</string>
+    <string name="thl_section">kesit</string>
+    <string name="tha_user">kullanıcı</string>
+    <string name="tha_water">su</string>
+
+    <!-- UNUSED string name="make_walls">Walls</string -->
+    <string name="missing_station">Eksik istasyon</string>
+    <string name="station_not_found">İstasyon bulunamadı</string>
+    <string name="station_coords">D %1$.2f K %2$.2f Z %3$.2f</string>
+    <string name="station_not_saved">İstasyon kaydedilmedi</string>
+    <string name="station_name_conflict">Çakışan adlar. Yine de devam edilsin mi?</string>
+
+    <string name="shot_not_found">Atış bulunamadı</string>
+    <string name="shot_not_saved">Atış kaydedilmedi</string>
+    <string name="bad_sibling">Hatalı eş ana hat</string>
+    <!-- UNUSED string name="bad_station">Bad station: %1$s</string -->
+    <string name="bad_station_name">Geçersiz istasyon adı</string>
+    <string name="equal_station_names">Aynı istasyon adları</string>
+    <string name="invalid_name">Geçersiz ad</string>
+    <!-- UNUSED string name="missing_area">AREA</string -->
+    <!-- UNUSED string name="missing_hint">Please, enable the missing tools or install them</string -->
+    <!-- UNUSED string name="missing_line">LINE</string -->
+    <!-- UNUSED string name="missing_point">POINT</string -->
+    <!-- UNUSED string name="missing_save">Sketch has missing drawing tools.\nNot saving it.</string -->
+    <!-- UNUSED string name="missing_symbols">There are missing drawing tools.\nSave anyway ?</string -->
+    <!-- UNUSED string name="missing_title">MISSING SYMBOLS</string -->
+    <!-- UNUSED string name="missing_warning">The following drawing tools are missing.\n</string -->
+    <string name="failed_snap_to_line">Alan sınırını tutturmak için yakın çizgi noktası yok</string>
+    <string name="failed_snap_to_point">Noktayı tutturmak için yakın nokta yok</string>
+    <string name="failed_snap_to_splays">Çizgiyi tutturmak için yakın yan ölçüm yok</string>
+    <string name="failed_append_to_line">Başka bir çizgiye eklenemedi</string>
+    <string name="failed_zoomfit">Ekrana sığdırılamadı</string>
+    <string name="fail_forget_device">Android BT cihazını unutamadı</string>
+    <string name="fail_load_both">Plan ve kesit yüklenemedi\nDevam ederseniz yedekten geri yükleyin</string>
+    <string name="fail_load_plan">Plan yüklenemedi\nDevam ederseniz yedekten geri yükleyin</string>
+    <string name="fail_load_profile">Kesit yüklenemedi\nDevam ederseniz yedekten geri yükleyin</string>
+
+    <string name="bric_device">Cihaz %1$s</string>
+    <string name="bric_ble">BLE %1$s</string>
+    <string name="bric_fw">Donanım yazılımı %1$s</string>
+    <string name="bric_hw">Donanım %1$s</string>
+    <string name="bric_battery">Pil %1$d%%</string>
+    <string name="bric_battery_wait">Pil …</string>
+    <string name="bric_reset_time">Saati sıfırla</string>
+    <string name="bric_clear_memory">Belleği temizle</string>
+    <string name="bric_future_time">Gelecek bir zamana sıfırlama reddedildi</string>
+    <string name="bric_ask_memory_clear">BRIC belleği temizlensin mi?</string>
+    <string name="bric_reset_ok">Saat sıfırlandı</string>
+    <string name="bric_reset_fail">Başarısız: saat sıfırlama</string>
+    <string name="bric_clear_ok">Bellek temizlendi</string>
+    <string name="bric_clear_fail">Başarısız: bellek temizleme</string>
+
+    <string name="calibration_title">Cihaz sapma değerleri</string>
+    <string name="calibration_length">Şerit metre</string>
+    <string name="calibration_azimuth">Pusula</string>
+    <string name="calibration_clino">Eğimölçer</string>
+
+    <string name="calib_new">Yeni kalibrasyon</string>
+    <string name="calib_exists">Kalibrasyon adı zaten kullanılıyor</string>
+    <string name="calib_delete">Kalibrasyonu sil </string>
+    <string name="calib_device_mismatch">Uyarı: Kalibrasyon-Cihaz uyumsuzluğu</string>
+    <string name="calib_no_name">Ad zorunludur</string>
+    <string name="calib_no_coeff">Kalibrasyon katsayıları ayarlanmadı</string>
+    <string name="calib_gm_policy">Grup politikası</string>
+    <string name="calib_gm_undelete">Kalibrasyon verileri geri alınsın mı?</string>
+    <!-- UNUSED string name="calib_offgroup_data">Possibly %1$d off-group data</string -->
+    <string name="calib_saved">Kalibrasyon kaydedildi</string>
+    <string name="calib_updated">Kalibrasyon güncellendi</string>
+    <string name="calib_compute_groups">Kalibrasyon veri grupları hesaplanıyor …</string>
+    <string name="calib_compute_coeffs">Kalibrasyon katsayıları hesaplanıyor …</string>
+    <!-- UNUSED string name="calib_read_coeffs">Reading calibration coefficients &#8230;</string -->
+    <string name="calib_write_coeffs">Kalibrasyon katsayıları yazılıyor …</string>
+    <string name="calib_validation">%1$s ile %2$s doğrulaması</string>
+    <string name="calib_reset_ok">Kalibrasyon sıfırlandı</string>
+    <!-- UNUSED string name="connect_failed">Failed connect</string -->
+    <!-- UNUSED string name="data"> data</string -->
+    <string name="using_a">Mevcut %1$s</string>
+    <string name="using_b">Alternatif %1$s</string>
+    <string name="cali_err">hata: ort. %1$.2f°, std. sapma %2$.2f°, maks. %3$.2f°</string>
+    <string name="cali_time">Kalibrasyon: %1$s</string>
+    <string name="calib_error">Ortalama hata: %1$.2f° (BH delta %2$.3f)</string>
+    <string name="calib_validate_error">Ortalama hata: %1$.2f °</string>
+    <string name="calib_stddev">Hata std. sapması: %1$.2f°</string>
+    <string name="calib_max_error">Maks. hata: %1$.2f°</string>
+    <string name="calib_ave_std">Doğruluk: %1$.2f ± %2$.2f °</string>
+    <string name="calib_precision">Hassasiyet</string>
+    <string name="calib_iter">Yineleme: %1$d</string>
+    <string name="calib_dip">Manyetik eğim: %1$.1f°</string>
+    <string name="calib_roll">Yalpa farkı: %1$.2f°</string>
+    <string name="calib_reset">Cihaz kalibrasyonu sıfırlansın mı?</string>
+    <string name="calib_min_error">Minimum hata</string>
+    <string name="calib_delta_dir">Yön farkı: %1$.2f ± %2$.2f° (maks %3$.2f°)</string>
+    <string name="calib_acc_thr">İvme [%]</string>
+    <string name="calib_mag_thr">Manyetik [%]</string>
+    <string name="calib_dip_thr">Eğim açısı [°]</string>
+    <string name="magn_dip">Manyetik eğim°</string>
+    <string name="auto_calib">Oto Kalibrasyon</string>
+    <string name="autocalib_not_supported">Kalibrasyon hesaplaması gerekli</string><!-- lint: unused -->
+    <string name="recalibrate_with">Atışları %1$s ile yeniden hesapla</string>
+    <string name="recalibrate_none">Kalibrasyon seçilmedi</string>
+    <string name="recalibrate_no_cavway">Cavway kalibrasyonu değil</string>
+    <string name="recalibrate_no_coeff">Kalibrasyon katsayısı yok</string>
+    
+    <string name="algorithm">Algoritma:</string>
+    <string name="auto">otomatik</string>
+    <string name="linear">doğrusal</string>
+    <string name="non_linear">doğrusal olmayan</string>
+    <!-- UNUSED string name="algo_minimum" translatable="false">minimum</string -->
+   
+    <!-- UNUSED string name="device_algo_failed">Algorithm auto-determination failed\nUsing linear algorithm</string -->
+    <string name="device_address">Adres %1$s</string>
+    <string name="device_connection_failed">Cihaz bağlantısı başarısız</string>
+    <string name="device_command_failed">Cihaz komutu başarısız</string>
+    <string name="device_switching">%1$s cihazına geçiliyor</string>
+    <string name="device_operation_busy">Cihaz işlemi meşgul</string>
+    <string name="device_pair_duplicate">Yinelenen cihaz eşleşmesi</string>
+    <string name="address">Adres</string>
+    <string name="model_invalid">geçersiz numara</string>
+    <string name="model_missing">eksik numara</string>
+    <!-- UNUSED string name="device_busy">Device busy</string -->
+    <string name="device_illegal_addr">Geçersiz bellek adresi</string>
+    <string name="device_already_present">Cihaz zaten mevcut</string>
+    <string name="device_no_name">Adsız cihaz %1$s</string>
+    <string name="device_all_named">Adsız cihaz yok</string>
+    <string name="device_info">Cihaz bilgisi</string>
+    <!-- UNUSED string name="device_model_set">DO YOU REALLY WANT TO CHANGE THE MODEL OF THE DEVICE</string -->
+    <!-- UNUSED string name="device_none">No device selected</string -->
+    <!-- UNUSED string name="device_paired">Device is paired</string -->
+    <string name="device_reset">Cihaz belleği sıfırlansın mı?</string>
+    <string name="device_clear">Cihaz belleğini temizle</string>
+    <string name="device_code">Cihaz kodu %1$4d</string>
+    <string name="device_firmware">Donanım yazılımı %1$d.%2$d</string>
+    <string name="device_hardware">Donanım %1$d.%2$d</string>
+    <!-- UNUSED string name="device_memory">Memory %1$02x.%2$02x</string -->
+    <string name="device_status_angle_grad">Açı birimi: grad</string>
+    <string name="device_status_angle_degree">Açı birimi: derece</string>
+    <string name="device_status_compass_on">Pusula/eğimölçer: açık</string>
+    <string name="device_status_compass_off">Pusula/eğimölçer: kapalı</string>
+    <string name="device_status_calib">Mod: kalibrasyon</string>
+    <string name="device_status_normal">Mod: normal</string>
+    <string name="device_status_silent_on">Sessiz: açık</string>
+    <string name="device_status_silent_off">Sessiz: kapalı</string>
+    <string name="bt_reset">Bluetooth sıfırlama</string>
+    <!-- UNUSED string name="bt_busy">Bluetooth busy</string -->
+    <string name="save_as">farklı kaydet</string>
+    <string name="nickname">Takma ad</string>
+    <string name="unknown_device_type">Bilinmeyen cihaz türü %1$d</string>
+    <string name="unsupported_device_type">Desteklenmeyen cihaz türü</string>
+
+    <string name="comment">yorum</string>
+    <!-- UNUSED string name="flag">Flag</string -->
+    <!-- UNUSED string name="backshot">backshot</string -->
+    <!-- UNUSED string name="duplicate">duplicate</string -->
+    <!-- UNUSED string name="regular">regular</string -->
+    <!-- UNUSED string name="surface">surface</string -->
+    <!-- UNUSED string name="extend">Extend</string -->
+    <!-- UNUSED string name="extend_ignore">None</string -->
+    <string name="extend_left">Sol</string>
+    <string name="extend_right">Sağ</string>
+    <string name="extend_vert">Düşey</string>
+    <!-- UNUSED string name="external_prompt">Enter measurement</string -->
+    <string name="splay_at_to">VARILAN istasyonda LRUD</string>
+    <string name="lrud">LRUD</string>
+    <string name="strike_dip">Eğim yönü %1$.0f eğim %2$.0f</string>
+
+    <string name="few_points">Çok az veri noktası</string>
+    <string name="few_data">Çok az kalibrasyon verisi</string>
+    <string name="few_iter">Başarısız: çok fazla yineleme\nVerilerinizi kontrol edin</string>
+    <string name="few_groups">Gruplu veri yetersiz</string>
+    <!-- UNUSED string name="found_groups" tools:ignore="PluralsCandidate">Found %1$d groups</string -->
+    <string name="regroup">Yeniden gruplama yok</string><!-- lint: unused -->
+    <!-- UNUSED string name="few_plots">Not enough sketches</string -->
+    <string name="few_calibs">Yeterli kalibrasyon yok</string>
+    <string name="getting_info">Cihaz bilgisi alınıyor …</string>
+
+    <string name="calib_import_title">Kalibrasyon içe aktarma</string>
+    <string name="import_title">Ölçüm içe aktarma</string>
+    <!-- UNUSED string name="export_data_title">Data export</string -->
+    <!-- UNUSED string name="export_plot_title">Sketch export</string -->
+    <!-- UNUSED string name="export_overview_title">Overview export</string -->
+    <string name="export_model_title">3B model dışa aktarma</string>
+    <string name="export_tdconfig_title">Proje dışa aktarma</string>
+    <!-- UNUSED string name="import_wait">Importing file &#8230; please wait &#8230;</string -->
+    <string name="import_already">Ölçüm adı zaten mevcut</string>
+    <string name="import_partial">Kısmi dosya içe aktarıldı</string>
+    <string name="import_bad">Geçersiz içe aktarma dosyası</string>
+    <string name="import_none">İçe aktarılacak dosya yok</string>
+    <string name="import_failed">Başarısız: dosya içe aktarma</string>
+    <string name="file_not_found">Dosya bulunamadı</string>
+    <string name="import_calib_ok">Kalibrasyon içe aktarıldı</string>
+    <string name="import_calib_no_header">Kalibrasyon dosyası: hatalı başlık</string>
+    <string name="import_calib_already">Kalibrasyon adı zaten mevcut</string>
+    <string name="import_calib_mismatch">Kalibrasyon-cihaz uyumsuzluğu</string>
+    <string name="import_calib_no_data">Kalibrasyon dosyası: veri yok</string>
+    <string name="import_calib_io_error">Kalibrasyon dosyası: okuma hatası</string>
+    <string name="imported_file">%1$s içe aktarıldı</string>
+    <string name="import_zip_ok">ZIP dosyası içe aktarıldı</string>
+    <string name="import_zip_newer">Daha yeni sürümden ZIP içe aktarıldı</string>
+    <!-- UNUSED string name="import_zip_wait">Imported zip file may take long. Please wait &#8230;</string -->
+    <!-- UNUSED string name="sketch_saving">Saving sketch &#8230; please wait &#8230;</string -->
+    <string name="GPS_position_none">GPS konum verisi yok</string>
+    <string name="GPX_record_none">GPX nokta kaydı yok</string>
+    <string name="MT_points_none">MobileTopographer nokta dosyası yok</string>
+    <string name="MT_bad_file">Hatalı MobileTopographer dosyası</string>
+    <string name="bad_manifest">Hatalı manifest dosyası [%1$d]</string>
+    <string name="bad_manifest_zip">Başarısız: zip okuma hatası</string>
+    <string name="bad_manifest_td">Başarısız: TopoDroid sürümü çok eski</string>
+    <string name="bad_manifest_db_old">Başarısız: veritabanı sürümü çok eski</string>
+    <string name="bad_manifest_db_new">Başarısız: veritabanı sürümü çok yeni</string>
+    <!-- UNUSED string name="bad_manifest_name">Failed: survey name differ from zip name</string -->
+    <string name="bad_manifest_present">Başarısız: yinelenen ölçüm adı</string>
+    <string name="bad_manifest_db">Başarısız: veritabanı açılamıyor</string>
+    <string name="bad_manifest_sql">Başarısız: SQL hatası</string>
+    <string name="bad_manifest_number">Başarısız: yanlış sayı</string>
+    <string name="bad_manifest_manifest">Başarısız: yanlış manifest</string>
+    <string name="bad_manifest_file">Başarısız: manifest açılamadı</string>
+    <string name="bad_manifest_missing">Başarısız: eksik manifest</string>
+    <string name="bad_manifest_error">Başarısız: manifest okuma hatası</string>
+    <string name="bad_manifest_other">Başarısız: beklenmeyen hata</string>
+    <string name="archive_reset_color">Uyarı. Özel renkler sıfırlandı</string>
+ 
+    <string name="pleasewait">Lütfen bekleyin</string>
+    <string name="processing">işleniyor …</string>
+    <!-- UNUSED string name="idle" translatable="false">&#8230;</string -->
+
+    <!-- UNUSED string name="head_tail">Memory: </string -->
+    <string name="head_tail_failed">DistoX bellek dizini okunamadı</string>
+    <string name="head_tail_store_failed">DistoX bellek dizini kaydedilemedi</string>
+    <!-- UNUSED string name="pairing_failed">Failed pairing</string -->
+
+    <string name="datamode_normal">Normal veri modu</string>
+    <string name="datamode_diving">Dalış veri modu</string>
+    <string name="illegal_data_value">Geçersiz veri değeri</string>
+
+    <string name="geocode_title">Jeomorfoloji Kodu</string>
+    <string name="photo_title">Fotoğraf</string>
+    <string name="photo_text">Fotoğraf yorumu girin</string>
+    <!-- UNUSED string name="photo_failed">Failed photo</string -->
+    <string name="photo_not_ready">Fotoğraf hazır değil. Bekleyin …</string>
+    <string name="photo_max_captures">Maksimum çekim sınırına ulaşıldı</string>
+    <string name="photo_many_pictures">Çok fazla fotoğraf</string>
+    <string name="label_title">Etiket</string>
+    <string name="label_text">Etiket metnini girin</string>
+    <!-- UNUSED string name="altitude">Alt. </string -->
+    <!-- UNUSED string name="h_ellipsoid">H ellipsoid </string -->
+    <string name="h_geoid">H jeoit </string>
+    <string name="latitude">Enlem </string>
+    <string name="longitude">Boylam </string>
+    <!-- UNUSED string name="h_ellipsoid_hint">H ellipsoid [m]</string -->
+    <string name="h_geoid_hint">H jeoit [m]</string>
+    <string name="accuracy_hint">Doğruluk [m]</string>
+    <string name="latitude_hint">Enlem dd:dd:ss.sss</string>
+    <string name="longitude_hint">Boylam dd:dd:ss.sss</string>
+    <string name="loop_closure_errors">Poligon kapanma hataları</string>
+    <string name="loop_none">poligon yok</string>
+    <string name="loops_bad">Hatalı poligonlar: %1$d</string>
+    <!-- UNUSED string name="long_lat">Long-Lat</string -->
+    <!-- UNUSED string name="multistation_plane">Multiple-station plane</string -->
+
+    <string name="error_m">Doğruluk [m]</string>
+    <string name="fmt_error_h">Doğruluk: %1$.1f m</string>
+    <string name="fmt_error_m">Doğruluk: Y %1$.1f D %2$.1f m</string>
+    <string name="fmt_h_geoid">Jeoit yüks.: %1$.0f m</string>
+    <!-- UNUSED string name="fmt_h_ellipsoid">Ellipsoid alt.: %1$.0f m</string -->
+    <string name="location_start_fine">Hassas konum başlatılıyor</string>
+    <string name="location_enabled">KONUM özelliğinin açık olduğundan emin olun ve tekrar deneyin</string>
+    <string name="location_no_permission">KONUM izni gerekli</string>
+    <string name="location_permission_setting">KONUM izni ayarlansın mı?</string>
+    <string name="no_gps_hardware">GPS donanımı yok</string>
+    <!-- UNUSED string name="depth_error">Warning. Data depth error</string -->
+    <string name="bt_scan_in_progress">BT taraması sürüyor. Bekleyin …</string>
+    <string name="bt_scan_no_permission">BT taraması için izin gerekli</string>
+    <string name="bt_scan_permission_setting">BT tarama izni ayarlansın mı?</string>
+    <string name="discovery_error">BT bulma hatası: %1$s</string>
+    <string name="depth_format">Derinlik %1$.1f</string>
+    <string name="camera_no_permission">Fotoğraf çekmek için KAMERA izni gerekli</string>
+    <string name="camera_permission_setting">KAMERA izni ayarlansın mı?</string>
+    <string name="audio_no_permission">Ses kaydetmek için SES izni gerekli</string>
+    <string name="audio_permission_setting">SES izni ayarlansın mı?</string>
+
+    <string name="error_azimuth_required">Azimut gerekli</string>
+    <string name="error_length_required">Uzunluk gerekli</string>
+    <string name="error_depth_required">Derinlik gerekli</string>
+    <string name="error_clino_required">Eğim gerekli</string>
+    <string name="error_comment_required">Yorum gerekli</string>
+    <string name="error_begin_required">Başlangıç adresi gerekli</string>
+    <string name="error_number_required">Veri sayısı gerekli</string>
+    <string name="error_declination_number">Manyetik sapma sayı olmalıdır</string>
+    <string name="error_end_required">Bitiş adresi gerekli</string>
+    <string name="error_fixes_nocs">Koordinat sistemsiz sabit noktalar %1$s:\n%2$s</string>
+    <string name="error_from_required">İlk istasyon gerekli</string>
+    <string name="error_group_required">Grup numarası gerekli</string>
+    <string name="error_group_non_integer">Grup tam sayı olmalıdır</string>
+    <string name="error_alt_required">Rakım gerekli</string>
+    <string name="error_invalid_number">Geçersiz sayı</string>
+    <!-- UNUSED string name="error_invalid_name">Invalid name</string -->
+    <string name="error_lat_required">Enlem gerekli</string>
+    <string name="error_long_required">Boylam gerekli</string>
+    <string name="error_name_exists">Proje adı zaten kullanılıyor</string>
+    <string name="error_name_invalid">Geçersiz proje adı</string>
+    <string name="error_name_required">Ad gerekli</string>
+    <!-- UNUSED string name="error_text_required">Text required</string -->
+    <string name="error_station_number">Yanlış istasyon sayısı</string>
+    <!-- UNUSED string name="error_name_duplicate">Duplicate name</string -->
+    <string name="error_no_section_in_section">Enine kesit içinde enine kesite izin verilmez</string>
+    <string name="error_profile_slant_section">Kesit görünümünde eğik enine kesit etkin değil</string>
+    <string name="error_team_required">Ekip gerekli</string>
+
+    <!-- UNUSED string name="error_dir_exists">Directory already exists</string -->
+    <!-- UNUSED string name="error_nick_required">X-section name required</string -->
+    <string name="error_start_required">Referans istasyonu gerekli</string>
+    <!-- UNUSED string name="error_station_already_fixed">Station already with coordinates</string -->
+    <string name="error_station_required">İstasyon gerekli</string>
+    <string name="error_station_fixed">Koordinatlı istasyon</string>
+    <string name="error_station_non_existing">Mevcut olmayan istasyon</string>
+    <string name="error_sensor_required">Sensör gerekli</string>
+    <string name="error_value_required">Değer gerekli</string>
+    <string name="error_bad_fixes">Ölçümde olmayan sabit noktalar</string>
+    <string name="error_bad_name">Dosya adı değiştirildi</string>
+    <!-- UNUSED string name="error_question">Please, enter a question</string -->
+
+    <string name="group_title">Kalibrasyon veri grupları</string>
+    <!-- UNUSED string name="group_policy_four">Policy: group by four</string -->
+    <!-- UNUSED string name="group_policy_sixteen">Policy: four groups of four, other single</string -->
+    <!-- UNUSED string name="group_policy_distance">Policy: group by angular distance</string -->
+    <string name="group_reset">Grupları sıfırla</string>
+
+    <!-- UNUSED string name="scale">scale</string -->
+    <!-- UNUSED string name="reversed">reversed</string -->
+    <string name="options">seçenekler</string>
+    <string name="outline">dış hat</string>
+    <string name="out">dışa</string>
+    <string name="in" >içe</string>
+    <!-- UNUSED string name="none">none</string -->
+    <!-- UNUSED string name="barrier_add">Hide following shots</string -->
+    <string name="hide_from">Şuradan gizle</string>
+    <!-- UNUSED string name="barrier_del">Show following shots</string -->
+    <!-- UNUSED string name="hidden_add">Hide previous shots</string -->
+    <!-- UNUSED string name="hidden_del">Show previous shots</string -->
+    <string name="hidden_show">İstasyon ötesindeki atışları göster</string>
+    <!-- UNUSED string name="splays_toggle">Toggle splays display</string -->
+    <string name="splays_on_off">Yan ölçümler</string>
+    <!-- UNUSED string name="including_splays">including splays</string -->
+    <string name="with_splays">yan ölçümlerle</string>
+    <string name="cell_size">Hücre boyutu [m]</string>
+    <string name="reset_ids">Kimlikleri sıfırla</string>
+
+    <string name="legs">Ana hatlar</string>
+    <string name="stations">İstasyon</string>
+    <string name="splays">Yan ölçümler</string>
+    <!-- UNUSED string name="splays_none">none</string -->
+    <!-- UNUSED string name="splays_old">old</string -->
+    <!-- UNUSED string name="splays_new">new</string -->
+
+    <!-- UNUSED string name="fmt_listen">LISTEN | %1$s</string -->
+    <string name="fmt_id">ID %1$s</string>
+    <string name="fmt_latitude_dd_dms">Enlem: %1$s [%2$s]</string>
+    <string name="fmt_longitude_dd_dms">Boylam: %1$s [%2$s]</string>
+    <!-- UNUSED string name="fmt_savetext">%1$d &lt;%2$s&gt; %3$s</string --> 
+
+    <string name="fixed">sabit</string>
+    <string name="painted">boyalı</string>
+
+    <!-- UNUSED string name="cbd_title">Base directory</string -->
+    <string name="cwd">TopoDroid proje dizini</string>
+    <string name="empty_cwd">Boş proje adı</string>
+    <!-- UNUSED string name="bad_cbd">Base directory non-existent or not writable</string -->
+    <string name="bad_cwd">Proje adı dizin yolu olamaz</string>
+    <string name="bad_line">Geçersiz çizgi türü</string>
+    <string name="bad_point">Geçersiz nokta türü</string>
+    <string name="index_oob">Dizin sınır dışında %1$d</string>
+
+    <string name="no_audio">Ses kaydı yok</string>
+    <string name="no_bt">Bluetooth yok</string>
+    <string name="no_calib">Kalibrasyon yok</string>
+    <string name="no_calib_check">Kalibrasyon kontrol atışı yok</string>
+    <string name="no_calibration">Kalibrasyon seçilmedi</string>
+    <!-- UNUSED string name="no_capture_app">No image capture app</string -->
+    <string name="no_cave3d">Cave3D yüklü değil</string>
+    <string name="no_data_reduction">Veri indirgeme yok</string>
+    <string name="no_db">Veritabanı yok</string>
+    <string name="no_device_address">Cihaz seçilmedi</string>
+    <string name="no_device_window">İndirme sırasında cihaz penceresi kullanılamaz</string>
+    <!-- UNUSED string name="no_device_found">Found no device</string -->
+    <string name="no_feature_audio">Ses desteklenmiyor</string>
+    <!-- UNUSED string name="no_feature_pdf">PDF not supported</string -->
+    <string name="no_gms">Kalibrasyonda veri yok.\nİndir düğmesini kullanın</string>
+    <string name="no_geo_station">Başarısız: coğrafi konumlu istasyon yok</string>
+    <!-- UNUSED string name="no_geopoint_app">No GNSS app</string -->
+    <string name="no_leg_first">Seçim bir ana hatla başlamıyor</string>
+    <string name="no_leg_intersection">Kesit çizgisi hiçbir ana hattı kesmiyor</string>
+    <string name="no_location_data">Konum verisi yok</string>
+    <string name="no_native_lib">Eksik yerel kütüphane</string>
+    <!-- UNUSED string name="no_paired_device">No paired device.\nScan and pair a device</string -->
+    <string name="no_photos">Ölçümde fotoğraf yok</string>
+    <string name="no_plots">Ölçümde çizim yok\nOluşturmak için Ekle düğmesini kullanın</string>
+    <string name="no_profile_overview">İzdüşüm kesitler için genel bakış yok</string>
+    <string name="no_proj4">Proj4 yüklü değil</string>
+    <string name="no_sensors">Ölçümde sensör verisi yok</string>
+    <string name="no_stations">Ölçümde istasyon yok</string>
+    <!-- UNUSED string name="no_shots">Survey has no shots.\nUse Download button to get some</string -->
+    <string name="no_search_result">Arama sonucu yok.</string>
+    <string name="no_survey">Ölçüm seçilmedi.</string>
+    <string name="no_symbols">Sembol paleti yok.</string>
+    <!-- UNUSED string name="no_thmanager">ThManager not installed</string -->
+    <!-- UNUSED string name="no_db_viewer">DB_viewer app not found</string -->
+    <!-- UNUSED string name="no_undelete">No item to recover</string -->
+    <!-- UNUSED string name="no_undelete_paste">No item to recover/paste</string -->
+    <string name="format_measure_plan">M %1$.2f %2$.2f X %3$.2f Y %4$.2f A. %5$.1f"</string>
+    <string name="format_measure_profile">M %1$.2f %2$.2f X %3$.2f Y %4$.2f E. %5$.1f"</string>
+    <string name="format_setting">%1$s ayarı %2$s yapılsın mı?</string>
+
+    <string name="menu_3d">3B</string>
+    <string name="menu_about">HAKKINDA</string>
+    <string name="menu_area">ALAN</string>
+    <string name="menu_audio">SES</string>
+    <!-- UNUSED string name="menu_attach">CONNECT</string -->
+    <!-- UNUSED string name="menu_attached">Connected</string -->
+    <!-- UNUSED string name="menu_ready">Ready</string -->
+    <!-- UNUSED string name="menu_backups">CLEAR BACKUPS</string -->
+    <string name="menu_calib_check">KALİB. KONTROL</string>
+    <string name="menu_close">KAPAT</string>
+    <!-- UNUSED string name="menu_clear">CLEAR</string -->
+    <string name="menu_color">RENGİ TEMİZLE</string>
+    <string name="menu_cwd">KLASÖR</string>
+    <string name="menu_delete">SİL</string>
+    <string name="menu_detach">BAĞLANTIYI KES</string>
+    <!-- UNUSED string name="menu_display">DISPLAY</string -->
+    <string name="menu_show_deleted">SİLİNENLERİ GÖSTER</string>
+    <string name="menu_hide_deleted">SİLİNENLERİ GİZLE</string>
+    <string name="menu_device">CİHAZ</string>
+    <string name="menu_device_add">ADSIZ EKLE</string> <!-- KEEP -->
+    <string name="menu_export">DIŞA AKTAR</string>
+    <string name="menu_bulkops">TOPLU İŞLEM</string>
+    <string name="menu_exit">ÇIKIŞ</string>
+    <string name="menu_search">ARA</string>
+    <string name="menu_firmware">YAZILIM</string>
+    <string name="menu_geopoint_app">GNSS UYG.</string>
+    <string name="menu_recover">KURTAR</string>
+    <string name="menu_recover_paste">KURTAR | YAPIŞTIR</string>
+    <string name="menu_reload">YENİDEN YÜKLE</string>
+    <string name="menu_rename_delete">İŞLEMLER</string>
+    <string name="menu_rename">YENİDEN ADLANDIR</string>
+    <string name="menu_plot_scrap">PAFTALAR</string>
+    <string name="menu_switch">KAPAT | DEĞİŞTİR</string>
+    <string name="menu_help">YARDIM</string>
+    <!-- UNUSED string name="menu_join_survey">CO-SURVEY</string -->
+    <!-- UNUSED string name="menu_logs">LOGS</string -->
+    <string name="menu_manual_calibration">CİHAZ SAPMASI</string>
+    <string name="menu_options">AYARLAR</string>
+    <string name="menu_overview">GENEL BAKIŞ</string>
+    <string name="menu_packets">PAKETLER</string>
+    <string name="menu_calib_auto">OTO-KALİB.</string><!-- lint: unused -->
+    <!-- UNUSED string name="menu_pair">PAIR</string -->
+    <string name="menu_palette">PALET</string>
+    <string name="menu_photo">FOTOĞRAF</string>
+    <string name="menu_stations">İSTASYONLAR</string>
+    <string name="menu_sections">KESİTLER</string>
+    <string name="menu_sensor">SENSÖR</string>
+    <string name="menu_scan">BT TARA</string>
+    <!-- UNUSED string name="menu_scan_ble">BLE SCAN</string -->
+    <!-- UNUSED string name="menu_station" copyable="fr">STATIONS</string -->
+    <string name="menu_stats">İSTATİSTİK</string>
+    <string name="menu_survey">ÖLÇÜM BİLGİSİ</string>
+    <!-- UNUSED string name="menu_sync">SYNC</string -->
+    <!-- UNUSED string name="menu_tdr2th2">TH2 SKETCHES</string -->
+    <!-- UPDATES string name="menu_updates">CHECK UPDATES</string -->
+    <string name="menu_validate">DOĞRULA</string>
+    <string name="menu_zoom_fit">EKRANA SIĞDIR</string>
+    <string name="menu_plot_search">İSTASYON ARA</string>
+
+    <!-- FIXED_ZOOM -->
+    <string name="zoom_fixed">Milimetrik kağıt</string>
+
+    <!-- UNUSED string name="start_scan">Start scan</string -->
+    <!-- UNUSED string name="stop_scan">Stop scan</string -->
+    <!-- UNUSED string name="scan_started">Discovery started</string -->
+    <!-- UNUSED string name="scan_finished">Discovery finished</string -->
+    <string name="scanning">Taranıyor … Lütfen bekleyin</string>
+
+    <!-- UNUSED string name="title_scan">BLE scan</string -->
+    <!-- UNUSED string name="ble_scan_failed">Failed BLE scan</string -->
+    <!-- UNUSED string name="ble_gatt_failure">BLE failure</string -->
+    <string name="ble_no_remote">Uzak cihaz yok</string>
+    <!-- UNUSED string name="ble_control">Control</string -->
+    <!-- UNUSED string name="ble_connect">Connect</string -->
+    <!-- UNUSED string name="ble_disconnect">Disconnect</string -->
+    <!-- UNUSED string name="bric_scan">Scan</string -->
+    <!-- UNUSED string name="bric_shot">Shot</string -->
+    <!-- UNUSED string name="bric_laser">Laser</string -->
+    <!-- UNUSED string name="bric_off">Off</string -->
+    <string name="bric_memory">BRIC belleği</string>
+
+    <string name="popup_join_pt">Noktaya yakala</string>
+    <string name="popup_snap_ln">Çizgiye yakala</string>
+    <string name="popup_snap_to_splays">Yan ölçümlere yakala</string>
+    <string name="popup_split_pt">Nokta ekle</string>
+    <string name="popup_split_pts">Noktalar ekle</string>
+    <string name="popup_split_ln">Çizgiyi böl</string>
+    <string name="popup_sharp_pt">Parçayı düzleştir</string>
+    <string name="popup_curve_pt">Parçayı yumuşat</string>
+    <string name="popup_remove_pt">Noktayı kaldır</string>
+    <string name="popup_append_line">Çizgiye bağla</string>
+    <string name="popup_multiselect">Çoklu yol</string>
+    <string name="popup_finish">Bitir</string>
+    <string name="popup_delete">Sil</string>
+    <string name="popup_decimate">Seyrelt</string>
+    <string name="popup_join">Birleştir</string>
+    <string name="popup_store">Sakla</string>
+    <string name="popup_restore">Geri yükle</string>
+    <string name="popup_reverse">Ters çevir</string>
+
+    <string name="popup_erase_all">Tümünü sil</string>
+    <string name="popup_erase_point">Noktaları sil</string>
+    <string name="popup_erase_line">Çizgileri sil</string>
+    <string name="popup_erase_area">Alanları sil</string>
+
+    <string name="popup_select_all">Tümünü seç</string>
+    <string name="popup_select_point">Noktaları seç</string>
+    <string name="popup_select_line">Çizgileri seç</string>
+    <string name="popup_select_area">Alanları seç</string>
+    <string name="popup_select_shot">Atışları seç</string>
+    <string name="popup_select_station">İstasyonları seç</string>
+
+    <string name="popup_color_none">Varsayılan renk</string>
+    <string name="popup_color_survey">Ölçüme göre renklendir</string>
+    <string name="popup_color_depth">Derinliğe göre renklendir</string>
+    <string name="popup_color_surface">Yüzey derinliğine göre</string>
+    <string name="popup_color_distance">Yüzey mesafesine göre</string>
+
+    <!-- UNUSED string name="popup_cont_none">None</string -->
+    <!-- UNUSED string name="popup_cont_start">Start point</string -->
+    <!-- UNUSED string name="popup_cont_end">End point</string -->
+    <!-- UNUSED string name="popup_cont_both">Both points</string -->
+    <!-- UNUSED string name="popup_cont_continue" copyable="fr">Continue</string -->
+
+    <!-- UNUSED string name="connection_error">Connection error</string -->
+    <!-- UNUSED string name="connecting">Connecting &#8230;</string -->
+    <!-- UNUSED string name="connected_none">Not connected</string -->
+    <!-- UNUSED string name="connected_already">Already connected</string -->
+
+    <!-- UNUSED string name="not_available">BT not available</string -->
+    <string name="not_enabled">BT etkin değil</string>
+
+    <!-- UNUSED string name="not_implemented">Not implemented yet</string -->
+    <string name="null_bitmap">Görüntü oluşturulamadı [Bellek yetersiz]</string>
+    <string name="photo">fotoğraf</string>
+    <!-- UNUSED string name="photo_camera">Old camera</string -->
+    <string name="photo_comment_prompt">Fotoğraf yorumu girin</string>
+    <string name="photo_azimuth_clino">Azimut: %1$.1f Eğim %2$.1f</string>
+    <!-- UNUSED string name="photo_name">station/name</string -->
+    <!-- UNUSED string name="photo_photo">photo</string -->
+    <!-- UNUSED string name="photo_sensor">sensor</string -->
+    <!-- UNUSED string name="photo_external">measurement</string -->
+    <!-- UNUSED string name="photo_sensor_prompt">Select photo or sensor</string -->
+    <!-- UNUSED string name="photo_shot">add shot</string -->
+    <!-- UNUSED string name="photo_survey">split survey</string -->
+    <!-- UNUSED string name="picture_no_station">Station name required</string -->
+    <string name="plot_delete">Çizim silinsin mi?</string>
+    <string name="scrap_delete">Pafta silinsin mi?</string>
+    <string name="item_delete">%1$s öğesi silinsin mi?</string>
+    <string name="splay_delete">%1$s yan ölçümü silinsin mi?</string>
+    <string name="scanset_delete">%1$s konumundaki tarama seti atışı silinsin mi?</string>
+    <string name="plot_duplicate_name">Çizim adı zaten var</string>
+    <string name="plot_dangling">Bağlantısız çizim</string>
+    <string name="plot_name">Çizim adı</string>
+    <string name="plot_new">Yeni çizim</string>
+    <string name="plot_not_found">Çizim bulunamadı</string>
+    <!-- UNUSED string name="plot_null_name">Missing sketch name</string -->
+    <!-- UNUSED string name="plot_null_start">Missing base station</string -->
+    <!-- UNUSED string name="plot_recover">Reload sketch from backup?</string -->
+    <string name="plot_start">Başlangıç istasyonu</string>
+    <string name="plot_no_backups">Çizim yedeği yok</string>
+    <!-- UNUSED string name="plot_view">Viewed station</string -->
+    <string name="read_fail_with_code">Okuma hatası: hata kodu </string>
+    <string name="read_failed">Cihazdan okuma başarısız</string>
+    <string name="swap_hotbit_ok">Veri sıcak biti değiştirildi</string>
+    <!-- UNUSED string name="reading_file_failed">Failed file-read</string -->
+
+    <string name="saved_file_1">%1$s dosyası kaydedildi</string>
+    <string name="saved_file_2">%1$s dosyası kaydedildi Ölçek %2$.2f</string>
+    <!-- UNUSED string name="saving_">Saving </string -->
+    <string name="saving_file_failed">Dosya kaydedilemedi</string>
+    <!-- UNUSED string name="scrap_name">sketch name</string -->
+    <!-- UNUSED string name="splay">splay</string -->
+    <string name="too_many_leg_intersection">Kesit çizgisi çok fazla ana hattı kesiyor</string>
+    <!-- UNUSED string name="too_many_legs_xsection">Too many legs for X-section</string -->
+    <!-- UNUSED string name="converted_tdr2th2">Converted sketches binary files to th2</string -->
+    <!-- UNUSED string name="convert_tdr2th2">Overwrite th2 sketch files ?</string -->
+    <string name="section_area">Kesit alanı: %1$.1f</string>
+    <string name="section_name">kesit yorumu</string>
+    <!-- UNUSED string name="scrap_outline">Sketch outline</string -->
+    <string name="scrap_string">Çizim paftası: %1$d / %2$d</string>
+    <string name="scrap_index">Pafta: %1$d</string>
+    <string name="section_point_not_allowed">kesit noktasına izin verilmiyor</string>
+    <string name="section_line_not_allowed">kesit çizgisine izin verilmiyor</string>
+
+    <!-- UNUSED string name="sensor">sensor</string -->
+    <string name="sensor_title">Sensör ölçümü ekle</string>
+    <string name="sensor_gravity">yerçekimi</string>
+    <!-- UNUSED string name="sensor_humidity">humidity</string -->
+    <string name="sensor_light">ışık</string>
+    <string name="sensor_magnetic_field">manyetik alan</string>
+    <!-- UNUSED string name="sensor_orientation" copyable="fr">orientation</string -->
+    <string name="sensor_pressure">basınç</string>
+    <string name="sensor_temperature">sıcaklık</string>
+    <string name="sensor_extern">harici</string>
+    <string name="sensor_type">tür</string>
+    <string name="sensor_value">değer</string>
+    <string name="sensor_comment">yorum</string>
+    <!-- UNUSED string name="insufficient_data">insufficient sensor data</string -->
+    <string name="sensor_no_readings">Sensör okuması yok</string>
+    <string name="sensor_failure">Sensör hatası: %1$d</string>
+    <string name="sensor_shot">Atış %1$d: %2$s</string>
+
+    <!-- UNUSED string name="shot_clino">clino</string -->
+    <!-- UNUSED string name="shot_compass">compass</string -->
+    <string name="shot_delete">Atış silinsin mi?</string>
+    <string name="shots_delete">Atışlar silinsin mi?</string>
+    <string name="shots_delete_unsafe">İstasyonlar enine kesitlerde kullanılıyor.\nAtışlar silinsin mi?</string>
+    <string name="shot_rename_unsafe">İstasyonlar enine kesitlerde kullanılıyor:%1$s.\nAtış yeniden adlandırılsın mı?</string>
+    <string name="shots_rename_unsafe">İstasyonlar enine kesitlerde kullanılıyor:\n%1$s.\nAtışlar yeniden adlandırılsın mı?</string>
+    <string name="shot_check">Atış kontrol atışı olarak işaretlensin mi?</string>
+    <string name="shot_from">başlangıç</string>
+    <string name="shot_info">Atış verilerini girin</string>
+    <string name="shot_name">Atış %1$s</string>
+    <!-- UNUSED string name="shot_length">length</string -->
+    <string name="shot_note">not</string>
+    <!-- UNUSED string name="shot_reverse">reverse</string -->
+    <string name="shot_to">bitiş</string>
+    <string name="shot_refreshed">Atış listesi yenilendi</string>
+    <string name="scan_type">Tarama türü</string>
+    <!-- UNUSED string name="scan_generic">generic</string -->
+    <!-- UNUSED string name="scan_xsection">xsect.</string -->
+    <!-- UNUSED string name="scan_plan">horiz.</string -->
+    <!-- UNUSED string name="scan_profile">vert.</string -->
+
+
+    <string name="station">istasyon</string>
+    <string name="station_ask">İstasyon çizime eklensin mi?</string>
+    <string name="station_del">İstasyon çizimden kaldırılsın mı?</string>
+    <string name="station_reset">Ölçüme buradan devam etme</string>
+    <string name="station_set">Ölçüme buradan devam et</string>
+    <!-- UNUSED string name="station_base">reference station</string -->
+    <!-- UNUSED string name="station_next">next station</string -->
+    <!-- UNUSED string name="station_viewed">viewed station</string -->
+    <string name="survey_exists">Ölçüm adı zaten var</string>
+    <!-- UNUSED string name="survey_date">yyyy.mm.dd</string -->
+    <string name="survey_delete">Ölçüm silinsin mi?</string>
+    <string name="survey_move">Atışlar %1$s ölçümüne taşınsın mı?</string>
+    <string name="survey_copy_all_flags">Atışlar yalnızca tümü görünürse kopyalanabilir</string>
+    <string name="survey_copy_only_tail">Yalnızca son atış bölümü kopyalanabilir</string>
+    <string name="survey_split">Ölçüm bölünsün mü?</string>
+    <string name="survey_not_attached">UYARI: bağlantısız atışlar</string>
+    <string name="survey_not_extend">UYARI: yönü belirlenmemiş atışlar</string>
+    <!-- UNUSED string name="survey_not_attached_extend">WARNING: unattached shots and unset extends</string -->
+    <string name="survey_no_data_reduction">UYARI: veri indirgeme yok</string>
+    <string name="survey_not_saved">UYARI: ölçüm bilgisi kaydedilmedi</string>
+    <string name="survey_bad_siblings">UYARI: uyumsuz kardeş ana hat: %1$s</string>
+    <string name="survey_bad_magnetic">UYARI: hatalı manyetik ana hat</string>
+    <string name="saturated_coeffs">UYARI: doymuş kalibrasyon katsayıları</string>
+    <string name="out_of_memory">UYARI: bellek yetersiz!</string>
+    <string name="disk_io_error">KRİTİK: disk G/Ç hatası!</string>
+    <string name="tdr_load_fail">TDR dosyası okunamadı</string>
+
+    <string name="toporobot_warning">TopoRobot ilkesi test düzeyi gerektirir!</string>
+    <string name="anomaly_warning">Manyetik anomali telafisi uzman düzeyi gerektirir!</string>
+    <string name="tripod_warning">Tripod ilkesi ileri düzey gerektirir!</string>
+    <string name="coverage_warning">Açı kapsamı %%%1$d altında\nKatsayılar yazılsın mı?</string>
+    <string name="delta_warning">Ortalama hata %1$.1f\u00b0 üzerinde\nKatsayılar yazılsın mı?</string>
+    <!-- UNUSED string name="sap_warning">Warning\n\nSAP surveys attain only UISv2 grade 3.</string -->
+    
+
+    <string name="cover_data">Ham veri dağılımı: %%%1$.2f</string>
+    <string name="cover_calib">Kalibreli veri dağılımı: %%%1$.2f</string>
+    <string name="cover_g">G dağılımı: %%%1$.2f</string>
+    <string name="cover_m">M dağılımı: %%%1$.2f</string>
+    <string name="cover_r">Yuvarlanma dağılımı: %%%1$.2f</string>
+
+    <string name="accuracy_low">Düşük doğruluk. Kalibrasyon gerekli</string>
+    <string name="accuracy_medium">Düşük doğruluk</string>
+    <!-- UNUSED string name="accuracy_high">Good accuracy</string -->
+    <string name="accuracy_unreliable">Güvenilmez sensörler</string>
+
+    <string name="empty_clipboard">Pano boş</string>
+    <string name="cannot_rename">Ölçüm yeniden adlandırılamadı</string>
+    <string name="declination">Many. sapma</string>
+    <string name="description">açıklama</string>
+    <string name="name">ad</string>
+    <string name="team">ekip</string>
+    <string name="init_station">başlangıç istasyonu</string>
+    <string name="second_device">ikinci cihaz</string>
+    <string name="start_station">başlangıç istasyonu [%1$s]</string>
+    <!-- UNUSED string name="toggle_device">Toggle device calibration mode</string -->
+    <string name="toggle_failed">Cihaz modu değiştirilemedi</string>
+    <string name="toggle_ok">Cihaz kalibrasyon modu değiştirildi</string>
+    <string name="undelete_text">Öğeleri kurtar</string>
+    <string name="shot_paste_text">Atış yapıştır</string>
+    <string name="undelete_shot">Atışlar</string>
+    <string name="undelete_overshoot">Aşım atışları</string>
+    <string name="undelete_check">Kontroller</string>
+    <string name="undelete_blunder">Hatalı atışlar</string>
+    <string name="undelete_plot">Çizimler</string>
+    <string name="delete_whole_leg">Tüm ana hattı sil</string>
+    <string name="visible_border">görünür sınır</string>
+    <!-- UNUSED string name="vthreshold">vert. threshold</string -->
+    <!-- UNUSED string name="wait_scan">Scanning: wait &#8230;</string -->
+    <string name="calib_write_failed">Kalib. yükleme: yazma başarısız</string>
+    <string name="calib_read_failed">Kalib. yükleme: geri okuma başarısız</string>
+    <string name="calib_check_failed">Kalib. yükleme: kontrol başarısız</string>
+    <string name="calib_write_ok">Kalibrasyon cihaza yazıldı</string>
+    <string name="zip_saved">Zip arşivi kaydedildi</string>
+    <string name="zip_failed">Ölçüm zip arşivi oluşturulamadı</string>
+    <string name="zip_share_failed">Zip arşivi paylaşılamadı</string>
+    <string name="file_share_failed">Dosya paylaşılamadı</string>
+    <string name="file_share_no_app">Dosya paylaşım uygulaması yok</string>
+    <string name="unzip_fail">Ölçüm zip arşivi açılamadı</string>
+    <string name="unzip_fail_sqlite">SQL hatası: ölçümü silip yeniden deneyin</string>
+    <string name="unzip_fail_survey">Başarısız: ölçüm adı uyuşmuyor</string>
+    <string name="unzip_fail_db">Başarısız: veritabanı sürümü uyuşmuyor</string>
+    <string name="unzip_fail_td">Başarısız: TopoDroid sürümü uyuşmuyor</string>
+    <!-- UNUSED string name="zoom_in_out">Zoom in/out</string -->
+    <string name="screenshot_saved">Ekran görüntüsü kaydedildi %1$s</string>
+    <string name="screenshot_failed">Ekran görüntüsü alınamadı</string>
+    <string name="start_index">Başlangıç atış dizini</string>
+    <string name="trilateration_failed">Üçgenleme tamamen başarısız oldu</string>
+    <string name="trilateration_failure">Üçgenleme başarısız %1$d / %2$d </string>
+    <!-- UNUSED string name="trilateration_error">Trilateration error %1$.2f</string -->
+    <!-- UNUSED string name="trilateration_succeeded">Trilateration succeeded: remaining error %1$.2f</string -->
+
+    <string name="survey_info">Ölçüm bilgisi</string>
+    <string name="stat_dates">%1$s - %2$s arası</string>
+    <string name="stat_devices">Cihazlar %1$d: %2$s</string>
+    <string name="stat_stddev_m">M std. sapma %%%1$.1f</string>
+    <string name="stat_stddev_g">G std. sapma %%%1$.1f</string>
+    <string name="stat_stddev_dip">Dip std. sapma %1$.1f° (ortalama %2$.1f°)</string>
+    <string name="stat_component">Bileşenler %1$d</string>
+    <string name="stat_depth">Çizim kot farkı %1$.1f %2$s %3$.1f %4$s"</string>
+    <string name="stat_duplicate">Yinelenen atışlar %1$d # %2$d %3$.1f %4$s</string>
+    <string name="stat_leg" tools:ignore="PluralsCandidate">Ana hat %1$d Uzunluk %2$.1f %3$.1f Yatay %4$.1f %5$s</string>
+    <string name="stat_length">Çizim uzunluğu %1$.1f %2$s</string>
+    <string name="stat_extlen">3B uzunluk %1$.1f %2$s</string>
+    <string name="stat_projlen">Plan uzunluğu %1$.1f %2$s</string>
+    <string name="stat_cycle">Döngüler %1$d</string>
+    <string name="stat_loop">Poligonlar %1$d [%2$d %3$d]</string>
+    <string name="stat_origin">Çizim başlangıç istasyonu: %1$s</string>
+    <string name="stat_azimuth">Kesit izdüşüm azimutu: %1$.1f</string>
+    <!-- UNUSED string name="stat_shot">Shots %1$d, Duplicate %2$d, Surface %3$d</string -->
+    <string name="stat_splay">Yan ölçümler %1$d # %2$d</string>
+    <string name="stat_station">İstasyonlar %1$d # %2$d</string>
+    <string name="stat_leg_sigma">Ana hat sigma %1$.1f cm</string>
+    <string name="stat_dangling">Bağlantısız atışlar %1$d %2$.1f %3$s</string>
+    <string name="stat_surface">Yüzey atışları %1$d # %2$d %3$.1f %4$s</string>
+    <!-- UNUSED string name="stat_surface_z">Surface denivelation %1$.1f %2$.1f %3$s</string -->
+    <string name="stat_survey_z">Mağara kot farkı %1$.1f %2$.1f %3$s</string>
+    <string name="stat_survey_length">Ölçüm uzunluğu %1$.1f %2$s</string>
+    <string name="stat_wens">B %1$.0f  D %2$.0f  K %3$.0f  G %4$.0f [%5$s]</string>
+    <string name="stat_angle_error">Açı hataları %1$.2f ± %2$.2f°</string>
+    <string name="shot_title">ATIŞ %1$s - %2$s</string>
+    <string name="shot_data">U %1$.2f  A %2$.1f  E %3$.1f</string>
+    <string name="survey_split_move_title">Ölçüm böl/taşı</string>
+
+    <string name="survey_stat_duplicate">Yinelenen atışlar %1$d %2$.1f %3$s</string>
+    <string name="survey_stat_splay">Yan ölçümler %1$d</string>
+    <string name="survey_stat_station">İstasyonlar %1$d</string>
+    <string name="survey_stat_surface">Yüzey atışları %1$d %2$.1f %3$s</string>
+
+    <string name="hide_blank">Boş atışlar</string>
+    <string name="hide_leg">Tekrarlanan ana hat atışları</string>
+    <string name="hide_ids">Atış kimlikleri</string>
+    <string name="hide_splay">Yan ölçüm atışları</string>
+    <string name="hide_scan">Tarama setleri</string>
+
+    <string name="slope_lside">Eğim sol taraf</string>
+
+    <!-- THESE MUST AGREE WITH THE FMT STRINGS -->
+    <!-- UNUSED string name="plan" copyable="fr">PLAN</string -->
+    <string name="extended">KESİT</string>
+    <string name="profile">İZDÜŞÜM</string>
+    <string name="fmt_plan">%1$s: PLAN</string>
+    <string name="fmt_extended">%1$s: KESİT</string>
+    <string name="fmt_profile">%1$s: İZDÜŞÜM</string>
+
+    <!-- UNUSED string name="extended_profile">Extended profile</string -->
+    <string name="projected_profile">İzdüşüm kesit</string>
+    <!-- UNUSED string name="x_section">X-SECTION</string -->
+    <!-- UNUSED string name="v_section">V-SECTION</string -->
+    <!-- UNUSED string name="h_section">H-SECTION</string -->
+    <!-- UNUSED string name="landscape">landscape</string -->
+
+    <string name="display_view">Görünüm</string>
+    <string name="display_refresh">Görünüm yenilendi</string>
+    <string name="plan_view">plan</string>
+    <string name="profile_view">kesit</string>
+    <string name="both_view">ikisi de</string>
+    <string name="xsection_view">enine kesit</string>
+
+    <string name="distox_err_ok">Tamam</string>
+    <string name="distox_err_headtail">Cihaz belleği okunamadı</string>
+    <string name="distox_err_headtail_io">Cihaz belleği G/Ç hatası</string>
+    <string name="distox_err_headtail_eof">Cihaz belleği EOF hatası</string>
+    <string name="distox_err_connected">Cihaz zaten bağlı</string>
+
+    <string name="ask_close_app">TopoDroid kapatılsın mı?</string>
+    <!-- UNUSED string name="ask_reset">Reset device memory?</string -->
+    <!-- UNUSED string name="ask_close_survey">Close survey?</string -->
+    <string name="ask_gps_service">GPS servisi ayarlansın mı?</string>
+    <!-- UNUSED string name="ask_backups_clear">Delete sketch backups?</string -->
+    <string name="ask_manual_update" tools:ignore="PluralsCandidate">Kullanım kılavuzu çevirisi güncellensin mi?\nMevcut s. %1$d Yüklü s. %2$d</string>
+    <string name="ask_clear_equates">Tüm eşleştirmeler kaldırılsın mı?</string>
+    <string name="ask_forget_device">%1$s cihazı unutulsun mu?</string>
+    <string name="ask_scan_delete">Tarama seti silinsin mi?</string>
+
+    <string name="button_add"       >Ekle      </string>
+    <string name="button_apply"     >Uygula</string>
+    <string name="button_back"      >Geri</string>
+    <string name="button_cancel"    >İptal</string>
+    <string name="button_continue"  >Devam</string>
+    <string name="button_forget"    >Unut</string>
+    <string name="button_geocode">GeoCode</string>
+    <!-- UNUSED string name="button_change"    >Change</string -->
+    <string name="button_clipboard" >Pano</string>
+    <string name="button_close"     >Kapat</string>
+    <!-- UNUSED string name="button_create"    >Create</string -->
+    <string name="button_color"  >Renk</string>
+    <string name="button_compute"   >Hesapla</string>
+    <string name="button_clear_convert">Dönüşümü temizle</string>
+    <string name="button_convert"   >Dönüştür</string>
+    <string name="button_copy"      >Kopyala</string>
+    <string name="button_current"   >Aktif</string>
+    <string name="button_delete"    >Sil</string>
+    <string name="button_duplicate" >Çoğalt</string>
+    <string name="button_empty"     >Boşalt</string>
+    <string name="button_settime"   >Saati ayarla</string>
+    <string name="button_surface" >Yüzey</string>
+    <string name="button_splay"   >Yan ölçüm</string>
+    <string name="button_scan"    >Tara</string>
+    <string name="button_no_extend" >Uzatma yok</string>
+    <string name="button_eval"      >Ham</string>
+    <string name="button_evalg">G</string>
+    <string name="button_evalm">M</string>
+    <string name="button_evalroll"  >Yatış</string>
+    <string name="button_eval_cal"  >Kalibreli</string>
+    <string name="button_gps_start">GPS</string>
+    <!-- UNUSED string name="button_gps_stop"  >Stop</string -->
+    <!-- UNUSED INCLINED_LEG string name="button_leg">Proj</string -->
+    <string name="button_manual"    >Kullanım kılavuzu</string>
+    <!-- UNUSED string name="button_measure"   >Measure</string -->
+    <string name="button_photo" >Fotoğraf</string>
+    <!-- UNUSED string name="button_sensor"  >Sensors</string -->
+    <!-- UNUSED string name="button_direction">Azimuth/Clino</string -->
+    <!-- UNUSED string name="button_azimuth">Azimuth</string -->
+    <string name="button_plot"    >Çiz</string>
+    <string name="button_less"    >Daha az</string>
+    <string name="button_fewer"   >Azalt</string>
+    <string name="button_more"    >Daha fazla</string>
+    <string name="button_move"    >Taşı</string>
+    <string name="button_next"    >Sonraki</string>
+    <string name="button_prev"    >Önceki</string>
+    <string name="button_new"     >Yeni pafta</string>
+    <string name="button_rename"  >Yeniden adlandır</string>
+    <string name="button_retake"  >Tekrar çek</string>
+    <string name="button_prefix"  >Önek</string>
+    <string name="button_skip"    >Atla</string>
+    <string name="button_done"    >Bitti</string>
+    <string name="button_lrud" >+ LRUD</string><!-- lint: unused -->
+    <string name="button_no" >HAYIR</string>
+    <string name="button_ok" >Tamam</string>
+    <string name="button_off"       >kapalı</string>
+    <string name="button_on"        >açık</string>
+    <string name="button_open"      >Aç</string>
+    <string name="button_offset">Kaydır</string>
+    <string name="button_read"      >Oku</string>
+    <string name="button_recover"   >Kurtar</string>
+    <string name="button_reverse"   >Ters çevir</string>
+    <!-- UNUSED string name="button_redo"      >Redo</string -->
+    <!-- UNUSED string name="button_regroup"   >Regroup   </string -->
+    <string name="button_dump"      >Döküm al</string>
+    <string name="button_renumber"  >Yeniden numarala</string>
+    <string name="button_bedding"   >Uyum düzlemi</string>
+    <string name="button_replace"   >Değiştir</string>
+    <string name="button_reset"     >Sıfırla</string>
+    <string name="button_left"      >SOL</string>
+    <string name="button_right"     >SAĞ</string>
+    <string name="button_clear"     >Temizle</string>
+    <string name="button_clear_all" >Tümünü temizle</string>
+    <string name="button_clear_day" >1g temizle</string>
+    <string name="button_clear_week">7g temizle</string>
+    <string name="button_clear_memory">Belleği temizle</string>
+    <string name="button_save"      >Kaydet</string>
+    <string name="button_select"    >Seç</string>
+    <string name="button_toggle"    >Değiştir</string>
+    <string name="button_import"    >İçe aktar</string>
+    <string name="button_submit"    >Gönder</string>
+    <string name="button_leg_station">Ana hat istasyonları</string>
+    <string name="button_all_station">Tüm istasyonlar</string>
+    <string name="button_leg_search">Ana hat ara</string>
+    <string name="button_search"    >Ara</string>
+    <string name="button_merge"     >Birleştir</string>
+    <string name="button_saved"     >Kayıtlı istasyon</string>
+    <string name="button_scrap"     >Ana hatlar</string>
+    <string name="button_split"     >Böl</string>
+    <string name="button_to_sketch">çizim</string>
+    <string name="button_to_scrap" >pafta</string>
+    <string name="button_to_buffer">tampon</string>
+    <string name="button_station"   >Ortala</string>
+    <string name="button_store"     >Sakla</string>
+    <string name="button_swap"      >Takas et</string>
+    <string name="button_start">Başlat</string>
+    <string name="button_stop" >Durdur</string>
+    <string name="button_upload"    >Yükle</string>
+    <string name="button_download"  >İndir</string>
+    <string name="button_view"      >Görüntüle</string>
+    <!-- UNUSED string name="button_zoomfit"   >Zoom fit</string -->
+    <!-- UNUSED string name="button_landscape" >Landscape</string --> 
+    <!-- UNUSED string name="button_portrait"  >Portrait</string -->
+    <string name="button_splays">Yan ölçümleri güncelle</string>
+    <string name="button_wait">Bekle</string>
+
+
+    <string name="button_write"     >Yükle</string>
+    <string name="button_xsection">Enine kesit</string>
+    <string name="button_xpoint">Kesit noktası</string>
+    <string name="xsection">Enine kesit</string>
+    <string name="buffer">Tampon</string>
+    <string name="buffer_size">Tampon boyutu: %1$d</string>
+    <string name="buffer_sorted">sıralı</string>
+    <!-- UNUSED string name="buffer_unsorted">unsorted</string -->
+
+    <string name="mode_leg">Ana hatlar</string>
+    <string name="mode_splay">Yan ölçümler</string>
+    <string name="mode_latest">Son yan ölçümler</string>
+    <string name="mode_station">İstasyonlar</string>
+    <!-- UNUSED string name="mode_elevation" copyable="fr">Elevation</string -->
+    <string name="mode_grid">Izgara</string>
+    <string name="mode_fixed">Sabit ref.</string>
+    <string name="mode_reference">Referans</string>
+    <string name="mode_axes">Yalnızca eksenler</string>
+    <string name="mode_names">Adlar</string>
+    <string name="mode_endpoints">Uç noktalar</string>
+    <string name="mode_surface">Yüzey</string>
+    <string name="mode_photo">Fotoğraflar</string>
+    <string name="mode_scrap">Yalnızca geçerli pafta</string>
+    <string name="mode_outline">Yalnızca dış hat</string>
+    <string name="mode_scale_ref">Ölçek çubuğu</string>
+    <string name="mode_sections">Kesitler</string>
+    <string name="mode_walls">Duvarlar</string>
+    <string name="mode_refs">Çerçeve</string>
+
+    <string name="layer_floor">Taban (F)</string>
+    <string name="layer_fill">Damlataş (D)</string>
+    <string name="layer_ceil">Tavan (C)</string>
+    <string name="layer_arti">Buluntular (A)</string>
+    <!-- UNUSED string name="layer_form">Forms</string -->
+    <!-- UNUSED string name="layer_water">Water</string -->
+    <!-- UNUSED string name="layer_text">Text</string -->
+
+    <!-- UNUSED string name="remote_title">Device Remote Control</string -->
+    <string name="remote_on">Lazer AÇIK</string>
+    <string name="remote_off">Lazer KAPALI</string>
+    <!-- UNUSED string name="remote_measure">Measure</string -->
+    <string name="remote_reset">BT sıfırla</string>
+    <!-- UNUSED string name="download">Download</string -->
+
+    <string name="popup_do_splay">Yan ölçüm atışı</string>
+    <string name="popup_do_leg">Ana hat atışları</string>
+    <string name="popup_do_gm_data">Kalib. atışı</string>
+    <!-- UNUSED string name="popup_do_gm_group">Calib. group</string -->
+    <string name="popup_do_laser">Lazer</string>
+    <string name="popup_do_scan">Tara</string>
+    <string name="popup_do_shot">Atış</string>
+    <string name="popup_do_clear">Temizle</string>
+    <string name="popup_do_off">Kapat</string>
+
+    <!-- UNUSED string name="btn_3d">3D</string -->
+    <string name="btn_export">Dışa aktar</string>
+    <string name="btn_import">İçe aktar</string>
+    <string name="btn_install">Kur</string>
+
+    <string name="symbol_archeo">Arkeo</string>
+    <string name="symbol_anthro">Antropo</string>
+    <string name="symbol_bio">Biyoloji</string>
+    <string name="symbol_geo">Jeoloji</string>
+    <string name="symbol_karst">Karst</string>
+    <string name="symbol_mine">Madencilik</string>
+    <string name="symbol_paleo">Paleo</string>
+    <string name="symbol_speleo">Speleo</string>
+    <string name="symbol_extra">Speleo (2)</string>
+
+    <string name="symbol_reload">Çizim Araçları</string>
+    <string name="warning_no_palette">Uyarı: palet henüz yüklenmedi</string>
+
+    <!-- UNUSED string name="length">Length [m]</string -->
+    <!-- UNUSED string name="azimuth">Azimuth [deg]</string -->
+    <!-- UNUSED string name="clino">Clino [deg]</string -->
+
+    <string name="bt_alias_title">Bluetooth takma adları</string>
+    <!-- UNUSED string name="hint_api_key" copyable="all">API key</string -->
+    <string name="hint_bt_alias">BT takma adı</string>
+    <string name="hint_bt_code">Cihaz kodu</string>
+    <string name="bt_alias_missing">BT takma adı eksik</string>
+    <string name="bt_code_missing">Cihaz kodu eksik</string>
+    <string name="bt_alias_delete">Bluetooth takma adı kaldırılsın mı?</string>
+
+    <string name="hint_cellsize">hücre boyutu</string>
+    <string name="hint_cwd">çalışma klasörü</string>
+    <string name="hint_distance">mesafe</string>
+    <string name="hint_length">uzunluk</string>
+    <string name="hint_line">çizgi</string>
+    <string name="hint_origin">başlangıç istasyonu</string>
+    <string name="hint_point">nokta</string>
+    <string name="hint_textsize">metin boyutu</string>
+    <string name="hint_units">sembol birimleri</string>
+    <string name="hint_value">değer</string>
+
+    <string name="calib_measurement_id">Atış %1$d</string>
+    <string name="calib_measurement_error">Hata %1$.4f</string>
+    <string name="calib_measurement_group">Grup: </string>
+
+    <string name="hint_notes">notlar</string>
+    <string name="hint_label">etiket</string>
+    <string name="hint_comment">açıklama</string>
+    <string name="hint_size">boyut [m]</string>
+    <string name="hint_text">metin</string>
+    <string name="hint_options">seçenekler</string>
+    <string name="hint_name">ad</string>
+    <string name="hint_prefix">istasyon öneki</string>
+    <string name="hint_from">başlangıç</string>
+    <string name="hint_to">bitiş</string>
+    <string name="hint_azimuth">azimut</string>
+    <string name="hint_clino">eğim</string>
+    <string name="hint_roll">yatış</string>
+    <string name="hint_year">yıl</string>
+    <string name="hint_month">ay</string>
+    <string name="hint_day">gün</string>
+    <string name="hint_hour">saat</string>
+    <string name="hint_minute">dakika</string>
+    <string name="hint_second">saniye</string>
+    <!-- UNUSED string name="hint_latitude">latitude</string -->
+    <!-- UNUSED string name="hint_longitude">longitude</string -->
+    <!-- UNUSED string name="hint_altitude">altitude</string -->
+    <!-- UNUSED string name="hint_altitude_asl">altitude (asl)</string -->
+    <!-- UNUSED string name="hint_declination">declination</string -->
+    <string name="hint_station">istasyon</string>
+
+    <string name="orientation">yönelim</string>
+    <string name="contents">içerik</string>
+    <string name="error_distribution">hata dağılımı</string>
+    <string name="angle_distribution">açısal dağılım</string>
+
+    <string name="btn_horizontal">Yatay</string>
+
+    <string name="split_nothing">Bölünecek öğe yok</string>
+    <string name="flip_shots">Atışları ters çevir</string>
+    <string name="move_items">Öğeleri taşı</string>
+    <string name="copy_items">Öğeleri kopyala</string>
+    <string name="paste_items">Yapıştır</string>
+    <string name="current_station_format">D %1$.1f K %2$.1f Y %3$.1f</string>
+
+    <string name="man_preface">Önsöz</string>
+    <string name="man_intro">1. Giriş</string>
+    <string name="man_main">2. Ana pencere</string>
+    <string name="man_device">3. Cihaz penceresi</string>
+    <string name="man_calib">4. Kalibrasyon penceresi</string>
+    <string name="man_gm">5. Kalibrasyon verileri</string>
+    <string name="man_survey">6. Ölçüm verileri</string>
+    <string name="man_shot">7. Atış listesi</string>
+    <string name="man_info">8. Ölçüm bilgisi</string>
+    <string name="man_sketch">9. Çizim penceresi</string>
+    <string name="man_draw">10. Kroki çizimi</string>
+    <string name="man_xsection">11. Enine kesitler</string>
+    <string name="man_overview">12. Genel bakış penceresi</string>
+    <string name="man_export">13. İçe/dışa aktar</string>
+    <string name="man_project">14. Mağara projeleri</string>
+    <string name="man_threed">15. 3B görüntüleyici</string>
+    <string name="man_content">16. İçindekiler</string>
+    <string name="man_index">17. Dizin</string>
+    <string name="man_website">* Web sitesi</string>
+    <!-- string name="man_gemini">AI help</string -->
+
+    <string name="help_help">Bu yardım</string>
+    <!-- UNUSED string name="help_manual">User manual</string -->
+    <string name="help_measure">Mesafe ölç</string>
+    <string name="help_measure_type">Ölçüm modu: sabit nokta veya çoklu çizgi</string>
+    <string name="help_measure_undo">Son çoklu çizgi noktasını sil</string>
+    
+    <string name="help_audio">Ses kayıtları listesi</string>
+    <!-- UNUSED string name="help_backups">Delete sketch backups</string -->
+    <string name="help_calib_check">Kalibrasyon kontrol atışları</string>
+    <string name="help_close">Pencereyi kapat</string>
+    <string name="help_close_app">Uygulamayı kapat</string>
+    <string name="help_coeff">Kalibrasyon katsayılarını göster</string>
+    <string name="help_color">Yan ölçüm renklerini temizle</string>
+    <string name="help_cwd">Geçerli çalışma klasörü</string>
+    <string name="help_join">Çizgileri birleştir</string>
+    <string name="help_text">Metin ekle</string>
+    <!-- UNUSED string name="help_continue">Continue drawing a line</string -->
+    <!-- UNUSED string name="help_contour">Contour editing</string -->
+    <string name="help_current_station">Kayıtlı istasyonlar</string>
+    <string name="help_azimuth">"Açılım" referansı</string>
+    <string name="help_refresh">Ekranı yenile</string>
+    <string name="help_device">Cihaz penceresi</string>
+    <string name="help_device_add">Cihaz ekle</string> <!-- lint: unused - KEEP -->
+    <string name="help_add_topodroid">Yeni ölçüm</string>
+    <string name="help_import">Zip arşivi veya ölçüm dosyası içe aktar</string>
+    <string name="help_geopoint_app">Harici GNSS uygulamaları</string>
+    <string name="help_symbol">Çizim araç setleri</string>
+    <string name="help_therion">Mağara proje yöneticisi</string>
+    <string name="help_cave3d">Cave3D, 3B görüntüleyici</string>
+    <!-- UNUSED string name="help_database">Database viewer app (SQliteViewer)</string -->
+    <string name="help_prefs">Tercihler</string>
+    <!-- UNUSED string name="help_log">Logging preferences</string -->
+    <!-- UNUSED string name="help_join_survey">Joint surveying</string -->
+    <string name="help_info_topodroid">TopoDroid bilgisi</string>
+    <string name="help_download">Veri indirme</string>
+    <!-- UNUSED string name="help_splay">Assign stations to splays automatically</string -->
+    <string name="help_display">Görünüm modu</string>
+    <string name="help_display_calib">Silinen atışların görünümünü aç/kapat</string>
+    <string name="help_validate">Kalibrasyon doğrulama</string>
+    <string name="help_overview">Genel bakış penceresi</string>
+    <string name="help_packets">Cihaz paketleri penceresi</string>
+    <string name="help_plot">Çizim penceresi</string>
+    <string name="help_note">Ölçüm notları</string>
+    <string name="help_bluetooth">Bluetooth bağlantısını sıfırla</string>
+    <string name="help_remote">Uzaktan cihaz kontrolü</string>
+    <string name="help_add_shot">Verileri elle girerek atış ekle</string>
+    <string name="help_info_shot">Ölçüm verisi bilgisi</string>
+    <string name="help_gps_surveys">Ölçüm sabit noktaları</string>
+    <string name="help_survey_info">Ölçüm bilgileri</string>
+    <string name="help_undelete">Silinen öğeleri kurtar</string>
+    <!-- UPDATES string name="help_updates">Check for app version updates</string -->
+    <string name="help_photo">Fotoğraflar</string>
+    <string name="help_sensor">Ölçümler</string>
+    <string name="help_stations">İstasyonlar</string>
+    <string name="help_3d">3B görünüm (Cave3D)</string>
+    <!-- UNUSED string name="help_move">Move/zoom mode</string -->
+    <string name="help_draw">Çizim modu</string>
+    <string name="help_drawing">Çizim</string>
+    <string name="help_edit">Düzenleme modu</string>
+    <string name="help_refs">Çizim referansları</string>
+    <string name="help_rename">Ölçüm adını değiştir</string>
+    <string name="help_plot_close">Çizimi kapat</string>
+    <string name="help_plot_delete">Çizimi sil</string>
+    <string name="help_plot_rename">Çizimi adlandır/sil</string>
+    <string name="help_plot_scrap">Çizim paftaları</string>
+    <string name="help_plot_search">İstasyon arama</string>
+    <string name="help_plot_switch">Çizim değiştir</string>
+    <string name="help_search">Veri arama</string>
+    <string name="help_stats">Çizim istatistikleri</string>
+    <string name="help_save_plot">Çizimi dışa aktar</string>
+    <!-- UNUSED string name="help_tdr2th2">Convert sketch binary files to th2</string -->
+    <string name="help_toggle_plot">Plan ve kesit görünümü arasında geç</string>
+    <!-- UNUSED string name="help_trash">Delete sketch</string -->
+    <string name="help_undo">Son çizim işlemini geri al</string>
+    <string name="help_redo">Son çizim işlemini yinele</string>
+    <string name="help_symbol_plot">Çizim araç setini seç</string>
+    <string name="help_delete_item">Çizim öğesini sil</string>
+    <string name="help_section_type">Çizim kesit türü</string>
+    <string name="help_section_item">Çizim kesit öğesi</string>
+    <string name="help_select_clear">Çizim seçimini temizle</string>
+    <string name="help_range">Çizginin bir bölümünü taşıma</string>
+    <!-- UNUSED string name="help_clear">Clear selection</string -->
+    <string name="help_eraser">Silgi modu</string>
+    <string name="help_select_mode">Seçim aracı</string>
+    <string name="help_erase_mode">Silgi aracı</string>
+    <string name="help_erase_size">Silgi boyutu [S/M/L]</string>
+    <string name="help_select_size">Seçim aracı boyutu [S/M/L]</string>
+    <string name="help_previous">Seçimdeki önceki öğe</string>
+    <string name="help_next">Seçimdeki sonraki öğe</string>
+    <string name="help_recover">Çizimi yedekten yeniden yükle</string>
+    <string name="help_reload_prev">Daha yeni yedeği göster</string>
+    <string name="help_reload_next">Daha eski yedeği göster</string>
+    <string name="help_reload_plot">Çizim yedeğini yeniden yükle</string>
+    <string name="help_zoom_fit">Çizimi ekrana sığdır</string>
+   
+    <string name="help_line_point">Çizgi noktası işlemleri: birleştir, böl, kes, kaldır</string>
+
+    <!-- UNUSED string name="help_to_point">Move selected point to join with the nearest point</string -->
+    <!-- UNUSED string name="help_split_point">Split the point into two [line/area]</string -->
+    <!-- UNUSED string name="help_split_line">Split the line into two at the point</string -->
+    <!-- UNUSED string name="help_kink">Use a straight line at the point [line/area]</string -->
+
+    <string name="help_manual_calibration">Manuel cihaz kalibrasyonu</string>
+    <string name="help_note_plot">Çizim öğesi özellikleri</string>
+    <!-- UNUSED string name="help_save">Save changes to survey info</string -->
+    <string name="help_save_calib">Kalibrasyon bilgisi değişikliklerini kaydet</string>
+    <string name="help_export_survey">Ölçümü dışa aktar</string>
+    <!-- UNUSED string name="help_export_surveys">Export all surveys</string -->
+    <string name="help_bulkops_surveys">Ölçümlerde toplu işlemler</string>
+    <string name="help_search_surveys">Ölçüm listesinde ara</string>
+    <string name="help_loc">GPS konumu</string>
+    <string name="help_delete_survey">Ölçümü sil</string>
+    <string name="help_delete_calib">Kalibrasyonu sil</string>
+    <string name="help_detach">Etkin cihaz seçimini temizle</string>
+    <string name="help_firmware">Yazılım güncelleyici (DistoX)</string>
+    <string name="help_toggle">Kalibrasyon/normal modu değiştir (DistoX)</string>
+    <string name="help_sdcard">Bellek işlevleri (DistoX)</string>
+    <string name="help_read">Cihaz kalibrasyon katsayılarını oku ve göster</string>
+    <string name="help_info_device">Cihaz bilgisi</string>
+    <string name="help_scan">Yeni cihazları tara</string>
+    <!-- UNUSED string name="help_scan_ble">Scan for BTLE devices</string -->
+    <!-- UNUSED string name="help_pair">Pair the active device</string -->
+    <string name="help_open_calib">Kalibrasyonu aç</string>
+    <string name="help_export_calib">Kalibrasyonu dışa aktar</string>
+    <string name="help_group">Grup numaralarını otomatik ata</string>
+    <string name="help_cover">Kalibrasyon verilerinin açı dağılımı</string>
+    <string name="help_compute">Kalibrasyonu hesapla</string>
+    <string name="help_write">Kalibrasyon katsayılarını cihaza yaz (DistoX)</string>
+    <string name="help_splays">Çizgi/nokta yan ölçümler</string>
+
+    <string name="help_add_project">Mağara projesi ekle</string>
+    <string name="help_add_surveys">Ölçümler ekle</string>
+    <string name="help_drop_surveys">Ölçümleri çıkar</string>
+    <string name="help_color_surveys">Ölçüm renklerini değiştir</string>
+    <string name="help_view_surveys">Ölçümleri göster</string>
+    <string name="help_view_equates">Eşleştirmeleri listele</string>
+    <string name="help_export_config">Projeyi dışa aktar</string>
+    <string name="help_delete_config">Projeyi sil</string>
+    <string name="help_add_equate">Ölçüm eşleştirmesi ekle</string>
+    <string name="help_all_equates">Tüm olası eşleştirmeler</string>
+    <string name="help_equates">Ölçüm eşleştirmelerini listele</string>
+    <string name="help_equate_surveys">Eşleştirilen ölçümleri listele</string>
+    <string name="help_stations_minus">Daha az istasyon göster</string>
+    <string name="help_stations_plus">Daha fazla istasyon göster</string>
+
+    <!-- UNUSED string name="export_bgcolor">White background</string -->
+    <string name="export_bothviews">Plan ve kesit</string>
+    <string name="export_config">Yapılandırma komutları</string>
+    <string name="export_csv_rawdata">Tüm kayıt</string>
+
+    <string name="export_dxf_blocks">Yan ölçüm uç noktaları</string>
+    <string name="export_dxf_version">Sürüm</string>
+    <string name="export_georeference">Coğrafi referans</string>
+    <string name="export_grid">Izgara</string>
+    <string name="export_layers">Pafta katmanları</string>
+    <string name="export_linedir">Çizgi yönü</string>
+    <string name="export_lrud">LRUD</string>
+    <string name="export_lrud_from">BAŞLANGIÇ istasyonunda LRUD</string>
+    <string name="export_maps">Haritalar veriden önce</string>
+    <string name="export_uncommented_maps">Yorumsuz harita komutları</string>
+    <string name="export_prefix">İstasyon adlarında mağara ön eki</string>
+    <string name="export_prefix_hint">ön ek</string>
+    <string name="export_prefix_set">Sıfırla</string>
+    <string name="export_prefix_reset">Ayarla</string>
+    <string name="export_media">Medya öğeleri</string>
+    <!-- UNUSED string name="export_suffix_hint">suffix</string -->
+    <string name="export_series_hint">Seri</string>
+    <string name="export_roundtrip">Gidiş-dönüş</string>
+    <string name="export_share">Paylaş</string>
+    <string name="export_overwrite">Üzerine yaz</string>
+    <!-- UNUSED string name="export_scale_png">Resolution</string -->
+    <string name="export_scale_th">Ölçek 1 :</string>
+    <string name="export_spacing_th">Nokta aralığı</string>
+    <string name="export_splays">Yan ölçümler</string>
+    <string name="export_splays_named">Adlandırılmış yan ölçümler</string>
+    <string name="export_stations">İstasyonlar</string>
+    <string name="export_surface">Yüzey</string>
+    <string name="export_swap_lr">Sol/Sağ değiştir</string>
+    <string name="export_trox">Trox biçimi</string>
+    <string name="export_walls">Walls</string>
+    <string name="export_xvi">Xvi görüntüleri</string>
+    <string name="export_with_xsections">Enine kesitleri dahil et</string>
+    <string name="export_grouped">Öğeleri katmanlarda türe göre grupla</string>
+    <string name="export_origin">Başlangıç istasyonu</string>
+    <string name="export_with_reference">XY referansını dahil et</string>
+
+    <!-- UNUSED string name="export_linedir_stroke">Line dir stroke</string -->
+    <!-- UNUSED string name="export_station_stroke">Station stroke</string -->
+    <!-- UNUSED string name="export_grid_stroke">Grid stroke</string -->
+    <!-- UNUSED string name="export_line_stroke">Line stroke</string -->
+    <!-- UNUSED string name="export_shot_stroke">Shot stroke</string -->
+    <!-- UNUSED string name="export_point_stroke">Point stroke</string -->
+    <!-- UNUSED string name="export_label_stroke">Label stroke</string -->
+
+    <string name="audio_id_shot">Kayıt: atış %1$s %2$s</string>
+    <string name="audio_id_plot">Kayıt: çizim%1$d</string>
+    <string name="audio_paused">Duraklatıldı</string>
+    <string name="audio_playing">Oynatılıyor</string>
+    <string name="audio_recording">Kaydediliyor</string>
+    <string name="audio_delete">Silinsin mi?</string>
+    <string name="audio_overwrite">Üzerine yazılsın mı?</string>
+    <!-- UNUSED string name="playing">Playing %1$s</string -->
+
+    <string name="import_trox">Trox dosya biçimi</string>
+    <string name="import_lrud">LRUD içe aktar</string>
+    <string name="import_leg_first">LRUD yan ölçümlerinden önce ana hat</string>
+    <string name="import_diving_datamode">Dalış veri modu</string>
+    <string name="import_therion_path">Ölçüm yoluyla istasyonlar</string>
+
+    <string name="title_azimut">Açılmış kesit referans azimutu</string>
+    <string name="title_audio">Sesli not</string>
+    <string name="title_audio_list">Ses kayıtları</string>
+    <string name="title_recalibrate">Kalibrasyonlar</string>
+    <string name="title_calibration">Kalibrasyon</string>
+    <string name="title_calib">Kalibrasyonlar</string>
+    <string name="title_calib_check">Kalibrasyon kontrol atışları</string>
+    <!-- UNUSED string name="title_check">Calibration-check</string -->
+    <string name="title_coverage">Kalibrasyon veri dağılımı</string>
+    <string name="title_coeff">Kalibrasyon katsayıları</string>
+    <string name="title_coeff_two">Kalibrasyon katsayıları [%1$d]</string>
+    <string name="title_color_picker">Renk seç</string>
+    <!-- UNUSED string name="title_contour">Contour</string -->
+    <!-- UNUSED string name="title_coord">Enter the point coordinates:</string -->
+    <string name="title_current_station">Kayıtlı istasyonlar</string>
+    <string name="title_scan_shot">Tarama atışları</string>
+    <string name="title_scanset">Tarama seti</string>
+
+    <string name="title_search">İstasyon/Ana hat ara</string>
+    <string name="title_stations">İstasyonlar</string>
+    <string name="title_plot_search">İstasyon ara</string>
+    <string name="title_pref_search">Ayarlarda ara</string>
+    <string name="title_gm_search">Kalibrasyon verisi ara</string>
+    <string name="title_dangling">Bağlanmamış atışlar</string>
+    <string name="title_device">Ölçüm cihazları</string>
+    <string name="title_device_select">Ölçüm cihazı seç</string>
+    <string name="title_device_add">Cihaz ekle</string>
+    <!-- UNUSED string name="title_discover">Scanning for Surveying devices &#8230; wait</string -->
+    <!-- UNUSED string name="title_draw">Draw</string -->
+    <string name="title_draw_area">ALAN %1$s</string>
+    <string name="title_draw_line">ÇİZGİ %1$s</string>
+    <string name="title_draw_line_no_stations">ÇİZGİ %1$s: istasyon yok</string>
+    <string name="title_draw_point">NOKTA %1$s</string>
+    <string name="title_edit">Düzenle</string>
+    <string name="title_edit_user_station">Kullanıcı istasyonunu düzenle </string>
+    <string name="title_edit_station">İstasyonu düzenle </string>
+    <string name="title_erase">Sil</string>
+    <string name="title_fixed">Coğrafi konumlu noktalar</string>
+    <string name="title_fixed_mt">Coğrafi noktalar [Mobile Topographer]</string>
+    <string name="title_fixed_gpx_rec">Coğrafi noktalar [GPX Recorder]</string>
+    <string name="title_fixed_gps_pos">Coğrafi noktalar [GPS Position]</string>
+    <string name="title_fixed_gps_test">Coğrafi noktalar [GPSTest]</string>
+    <string name="title_fixed_gps_logger">Coğrafi noktalar [GPS Logger]</string>
+    <string name="title_fixed_gps_point">Coğrafi noktalar [GPS Point]</string>
+    <string name="title_fixed_edit">Coğrafi nokta düzenle</string>
+    <string name="title_fixed_import">Coğrafi nokta içe aktar</string>
+    <string name="title_fixed_gps">Coğrafi nokta GPS</string>
+    <string name="title_fixed_add">Coğrafi nokta ekle</string>
+    <string name="title_manual">TopoDroid Kullanım Kılavuzu</string>
+    <string name="title_mode">Görünüm Modu</string>
+    <string name="title_move">Taşıma</string>
+    <string name="title_note">Ölçüm notları</string>
+    <string name="title_packet_dialog">Paketler</string>
+    <!-- UNUSED string name="title_photo">More shot edit</string -->
+    <string name="title_photo_comment">Fotoğraf bilgisi</string>
+    <string name="title_photo_list">Fotoğraflar</string>
+    <string name="title_photo_view">Fotoğraf</string>
+
+    <string name="title_plan">Plan görünümü</string>
+    <string name="title_profile">Kesit görünümü</string>
+    <string name="title_plot_save">Çizim dışa aktarma</string>
+    <!-- UNUSED string name="title_plot_merge">Merge sketch in</string -->
+    <!-- UNUSED string name="title_plot_reload">Reload sketch</string -->
+    <string name="title_plot_scraps">Çizim paftaları</string>
+    <string name="title_profile_flip">Kesit çizimi ters çevrilsin mi?</string>
+    <string name="title_projection">İzdüşüm azimutu %1$d</string>
+    <string name="title_projection_oblique">İzdüşüm azimutu %1$d / %2$d</string>
+    <string name="title_reduction_errors">Veri indirgeme anomalileri</string>
+    <string name="title_refs">Çizim Referansları</string>
+    <string name="title_scraps">Ölçüm çizimleri</string>
+    <string name="title_scraps_outline">Çizim dış hatları</string>
+    <!-- UNUSED string name="title_select">Select</string -->
+    <string name="setting" >ayar</string>
+
+    <string name="title_settings_main">TopoDroid ana ayarları</string>
+    <string name="title_settings_export">TopoDroid içe/dışa aktarma ayarları</string>
+    <string name="title_settings_export_enable">Veri dışa aktarma etkinleştirme ayarları</string>
+    <string name="title_settings_import">TopoDroid içe aktarma ayarları</string>
+    <string name="title_settings_csv">CSV dışa aktarma ayarları</string>
+    <string name="title_settings_svx">Survex dışa aktarma ayarları</string>
+    <string name="title_settings_th">Therion dışa aktarma ayarları</string>
+    <string name="title_settings_dat">Compass dışa aktarma ayarları</string>
+    <string name="title_settings_csx">cSurvey dışa aktarma ayarları</string>
+    <string name="title_settings_tro">VisualTopo dışa aktarma ayarları</string>
+    <string name="title_settings_svg">SVG dışa aktarma ayarları</string>
+    <string name="title_settings_dxf">DXF dışa aktarma ayarları</string>
+    <string name="title_settings_shp">Shapefile dışa aktarma ayarları</string>
+    <!-- UNUSED string name="title_settings_png">PNG export settings</string -->
+    <string name="title_settings_gpx">GPX dışa aktarma ayarları</string>
+    <string name="title_settings_kml">KML dışa aktarma ayarları</string>
+    <string name="title_settings_srv">Walls dışa aktarma ayarları</string>
+    <string name="title_settings_ply">Polygon dışa aktarma ayarları</string>
+
+    <string name="title_settings_sketch">3B çizim ayarları</string>
+    <string name="title_settings_survey">Ölçüm ayarları</string>
+    <!-- UNUSED string name="title_settings_splay">Splay settings</string -->
+    <string name="title_settings_shot">Atış verisi ayarları</string>
+    <string name="title_settings_units">Veri birimleri ayarları</string>
+    <string name="title_settings_location">Coğrafi konum ayarları</string>
+    <string name="title_settings_accuracy">Veri doğruluk ayarları</string>
+    <string name="title_settings_plot">Çizim ayarları</string>
+    <string name="title_settings_screen">Çizim tuvali ayarları</string>
+    <string name="title_settings_point">Çizim noktaları ayarları</string>
+    <string name="title_settings_line">Çizim çizgileri ayarları</string>
+    <!-- UNUSED string name="title_settings_walls">Sketch autowalls settings</string -->
+    <string name="title_settings_draw">Çizim yapma ayarları</string>
+    <string name="title_settings_erase">Çizim silme ayarları</string>
+    <string name="title_settings_edit">Çizim düzenleme ayarları</string>
+    <string name="title_settings_device">Cihaz ayarları</string>
+    <string name="title_settings_calib">Kalibrasyon ayarları</string>
+    <string name="title_settings_3d">3B görüntüleyici ayarları</string>
+    <string name="title_settings_dem">3B DEM ayarları</string>
+    <string name="title_settings_walls3d">3B model ayarları</string>
+    <string name="title_settings_geek">İkincil ayarlar</string>
+    <string name="title_settings_geek_survey">İkincil ölçüm ayarları</string>
+    <string name="title_settings_geek_splay">İkincil yan ölçüm ayarları</string>
+    <string name="title_settings_geek_plot">İkincil çizim ayarları</string>
+    <string name="title_settings_geek_line">İkincil çizgi ayarları</string>
+    <string name="title_settings_geek_device">İkincil cihaz ayarları</string>
+    <string name="title_settings_geek_import">İkincil içe/dışa aktarma ayarları</string>
+    <string name="title_settings_log">Günlük ayarları</string> <!-- lint: unused -->
+
+    <string name="title_shift">Kaydır</string>
+    <string name="title_shot_delete">Atış silinsin mi?</string>
+    <string name="title_shot_edit">Atış düzenle</string>
+    <string name="title_multishot">Atış işlemleri</string>
+    <string name="title_sensor_edit">Sensör verisi</string>
+    <string name="title_sensor_list">Sensör verisi</string>
+    <string name="title_split">Çizim bölme</string>
+
+    <string name="title_stats">Çizim istatistikleri</string>
+    <!-- UNUSED string name="title_step">Step</string -->
+    <string name="title_survey">Ölçüm Bilgisi</string>
+    <string name="title_survey_new">Yeni ölçüm</string>
+    <string name="title_survey_export">Ölçüm dışa aktarma</string>
+    <string name="title_survey_rename">Ölçümü yeniden adlandır</string>
+    <string name="title_station_photo">İstasyon fotoğrafı</string>
+    <string name="title_team_dialog">Ekip adları</string>
+    <string name="title_plot_rename">Çizim işlemleri</string>
+    <string name="title_plot_zoomfit">Ekrana sığdır / Yönelim</string>
+    <string name="title_calib_export">Kalibrasyon dışa aktarma</string>
+    <!-- UNUSED string name="title_zoom">Zoom</string -->
+
+    <string name="title_read_names">İstasyon adları eşlemesi</string>
+    <string name="title_import_shot">Ölçüm içe aktarma</string>
+    <string name="title_import_gps">GPS noktası içe aktarma</string>
+    <string name="title_import_th2">Therion th2 dosyası</string>
+    <string name="title_import_surveys">Ölçümler klasörü</string>
+    <string name="title_infos">Ölçüm coğrafi noktaları</string>
+    <string name="title_graph_paper">Milimetrik kağıt 1:100 ölçek</string>
+    <string name="graph_paper_scale">Çizgiyi 5 cm uzunluğunda olacak şekilde ayarlayın</string>
+
+  <string name="exported_settings">Dışa aktarılan ayarlar %1$s</string>
+  <string name="imported_settings">Ayarlar içe aktarıldı</string>
+  <string name="imported_settings_failed">Ayarlar içe aktarılamadı</string>
+  <string name="export_settings_failed">Ayarlar dışa aktarılamadı</string>
+  <string name="pref_export_settings">Ayarları kaydet/yeniden yükle</string>
+  <!-- UNUSED string name="pref_tcsx">Export cSurvey-1.20 transfer-csx</string -->
+
+  <string name="pref_bulk_export_title">Toplu işlemler</string>
+  <string name="pref_bulk_export_summary">Ölçümlerde toplu işlemler</string>
+  <string name="pref_zip_save_title">ZIP otomatik kaydet</string>
+  <string name="pref_zip_save_summary">Ölçüm kapatıldığında ZIP olarak kaydet</string>
+  <string name="pref_export_plot_title">Çizim dışa aktarma biçimi</string>
+  <string name="pref_export_plot_summary">Çizim dışa aktarma için varsayılan biçim</string>
+  <string name="pref_export_shots_title">Veri dışa aktarma biçimi</string>
+  <string name="pref_export_shots_summary">Veri dışa aktarma için varsayılan biçim</string>
+  <string name="pref_auto_plot_export_title">Otomatik çizim dışa aktarma biçimi</string>
+  <string name="pref_auto_plot_export_summary">Otomatik çizim dışa aktarma biçimi</string>
+  <string name="pref_lrud_count_title">LRUD yan ölçüm sayısı</string>
+  <string name="pref_lrud_count_summary">LRUD için kullanılan yan ölçüm sayısı</string>
+
+  <string name="pref_cat_survey">ÖLÇÜM VERİLERİ</string>
+  <string name="pref_cat_splay">YAN ÖLÇÜM VERİLERİ</string>
+  <string name="pref_cat_drawing">ÇİZİM</string>
+  <string name="pref_cat_import_export">İÇE/DIŞA AKTARMA</string>
+  <string name="pref_cat_exportimport">İÇE AKTARMA</string>
+  <string name="pref_cat_exportenable">ETKİNLEŞTİR</string>
+  <!-- UNUSED string name="pref_cat_exportpng" translatable="false">PNG</string -->
+
+  <string name="pref_cat_calib">KALİBRASYONLAR</string>
+  <string name="pref_cat_autocal">OTO. KALİB.</string>
+  <!-- UNUSED string name="pref_cat_min_algo">MIN ALGO</string -->
+  <string name="pref_cat_device">CİHAZLAR</string>
+  <string name="pref_cat_cave3d">3B GÖRÜNTÜLEYİCİ</string>
+  <string name="pref_cat_geek">İKİNCİL AYARLAR</string>
+  <string name="pref_cat_sketch">3B ÇİZİM</string>
+  <!-- UNUSED string name="pref_cat_log">LOGS</string -->
+
+  <string name="pref_locale_title">Dil</string>
+  <string name="pref_locale_summary">Uygulama dili</string>
+  <string name="pref_orientation_title">Ekran yönü</string>
+  <string name="pref_orientation_summary">Uygulama ekran yönü</string>
+  <string name="pref_single_back_title">Tek geri tuşu</string>
+  <string name="pref_single_back_summary">Pencereleri tek geri tuşuyla kapat</string>
+  <string name="pref_hide_navbar_title">Gezinme çubuğu</string>
+  <string name="pref_hide_navbar_summary">Gizli. Yukarı kaydırınca görünür</string>
+  <string name="pref_analytics_title">Analitik paylaşımı</string>
+  <string name="pref_analytics_summary">İşlev analitiği paylaşımını etkinleştir</string>
+
+  <string name="pref_raw_data_title">Ham veri</string>
+  <string name="pref_raw_data_summary">Ham kalibrasyon verilerini göster</string>
+  <string name="pref_calib_shot_download_title">Uzak verileri indir</string>
+  <string name="pref_calib_shot_download_summary">Uzak kalibrasyon verilerini hemen indir</string>
+  <!-- UNUSED string name="pref_bootloader_title">Bootloader</string -->
+  <!-- UNUSED string name="pref_bootloader_summary">Enable bootloader</string -->
+  <string name="pref_mkeyboard_title">Klavye</string>
+  <string name="pref_mkeyboard_summary">Özel klavyeleri etkinleştir</string>
+  <string name="pref_no_cursor_title">Klavye imleci yok</string>
+  <string name="pref_no_cursor_summary">Özel klavye imlecini devre dışı bırak</string>
+  <string name="pref_local_help_title">Kullanım kılavuzu</string>
+  <string name="pref_local_help_summary">İsteğe bağlı çevrilmiş kılavuz [internet gerekir]</string>
+  <!-- UNUSED string name="pref_cosurvey_title">Co-surveying service</string -->
+  <!-- UNUSED string name="pref_cosurvey_summary">Enable co-surveying service</string -->
+  <string name="pref_import_datamode_title">İçe aktarma veri modu</string>
+  <string name="pref_import_datamode_summary">Ölçümleri içe aktarma veri modu</string>
+
+  <string name="pref_therion_config_title" >Therion yapılandırması</string>
+  <string name="pref_therion_config_summary">Therion yapılandırma komutlarını göm</string>
+  <string name="pref_therion_maps_title">Önce Therion haritaları</string>
+  <string name="pref_therion_maps_summary">Therion haritalarını ölçüm verisinden önce koy</string>
+  <string name="pref_extra_buttons_title">Kullanım profili</string>
+  <string name="pref_extra_buttons_summary">Etkinleştirilen özellik düzeyi</string>
+  <string name="pref_size_buttons_title">Düğme boyutu</string>
+  <string name="pref_size_buttons_summary">Eylem çubuğu düğmelerinin boyutu</string>
+  <string name="pref_with_sensors_title">Sensörler</string>
+  <string name="pref_with_sensors_summary">"Sensörler" verisini etkinleştir</string>
+  <!-- UNUSED string name="pref_tdmanager_title">TdManager</string -->
+  <!-- UNUSED string name="pref_tdmanager_summary">Use TdManager</string -->
+  <string name="pref_with_android_azimuth_title">Android pusulası</string>
+  <string name="pref_with_android_azimuth_summary">Android pusula/eğimölçeri etkinleştir</string>
+  <string name="pref_blunder_shot_title">Hatalı atışlar</string>
+  <string name="pref_blunder_shot_summary">Hatalı ana hat atışlarını atla</string>
+  <string name="pref_splay_station_title">Yan ölçüm istasyon yeniden atama</string>
+  <string name="pref_splay_station_summary">Yan ölçümlere istasyonu yeniden ata</string>
+  <string name="pref_splay_group_title">Yan ölçüm grubu yeniden adlandırma</string>
+  <string name="pref_splay_group_summary">Yan ölçüm grubunda yalnızca ileri yeniden adlandırma</string>
+  <string name="pref_with_levels_title">Katmanlar</string>
+  <string name="pref_with_levels_summary">Tuval katmanları</string>
+  <!-- UNUSED string name="pref_with_rename_title">Survey renaming</string -->
+  <!-- UNUSED string name="pref_with_rename_summary">Enable "survey renaming" menu</string -->
+  <string name="pref_palettes_title">Paletler</string>
+  <string name="pref_palettes_summary">Ek paletleri etkinleştir</string>
+  <string name="pref_packet_logger_title">Paket günlüğü</string>
+  <string name="pref_packet_logger_summary">Paket günlüğünü etkinleştir</string>
+  <string name="pref_th2_edit_title">Çizim düzenleme</string>
+  <string name="pref_th2_edit_summary">Çizim düzenlemeyi etkinleştir</string>
+
+  <string name="pref_bezier_step_title">Nokta aralığı</string>
+  <string name="pref_bezier_step_summary">Maks. nokta aralığı (eğrilerin çoklu çizgi yaklaşımı) [m]</string>
+  <string name="pref_leg_shots_title">Ana hat en az atış sayısı</string>
+  <string name="pref_leg_shots_summary">Bir ana hat için gereken en az atış sayısı</string>
+  <string name="pref_backsight_splay_title">Geri bakış yan ölçümü</string>
+  <string name="pref_backsight_splay_summary">İlk yan ölçümle geri bakış kontrolü</string>
+  <string name="pref_recent_timeout_title">Son veri zaman aşımı</string>
+  <string name="pref_recent_timeout_summary">Bir verinin artık yeni sayılmadığı süre [s]</string>
+  <string name="pref_triple_shot_title">Ana hat atışı geri bildirimi</string>
+  <string name="pref_triple_shot_summary">Ana hat atışı tanındığında geri bildirim</string>
+  <string name="pref_connect_feedback_title">Bağlantı geri bildirimi</string>
+  <string name="pref_connect_feedback_summary">Cihaz bağlandığında geri bildirim</string>
+  <string name="pref_unnamed_device_title">Adsız cihazlar</string> <!-- KEEP -->
+  <string name="pref_unnamed_device_summary">Cihaz adı girme menüsünü etkinleştir</string> <!-- KEEP -->
+  <string name="pref_station_prefix_title">İstasyon ön eki</string>
+  <string name="pref_station_prefix_summary">İstasyon ön ekini dışa aktar [Compass/cSurvey/WinKarst]</string>
+  <string name="pref_with_media_title">Medya dışa aktarma</string>
+  <string name="pref_with_media_summary">Dışa aktarmaya medyayı dahil et [cSurvey]</string>
+  <string name="pref_compass_splays_title">Compass yan ölçümleri</string>
+  <string name="pref_compass_splays_summary">Compass dosyalarında yan ölçümleri dışa aktar</string>
+  <string name="pref_walls_splays_title">Walls yan ölçümleri</string>
+  <string name="pref_walls_splays_summary">Walls dosyalarında yan ölçümleri dışa aktar</string>
+  <string name="pref_ply_lrud_title">Polygon LRUD</string>
+  <string name="pref_ply_lrud_summary">Polygon\'da LRUD kullan veya yan ölçümlere hedef istasyon ekle</string>
+  <string name="pref_ply_minus_title">Polygon yan ölçüm adı</string>
+  <string name="pref_ply_minus_summary">Polygon\'da tireli veya numaralı yan ölçümler</string>
+  <string name="pref_vtopo_splays_title">VisualTopo yan ölçümleri</string>
+  <string name="pref_vtopo_splays_summary">VisualTopo dosyalarında yan ölçümleri dışa aktar</string>
+  <string name="pref_vtopo_lrud_title">Başlangıçta LRUD</string>
+  <string name="pref_vtopo_lrud_summary">Başlangıç istasyonunda VisualTopo LRUD</string>
+  <string name="pref_vtopo_trox_title">Trox biçimi</string>
+  <string name="pref_vtopo_trox_summary">VisualTopo\'yu trox biçiminde dışa aktar</string>
+  <!-- UNUSED string name="pref_trobot_names_title">TopoRobot station names</string -->
+  <!-- UNUSED string name="pref_trobot_names_summary">Station names are in TopoRobot style</string -->
+  <string name="pref_ortho_lrud_title">LRUD yan ölçüm açısı</string>
+  <string name="pref_ortho_lrud_summary">LRUD yan ölçümleri için minimum yan ölçüm-ana hat açısı</string>
+  <string name="pref_lrud_vertical_title">Yukarı/Aşağı yan ölçüm eğimi</string>
+  <string name="pref_lrud_vertical_summary">Yukarı/aşağı yan ölçümler için minimum LRUD eğimi</string>
+  <string name="pref_lrud_horizontal_title">Sol/Sağ yan ölçüm eğimi</string>
+  <string name="pref_lrud_horizontal_summary">Sol/sağ yan ölçümler için maksimum LRUD eğimi</string>
+  <string name="pref_survex_eol_title">Survex/Topo satır sonu</string>
+  <string name="pref_survex_eol_summary">Survex/Topo satır sonu karakteri</string>
+  <string name="pref_survex_splay_title">Survex yan ölçüm istasyonu</string>
+  <string name="pref_survex_splay_summary">Survex\'te yan ölçümlere hedef istasyon ekle</string>
+  <string name="pref_survex_lrud_title">Survex/Therion LRUD</string>
+  <string name="pref_survex_lrud_summary">Survex/Therion dışa aktarımına LRUD ekle</string>
+  <string name="pref_survex_epsg_title">EPSG "cs out"</string>
+  <string name="pref_survex_epsg_summary">Survex "cs out" için EPSG numarası</string>
+  <string name="pref_svg_program_title">SVG programı</string>
+  <string name="pref_svg_program_summary">Hedef SVG programı</string>
+  <string name="pref_svg_grid_title">Izgara</string>
+  <string name="pref_svg_grid_summary">SVG dışa aktarımına ızgara ekle</string>
+  <string name="pref_svg_roundtrip_title">SVG gidiş-dönüş</string>
+  <string name="pref_svg_roundtrip_summary">Gidiş-dönüş uyumlu SVG dışa aktarımı</string>
+  <string name="pref_svg_splays_title">SVG yan ölçümleri</string>
+  <string name="pref_svg_splays_summary">SVG dışa aktarımına yan ölçümleri dahil et</string>
+  <string name="pref_svg_groups_title">Tür grupları</string>
+  <string name="pref_svg_groups_summary">SVG dışa aktarımında öğeleri türüne göre grupla</string>
+  <!-- UNUSED string name="pref_svg_in_html_title">SVG in HTML</string -->
+  <!-- UNUSED string name="pref_svg_in_html_summary">Embed SVG export in HTML</string -->
+  <string name="pref_svg_pointstroke_title">Nokta kalınlığı</string>
+  <string name="pref_svg_pointstroke_summary">Nokta sembollerinin kalem kalınlığı</string>
+  <string name="pref_svg_labelstroke_title">Etiket kalınlığı</string>
+  <string name="pref_svg_labelstroke_summary">Etiketlerin kalem kalınlığı</string>
+  <string name="pref_svg_linestroke_title">Çizgi kalınlığı</string>
+  <string name="pref_svg_linestroke_summary">Çizgilerin kalınlığı</string>
+  <string name="pref_svg_gridstroke_title">Izgara kalınlığı</string>
+  <string name="pref_svg_gridstroke_summary">Izgara çizgilerinin kalınlığı</string>
+  <string name="pref_svg_shotstroke_title">Atış kalınlığı</string>
+  <string name="pref_svg_shotstroke_summary">Atış çizgilerinin kalınlığı</string>
+  <string name="pref_svg_linedirstroke_title">Yön işaretleri</string>
+  <string name="pref_svg_linedirstroke_summary">Yön işaretinin uzunluğu</string>
+  <string name="pref_svg_line_dir_title">Çizgi yönü</string>
+  <string name="pref_svg_line_dir_summary">Yönlendirilebilir çizgilere yön işareti ekle</string>
+  <string name="pref_svg_stationsize_title">İstasyon boyutu</string>
+  <string name="pref_svg_stationsize_summary">İstasyon adları metin boyutu</string>
+  <string name="pref_svg_labelsize_title">Etiket boyutu</string>
+  <string name="pref_svg_labelsize_summary">Etiket metin boyutu</string>
+  <string name="pref_kml_stations_title">KML istasyonları</string>
+  <string name="pref_kml_stations_summary">KML dışa aktarımına istasyonları ekle</string>
+  <string name="pref_kml_splays_title">KML yan ölçümleri</string>
+  <string name="pref_kml_splays_summary">KML dışa aktarımına yan ölçümleri ekle</string>
+  <string name="pref_csv_raw_title">Tam CSV</string>
+  <string name="pref_csv_raw_summary">Tüm verileri CSV olarak dışa aktar</string>
+  <string name="pref_csv_sep_title">CSV ayırıcı</string>
+  <string name="pref_csv_sep_summary">CSV alan ayırıcısı</string>
+  <string name="pref_csv_eol_title">CSV satır sonu</string>
+  <string name="pref_csv_eol_summary">CSV kayıt ayırıcısı</string>
+  <string name="pref_gpx_single_track_title">GPX tek iz</string>
+  <string name="pref_gpx_single_track_summary">Proje ölçümlerini tek bir GPX izi olarak dışa aktar</string>
+  <string name="pref_zip_share_category_title">Zip paylaşım kategorisi</string>
+  <string name="pref_zip_share_category_summary">Zip paylaşım isteğine kategori ekle</string>
+
+  <string name="pref_bt_alias_title">BT takma adları</string>
+  <string name="pref_sock_type_title">Soket</string>
+  <string name="pref_sock_type_summary">Bluetooth soket türü</string>
+  <!-- UNUSED string name="pref_device_type_title">Disto type</string -->
+  <!-- UNUSED string name="pref_device_type_summary">Model of the Surveying device</string -->
+  <!-- UNUSED string name="pref_comm_retry_title">Connection retry</string -->
+  <!-- UNUSED string name="pref_comm_retry_summary">Connection retries number</string -->
+  <!-- UNUSED string name="pref_comm_retry_dialogtitle">Connection retries number</string -->
+  <string name="pref_wait_laser_title">Lazer beklemesi</string>
+  <string name="pref_wait_laser_summary">Lazer açıldıktan sonraki bekleme [ms]</string>
+  <string name="pref_wait_shot_title">Atış beklemesi</string>
+  <string name="pref_wait_shot_summary">Atış ölçüldükten sonraki bekleme [ms]</string>
+  <string name="pref_wait_data_title">Veri beklemesi</string>
+  <string name="pref_wait_data_summary">Veri indirmeden sonraki bekleme [ms]</string>
+  <string name="pref_wait_conn_title">Veri hazır bekleme gecikmesi</string>
+  <string name="pref_wait_conn_summary">Verinin hazır olması için bekleme gecikmesi [ms]</string>
+  <string name="pref_conn_mode_title">Veri bağlantı modu</string>
+  <string name="pref_conn_mode_summary">Veri indirme için cihaz bağlantı modu</string>
+  <!-- UNUSED string name="pref_auto_reconnect_title">Auto reconnect</string -->
+  <!-- UNUSED string name="pref_auto_reconnect_summary">Reconnect when connection is lost</string -->
+  <string name="pref_second_distox_title">Çift cihazlı ölçüm</string>
+  <string name="pref_second_distox_summary">İki cihazla ölçüm yapma</string>
+
+  <string name="pref_auto_calib_title">Otomatik kalibrasyon</string>
+  <string name="pref_auto_calib_summary">Otomatik kalibrasyonu etkinleştir</string>
+  <string name="pref_auto_badfactor_title">Otomatik kalibrasyon kontrol çarpanı</string>
+  <string name="pref_auto_badfactor_summary">Otomatik kalibrasyon kontrolü eşik çarpanı</string>
+  <string name="pref_auto_mindata_title">Otomatik kalibrasyon minimum verisi</string>
+  <string name="pref_auto_mindata_summary">Otomatik kalibrasyon için minimum veri</string>
+  <string name="pref_auto_mintime_title">Otomatik kalibrasyon kontrol aralığı</string>
+  <string name="pref_auto_mintime_summary">Otomatik kalibrasyon kontrolleri arası süre</string>
+  <string name="pref_auto_maxbad_title">Otomatik kalibrasyon kontrol sınırı</string>
+  <string name="pref_auto_maxbad_summary">Otomatik kalibrasyon kontrolünü geçme sınırı</string>
+
+  <string name="pref_auto_pair_title">Otomatik eşleştirme</string>
+  <string name="pref_auto_pair_summary">Tarama sonrası cihazla eşleştir</string>
+  <string name="pref_head_tail_title">Yeni veri sayısı</string>
+  <string name="pref_head_tail_summary">İndirmeden önce yeni veri sayısını al</string>
+  <string name="pref_socket_delay_title">Bağlantı gecikmesi</string>
+  <string name="pref_socket_delay_summary">Eşleştirme için bağlantı gecikmesi [0.1 sn]</string>
+  <!-- UNUSED string name="pref_z6_workaround_title" copyable="bg">Z6 workaround</string -->
+  <!-- UNUSED string name="pref_z6_workaround_summary">Z6 workaround data-download</string -->
+  <string name="pref_firmware_sanity_title">Yazılım kontrolü</string>
+  <string name="pref_firmware_sanity_summary">Cihaz yazılımı doğrulama kontrollerini zorunlu kıl</string>
+  <string name="pref_crs_title">C R S </string>
+  <string name="pref_crs_summary">Proj4 biçiminde CRS adı</string>
+  <string name="pref_neg_altitude_title">Negatif rakımlar</string>
+  <string name="pref_neg_altitude_summary">Negatif rakımlara izin ver</string>
+  <string name="pref_edit_altitude_title">Düzenlenebilir rakım</string>
+  <string name="pref_edit_altitude_summary">Rakımların düzenlenmesine izin ver</string>
+  <string name="pref_fine_location_title">Hassas konum</string>
+  <string name="pref_fine_location_summary">Saniye cinsinden hassas konum süresi</string>
+  <string name="pref_geoimport_app_title">GNSS uygulaması</string>
+  <string name="pref_geoimport_app_summary">Harici GNSS uygulaması</string>
+  <!-- UNUSED string name="pref_gps_averaging_title">GPS Averaging</string -->
+  <!-- UNUSED string name="pref_gps_averaging_summary">Use GPSAveraging</string -->
+  <string name="pref_bric_mode_title">BRIC modu</string>
+  <string name="pref_bric_mode_summary">BRIC çalışma modu</string>
+  <string name="pref_bric_zero_length_title">BRIC sıfır atış</string>
+  <string name="pref_bric_zero_length_summary">BRIC sıfır uzunluklu atışı kaydet</string>
+  <string name="pref_bric_index_is_id_title">BRIC indeksi atış ID\'si</string>
+  <string name="pref_bric_index_is_id_summary">BRIC indeksini atış ID\'si olarak kullan</string>
+  <string name="pref_sap5_bit16_bug_title">SAP5 bit-16 hatası</string>
+  <string name="pref_sap5_bit16_bug_summary">SAP5 bit-16 hatası geçici çözümü</string>
+  <string name="pref_cvwy_abs_title">Cavway ABS eşiği</string>
+  <string name="pref_cvwy_abs_summary">Cavway atış doğruluğu ABS eşiği</string>
+  <string name="pref_cvwy_dip_title">Cavway Dip eşiği</string>
+  <string name="pref_cvwy_dip_summary">Cavway atış doğruluğu Dip eşiği</string>
+  <string name="pref_cvwy_angle_title">Cavway Açı eşiği</string>
+  <string name="pref_cvwy_angle_summary">Cavway atış doğruluğu Açı eşiği</string>
+
+  <string name="pref_plot_screen_title">KROKİ</string>
+  <string name="pref_tool_line_title">ÇİZGİLER</string>
+  <string name="pref_tool_point_title">NOKTALAR</string>
+  <string name="pref_location_title">KONUM</string>
+  <string name="pref_accuracy_title">DOĞRULUK</string>
+  <string name="pref_shot_data_title">ATIŞ VERİLERİ</string>
+  <string name="pref_shot_units_title">BİRİMLER</string>
+  <!-- UNUSED string name="pref_cwd_title">Work Directory</string -->
+  <!-- UNUSED string name="pref_cwd_summary">TopoDroid work directory</string -->
+  <!-- UNUSED string name="pref_pt_color_map_title">PocketTopo color map</string -->
+  <!-- UNUSED string name="pref_pt_color_map_summary">PocketTopo color map (PocketTopo import)</string -->
+  <string name="pref_text_size_title">Metin boyutu</string>
+  <string name="pref_text_size_summary">Listelerdeki metin boyutu</string>
+  <string name="pref_symbol_size_title">Sembol boyutu</string>
+  <string name="pref_symbol_size_summary">Alt çubuktaki sembol boyutu</string>
+  <string name="pref_toolbar_update_title">Araç çubuğu güncellemesi</string>
+  <string name="pref_toolbar_update_summary">Alt çubuğa sembol ekleme biçimi</string>
+  <!-- UNUSED string name="pref_closeness_title">Selection radius</string -->
+  <!-- UNUSED string name="pref_closeness_message">Sketch item selection radius</string -->
+  <!-- UNUSED string name="pref_eraseness_title">Eraser size</string -->
+  <!-- UNUSED string name="pref_eraseness_message">Sketch item erasing radius</string -->
+  <!-- UNUSED string name="pref_min_shift_title">Shift sensitivity</string -->
+  <!-- UNUSED string name="pref_min_shift_message">Maximum shift speed [pxl/step]</string -->
+  <!-- UNUSED string name="pref_pointing_title">Pointing tolerance</string -->
+  <!-- UNUSED string name="pref_pointing_message">Touch-down/lift-up tolerance for point selection</string -->
+  <string name="pref_dash_splay_title">Kesikli yan ölçüm</string>
+  <string name="pref_dash_splay_message">Plana, kesite göre veya bağımsız kesikli yan ölçüm</string>
+  <string name="pref_vert_splay_title">Kesikli yan ölçüm eğim eşiği</string>
+  <string name="pref_vert_splay_message">Kesikli yan ölçümler için minimum eğim</string>
+  <string name="pref_horiz_splay_title">Kesikli yan ölçüm azimut eşiği</string>
+  <string name="pref_horiz_splay_message">Kesikli yan ölçümler için minimum azimut farkı</string>
+  <string name="pref_section_splay_title">Kesikli yan ölçüm açı eşiği</string>
+  <string name="pref_section_splay_message">Kesikli yan ölçümler için kesit düzlemiyle minimum açı</string>
+  <string name="pref_splay_dash_color_title">Kesikli yan ölçüm rengi</string>
+  <string name="pref_splay_dash_color_summary">Kesikli yan ölçüm çizgilerinin rengi</string>
+  <string name="pref_splay_dot_color_title">Noktalı yan ölçüm rengi</string>
+  <string name="pref_splay_dot_color_summary">Noktalı yan ölçüm çizgilerinin rengi</string>
+  <string name="pref_splay_latest_color_title">Son yan ölçüm rengi</string>
+  <string name="pref_splay_latest_color_summary">Son yan ölçüm çizgilerinin rengi</string>
+  
+  <!-- UNUSED string name="pref_data_backup_title">Data auto-export</string -->
+  <!-- UNUSED string name="pref_data_backup_summary">Automatic data export (need default format)</string -->
+  <!-- UNUSED string name="pref_editable_stations_title">Editable stations</string -->
+  <!-- UNUSED string name="pref_editable_stations_summary">Editable station names in the shot list</string -->
+  <string name="pref_zipped_symbols_title">Sıkıştırılmış sembol dosyaları</string>
+  <string name="pref_zipped_symbols_summary">Sembol dosyalarını zip arşivine kaydet/arşivden yükle</string>
+  <string name="pref_fixed_origin_title">Kroki başlangıç noktası</string>
+  <string name="pref_fixed_origin_summary">Sabit kroki başlangıç noktası</string>
+  
+  <!-- UNUSED string name="pref_shared_xsections_title">Shared x-sections</string -->
+  <!-- UNUSED string name="pref_shared_xsections_summary">At-station x-sections shared among sketches</string -->
+  <!-- UNUSED string name="xsections_shared">Shared X-sections</string -->
+  <!-- UNUSED string name="xsections_private">Private X-sections</string -->
+
+  <string name="pref_reduce_angle_title">Düzleştirme açısı</string>
+  <string name="pref_reduce_angle_summary">Düzleştirilmiş çizgiler için minimum köşe açısı</string>
+
+
+  <string name="pref_survey_stations_title">İstasyon politikası</string>
+  <string name="pref_survey_stations_summary">İstasyon otomatik adlandırma politikası</string>
+  <string name="pref_accel_thr_title">İvme toleransı</string>
+  <string name="pref_accel_thr_summary">Atış ivmesi için yüzde tolerans [%]</string>
+  <string name="pref_mag_thr_title">Manyetik alan toleransı</string>
+  <string name="pref_mag_thr_summary">Atış manyetik alanı için yüzde tolerans [%]</string>
+  <string name="pref_dip_thr_title">Manyetik eğim (Dip) toleransı</string>
+  <string name="pref_dip_thr_summary">Atış manyetik eğimi (Dip) toleransı [g]</string>
+  <string name="pref_sibling_thr_title">Eş atış eşiği</string>
+  <string name="pref_sibling_thr_summary">Eş atışlar için eşik [%]</string>
+
+  <string name="pref_leg_title">Ana hat toleransı</string>
+  <string name="pref_leg_summary">Bir ana hattın atışları arasındaki tolerans</string>
+  <string name="pref_max_shot_title">Maksimum atış uzunluğu</string>
+  <string name="pref_max_shot_summary">Maksimum ölçüm atış uzunluğu [m]</string>
+  <string name="pref_min_leg_title">Minimum ana hat uzunluğu</string>
+  <string name="pref_min_leg_summary">Ana hatların minimum uzunluğu [m]</string>
+  <string name="pref_backsight_title">Geri okuma</string>
+  <string name="pref_backsight_summary">Yeni atış penceresinde geri okuma alanları</string>
+  <string name="pref_backshot_title">Ters atış DistoX</string>
+  <string name="pref_backshot_summary">DistoX ters atışlarında istasyonları değiştir</string>
+  <string name="pref_prev_next_title">Önceki/Sonraki düğmeleri</string>
+  <string name="pref_prev_next_summary">Atış penceresinde Önceki/Sonraki düğmeleri</string>
+  <!-- UNUSED string name="pref_mag_anomaly_title">Magnetic Anomaly</string -->
+  <!-- UNUSED string name="pref_mag_anomaly_summary">Compensate Local Magnetic Anomaly</string -->
+  <string name="pref_azimuth_manual_title">Manuel açılım referansı</string>
+  <string name="pref_azimuth_manual_summary">Manuel S/S veya ayarlanabilir açılım referansı</string>
+
+  <string name="pref_team_title">Ekip</string>
+  <string name="pref_team_summary">Varsayılan ölçüm ekibi</string>
+  <string name="pref_team_names_title">Ekip adları</string>
+  <string name="pref_team_names_summary">Therion/Survex ekip adları</string>
+
+  <string name="pref_ethr_title">Atış düşey açılım eşiği</string>
+  <string name="pref_ethr_summary">Düşey açılımlı referansa dik azimut</string>
+  <string name="pref_vthr_title">Ana hat WENS eşiği</string>
+  <string name="pref_vthr_summary">Ana hat LRUD/WENS eğim eşiği (manuel veri)</string>
+
+  <string name="pref_plan_vthr_title">Yan ölçüm plan görünümü eşiği</string>
+  <string name="pref_plan_vthr_summary">Plan görünümünde yüksek eğimli yan ölçümleri gizle</string>
+  <string name="pref_init_station_title">Başlangıç istasyonu adı</string>
+  <string name="pref_init_station_summary">Varsayılan başlangıç istasyonu adı</string>
+  <string name="pref_station_names_title">İstasyon adları</string>
+  <string name="pref_station_names_summary">İstasyon adlarının türü</string>
+
+  <string name="pref_hthr_title">Enine kesit yatay eşiği</string>
+  <string name="pref_hthr_summary">Yatay enine kesitler için eşik</string>
+  <!-- UNUSED string name="pref_bitmap_scale_title">Resolution</string -->
+  <!-- UNUSED string name="pref_bitmap_scale_summary">Resolution of PNG image of sketches</string -->
+  <!-- UNUSED string name="pref_bitmap_bgcolor_title">Background color</string -->
+  <!-- UNUSED string name="pref_bitmap_bgcolor_summary">Background color of PNG image of sketches</string -->
+  <string name="pref_acad_version_title">DXF sürümü</string>
+  <string name="pref_acad_version_summary">DXF sürümü</string>
+  <string name="pref_acad_spline_title">DXF eğrileri (spline)</string>
+  <string name="pref_acad_spline_summary">DXF kübik enterpolasyon eğrileri</string>
+  <string name="pref_acad_layer_title">Pafta katmanları</string>
+  <string name="pref_acad_layer_summary">Paftalara göre DXF katmanları</string>
+  <string name="pref_dxf_reference_title">DXF referansı</string>
+  <string name="pref_dxf_reference_summary">DXF kroki dışa aktarımında X-Y eksenleri</string>
+  <!-- UNUSED string name="pref_dxf_scale_title">DXF sketch scale</string -->
+  <!-- UNUSED string name="pref_dxf_scale_summary">DXF sketch scale factor</string -->
+  <string name="pref_dxf_blocks_title">DXF yan ölçüm uç noktaları</string>
+  <string name="pref_dxf_blocks_summary">DXF yan ölçüm uç noktaları</string>
+  <string name="pref_shp_georef_title">Coğrafi referanslı kroki plan aktarımı</string>
+  <string name="pref_shp_georef_summary">Kroki planını WGS84 boylam-enlem olarak dışa aktar</string>
+  <string name="pref_thumbnail_title">Küçük resim boyutu</string>
+  <string name="pref_thumbnail_summary">Fotoğraf küçük resimlerinin boyutu</string>
+  <string name="pref_shot_timer_title">Atış yönü zamanlayıcısı</string>
+  <string name="pref_shot_timer_summary">Atış yönünü ölçmeden önce beklenecek saniye</string>
+  <string name="pref_beep_volume_title">Zamanlayıcı bip sesi</string>
+  <string name="pref_beep_volume_summary">Yüzde cinsinden zamanlayıcı bip sesi düzeyi</string>
+  <string name="pref_beep_length_title">Zamanlayıcı bip süresi</string>
+  <string name="pref_beep_length_summary">Bip sesi süresi [ms]</string>
+  <string name="pref_extend_frac_title">Ondalıklı açılım</string>
+  <string name="pref_extend_frac_summary">Ondalık kısımlı atış \"açılımı\"</string>
+  <string name="pref_recent_shot_title">Son atışlar</string>
+  <string name="pref_recent_shot_summary">Son atışları vurgula</string>
+  <string name="pref_drawing_unit_title">Nokta araçları ölçeği</string>
+  <string name="pref_drawing_unit_summary">Nokta araçlarının ölçeği</string>
+  <string name="pref_unscaled_points_title">Ölçeklenmeyen nokta simgeleri</string>
+  <string name="pref_unscaled_points_summary">Nokta simgeleri yakınlaştırmayla büyümez</string>
+  <string name="pref_unscaled_lines_title">Ölçeklenmeyen çizgi efektleri</string>
+  <string name="pref_unscaled_lines_summary">Çizgi efektleri yakınlaştırmayla büyümez</string>
+  <string name="pref_segment_title">Çizgi noktası aralığı</string>
+  <string name="pref_segment_message">Bir çizgideki noktalar arası minimum mesafe</string>
+  <string name="pref_linestyle_title">Çizgi stili</string>
+  <string name="pref_linestyle_summary">Çizgi çizim stili</string>
+  <!-- UNUSED string name="pref_linecontinue_title">Line continue</string -->
+  <!-- UNUSED string name="pref_linecontinue_summary">Line default continue-mode</string -->
+  <string name="pref_lineacc_title">Enterpolasyon doğruluğu</string>
+  <string name="pref_lineacc_summary">Bezier kübik enterpolasyon doğruluğu</string>
+  <string name="pref_linecorner_title">Bezier köşe eşiği</string>
+  <string name="pref_linecorner_summary">Bezier köşe algılama eşiği</string>
+  <string name="pref_graph_paper_scale_title">Milimetrik kağıt ölçeği</string>
+  <string name="pref_graph_paper_scale_summary">Milimetrik kağıt ölçek ayarı</string>
+  <string name="pref_slant_xsection_title">Eğik enine kesitler</string>
+  <string name="pref_slant_xsection_summary">Kesit görünümünde eğik enine kesitler</string>
+  <string name="pref_oblique_projection_title">Eğik izdüşüm</string>
+  <string name="pref_oblique_projection_summary">Maksimum eğik izdüşüm açısı</string>
+  <string name="pref_weeddistance_title">Seyreltme nokta mesafesi</string>
+  <string name="pref_weeddistance_summary">Noktaları seyreltmek için parçadan maks. mesafe [m]</string>
+  <string name="pref_weedlength_title">Seyreltme parça uzunluğu</string>
+  <string name="pref_weedlength_summary">Bir çizgi parçasının maks. uzunluğu [m]</string>
+  <string name="pref_weedbuffer_title">Seyreltme parça tamponu</string>
+  <string name="pref_weedbuffer_summary">Bir çizgi parçası etrafındaki tampon [pxl]</string>
+  <!-- UNUSED string name="pref_calib_algo_title">Algorithm</string -->
+  <!-- UNUSED string name="pref_calib_algo_summary">Calibration algorithm</string -->
+  <string name="pref_group_by_title">Gruplama politikası</string>
+  <string name="pref_group_by_summary">Kalibrasyon verilerini gruplama politikası</string>
+  <string name="pref_group_title">Grup toleransı</string>
+  <string name="pref_group_summary">Aynı gruptaki atışlar arası tolerans</string>
+  <string name="pref_error_title">Algoritma hatası</string>
+  <string name="pref_error_summary">Kalibrasyon algoritması sonlandırma hatası</string>
+  <string name="pref_iter_title">Algoritma yinelemeleri</string>
+  <string name="pref_iter_summary">Maksimum yineleme sayısı</string>
+  <string name="pref_label_size_title">Etiket boyutu</string>
+  <string name="pref_label_size_summary">Etiketlerin boyutu</string>
+  <string name="pref_scalable_label_title">Ölçeklenen etiketler</string>
+  <string name="pref_scalable_label_summary">Etiketler yakınlaştırmayla ölçeklenir</string>
+  <string name="pref_xsection_offset_title">Enine kesit kaydırması</string>
+  <string name="pref_xsection_offset_summary">Kesit noktalarının kaydırması</string>
+  <string name="pref_plot_cache_title">Kroki önbelleği</string>
+  <string name="pref_plot_cache_summary">Krokilerin bellekte önbelleğe alınıp alınmayacağı</string>
+  <string name="pref_slope_lside_title">Eğim çizgisi l-tarafı</string>
+  <string name="pref_slope_lside_summary">Eğim çizgilerinin varsayılan l-tarafı</string>
+  <string name="pref_arrow_length_title">Kesit çizgisi işaret boyutu</string>
+  <string name="pref_arrow_length_message">Kesit çizgisi işaretinin boyutu</string>
+  <string name="pref_dot_radius_title">Yeşil nokta boyutu</string>
+  <string name="pref_dot_radius_message">Yeşil noktaların boyutu</string>
+  <string name="pref_line_thickness_title">Çizgi genişliği</string>
+  <string name="pref_line_thickness_summary">Çizim çizgi genişliği</string>
+  <string name="pref_line_units_title">Çizgi stili ölçeği</string>
+  <string name="pref_line_units_summary">Çizgi çizim stillerinin ölçeği</string>
+  <string name="pref_line_close_title">Kapalı çizgileri kapat</string>
+  <string name="pref_line_close_summary">Kapalı türdeki çizgileri kapat</string>
+  <string name="pref_linesnap_title">Çizgi/Alan yakalama</string>
+  <string name="pref_linesnap_summary">Çizgi/alan yakalama eylemini etkinleştir</string>
+  <string name="pref_linecurve_title">Parçayı yumuşat/düzleştir</string>
+  <string name="pref_linecurve_summary">Çizgi parçasını yumuşatma/düzleştirme eylemini etkinleştir</string>
+  <string name="pref_linestraight_title">Çizgileri düzleştir</string>
+  <string name="pref_linestraight_summary">Tüm çizgiyi düzleştirme eylemini etkinleştir</string>
+  <!-- UNUSED string name="pref_lineclip_title">Clip lines/areas</string -->
+  <!-- UNUSED string name="pref_lineclip_summary">Enable line/areas clipping to outline</string -->
+  <string name="pref_path_multiselect_title">Çoklu yol seçimi</string>
+  <string name="pref_path_multiselect_summary">Çoklu yol seçimi eylemini etkinleştir</string>
+  <!-- UNUSED string name="pref_composite_actions_title">Composite actions</string -->
+  <!-- UNUSED string name="pref_composite_actions_summary">Enable line/area long-tap actions</string -->
+  <!-- UNUSED string name="pref_with_continue_line_title">Line join</string -->
+  <!-- UNUSED string name="pref_with_continue_line_summary">Enable line join</string -->
+  <string name="pref_plane_interpolation_title">Düzlem uydurma</string>
+  <string name="pref_plane_interpolation_summary">Yan ölçümlere düzlem uydurmayı etkinleştir</string>
+  <string name="pref_plot_split_title">Kroki bölme/birleştirme</string>
+  <string name="pref_plot_split_summary">Kroki bölme ve birleştirmeyi etkinleştir</string>
+  <string name="pref_stylus_size_title">Yalnızca kalemle çizim</string>
+  <string name="pref_stylus_size_summary">Kalem maksimum boyutu [pxl, 0: yoksay]</string>
+  <string name="pref_line_ends_title">Çizgi uçlarını kes</string>
+  <string name="pref_line_ends_summary">Uçlardan atılacak çizgi noktası sayısı [0]</string>
+  <!-- UNUSED string name="pref_zoom_lower_bound_title">Zoom bound</string -->
+  <!-- UNUSED string name="pref_zoom_lower_bound_summary">Zoom-fit minimum scale [0.1]</string -->
+  <string name="pref_fixed_thickness_title">Ölçüm çizgisi genişliği</string>
+  <string name="pref_fixed_thickness_summary">Ölçüm çizgisi genişliği</string>
+  <!-- UNUSED string name="pref_device_title">Device</string -->
+  <!-- UNUSED string name="pref_device_summary">Surveying device address name</string -->
+  <string name="pref_checkBT_title">Bluetooth</string>
+  <string name="pref_checkBT_summary">Başlangıçta Bluetooth kontrolünü etkinleştir</string>
+  <string name="pref_checkAttached_title">Merkez hattı kontrolü</string>
+  <string name="pref_checkAttached_summary">İstasyonların bağlı olup olmadığını kontrol et</string>
+  <string name="pref_checkExtend_title">Ana hat açılım kontrolü</string>
+  <string name="pref_checkExtend_summary">Ana hat açılımlarının ayarlı olup olmadığını kontrol et</string>
+  <string name="pref_toolbarSize_title">Araç çubuğu boyutu</string>
+  <string name="pref_toolbarSize_summary">Çizim öğeleri araç çubuğunun boyutu</string>
+  <string name="pref_backup_number_title">Yedek sayısı</string>
+  <string name="pref_backup_number_summary">Kroki dosyası yedek sayısı</string>
+  <string name="pref_backup_interval_title">Yedekleme aralığı</string>
+  <string name="pref_backup_interval_summary">İki yedekleme arası minimum süre [sn]</string>
+  <!-- UNUSED string name="pref_backups_clear_title">Backups clear</string -->
+  <!-- UNUSED string name="pref_backups_clear_summary">Enable sketch backups clear menu</string -->
+  <!-- UNUSED string name="pref_xtherion_areas_title">xtherion areas</string -->
+  <!-- UNUSED string name="pref_xtherion_areas_summary">Save areas a la xtherion</string -->
+  <string name="pref_therion_splays_title">Yan ölçümler</string>
+  <string name="pref_therion_splays_summary">th2 dosyalarına yan ölçüm çizgileri ekle</string>
+  <string name="pref_th2_scale_title">Therion ölçeği</string>
+  <string name="pref_th2_scale_summary">th2/xvi dışa aktarım ölçeği</string>
+  <string name="pref_th2_xvi_title">xvi görüntüsü</string>
+  <string name="pref_th2_xvi_summary">th2 içine xvi görüntüsü ekle</string>
+  <string name="pref_autoStations_title">İstasyonlar</string>
+  <string name="pref_autoStations_summary">İstasyonları th2 dosyalarına otomatik ekle</string>
+  <string name="pref_auto_xsections_title">Otomatik enine kesitler</string>
+  <string name="pref_auto_xsections_summary">Kaydet/dışa aktar işleminde enine kesitleri otomatik ekle [csx/svg/dxf/xvi]</string>
+  <string name="pref_saved_stations_title">Kaydedilmiş istasyonlar</string>
+  <string name="pref_saved_stations_summary">Kaydedilmiş istasyonları turuncu renklendir</string>
+  <string name="pref_legonly_update_title">Yalnızca ana hat yenileme</string>
+  <string name="pref_legonly_update_summary">Merkez hattını yalnızca ana hat indirmesinde yeniden çiz</string>
+  <string name="pref_full_affine_title">Afin dönüşüm</string>
+  <string name="pref_full_affine_summary">Çizim afin dönüşümünü etkinleştir</string>
+  <string name="pref_loopClosure_title">Poligon kapanması</string>
+  <string name="pref_loopClosure_summary">Poligon kapanma hatası düzeltmesi</string>
+  <string name="pref_loop_thr_title">Poligon eşiği</string>
+  <string name="pref_loop_thr_summary">Poligon düzeltme eşiği</string>
+  <!-- UNUSED string name="pref_splayExtend_title">Estimate splay extend</string -->
+  <!-- UNUSED string name="pref_splayExtend_summary">Estimate splay extend</string -->
+  <string name="pref_swapLR_title">Compass Sol/Sağ değiştir</string>
+  <string name="pref_swapLR_summary">Compass dışa aktarımında Sol/Sağ değerlerini değiştir</string>
+  <string name="pref_LRExtend_title">Sol/Sağ açılımını tahmin et</string>
+  <string name="pref_LRExtend_summary">Sol/Sağ açılımını tahmin et (Compass/VisualTopo içe aktarma)</string>
+  <string name="pref_diving_mode_title">Dalış modu</string>
+  <string name="pref_diving_mode_summary">Dalış modunu etkinleştir</string>
+  <string name="pref_shot_tampering_title">Atış düzenleme</string>
+  <string name="pref_shot_tampering_summary">İndirilen atışların düzenlenmesi</string>
+  <string name="pref_splay_classes_title">Yan ölçüm sınıfları</string>
+  <string name="pref_splay_classes_summary">Yan ölçüm sınıflarını etkinleştir</string>
+  <string name="pref_splay_color_title">Yan ölçüm renklendirme</string>
+  <string name="pref_splay_color_summary">Yan ölçüm renklendirmeyi etkinleştir</string>
+  <!-- UNUSED string name="pref_splay_as_dot_title">Splay endpoint</string -->
+  <!-- UNUSED string name="pref_splay_as_dot_summary">Display splays as endpoints</string -->
+  <!-- UNUSED string name="pref_splay_active_title">Splay at active station</string -->
+  <!-- UNUSED string name="pref_splay_active_summary">Enable splay at the active station</string -->
+  <string name="pref_plot_shift_title">Çizim kaydır/ölçekle</string>
+  <string name="pref_plot_shift_summary">Çizim kaydırma ve ölçeklemeyi etkinleştir</string>
+  <string name="pref_splay_alpha_title">Yan ölçüm saydamlığı</string>
+  <string name="pref_splay_alpha_summary">Yan ölçüm opaklığı [0: saydam, 100: opak]</string>
+  <string name="pref_reset_ids_title">Kimlik sıfırlama</string>
+  <string name="pref_reset_ids_summary">Ölçüm kimliklerini sıfırlamayı etkinleştir</string>
+
+  <!-- UNUSED string name="pref_picker_type_title">Drawing tool picker</string -->
+  <!-- UNUSED string name="pref_picker_type_summary">Drawing tool picker type</string -->
+  <!-- UNUSED string name="pref_triple_toolbar_title">Triple bottom bar</string -->
+  <!-- UNUSED string name="pref_triple_toolbar_summary">Triple drawing tools bar</string -->
+  <!-- UNUSED string name="pref_section_stations_title">X-section stations</string -->
+  <!-- UNUSED string name="pref_section_stations_summary">X-section reference stations</string -->
+  <string name="pref_station_size_title">İstasyon adı boyutu</string>
+  <string name="pref_station_size_summary">İstasyon adlarının boyutu</string>
+  <string name="pref_zoom_controls_title">Yakınlaştırma kontrolleri</string>
+  <string name="pref_zoom_controls_summary">Çoklu dokunmada yakınlaştırma kontrolleri</string>
+  <!-- UNUSED string name="pref_side_drag_title">Corner drag</string -->
+  <!-- UNUSED string name="pref_side_drag_summary">Enable corner-drag on the sketch window</string -->
+  <string name="pref_unit_grid_title">Çizim birimleri</string>
+  <string name="pref_unit_grid_summary">Çizim ızgara hücre boyutu</string>
+  <string name="pref_unit_measure_title">Cetvel birimleri</string>
+  <string name="pref_unit_measure_summary">Ölçüm aracının uzunluk birimleri</string>
+  <!-- UNUSED string name="pref_recent_nr_title">Recent tools number</string -->
+  <!-- UNUSED string name="pref_recent_nr_summary">Number of the most recent tools in the item picker</string -->
+  <string name="pref_area_border_title">Alan sınırı görünürlüğü</string>
+  <string name="pref_area_border_summary">Alan sınırı varsayılan görünürlüğü</string>
+  <!-- UNUSED string name="pref_auto_section_pt_title">Section points</string -->
+  <!-- UNUSED string name="pref_auto_section_pt_summary">Add section point to section lines</string -->
+
+  <string name="pref_unit_length_title">Uzunluk birimleri</string>
+  <string name="pref_unit_length_summary">Uzunluklar için görüntüleme birimleri</string>
+  <string name="pref_unit_angle_title">Açı birimleri</string>
+  <string name="pref_unit_angle_summary">Açılar için görüntüleme birimleri</string>
+  <string name="pref_unit_location_title">Koordinat birimleri</string>
+  <string name="pref_unit_location_summary">Koordinatlar için görüntüleme birimleri</string>
+
+  <!-- UNUSED string name="pref_plot_walls_title">AUTO WALLS</string -->
+  <!-- UNUSED string name="pref_walls_type_title">Walls type</string -->
+  <!-- UNUSED string name="pref_walls_type_summary">Walls type</string -->
+  <!-- UNUSED string name="pref_walls_plan_thr_title">Plan splay clino</string -->
+  <!-- UNUSED string name="pref_walls_plan_thr_summary">Maximum splay clino for plan walls [deg]</string -->
+  <!-- UNUSED string name="pref_walls_extended_thr_title">Profile splay clino</string -->
+  <!-- UNUSED string name="pref_walls_extended_thr_summary">Minimum splay clino for profile walls [deg]</string -->
+  <!-- UNUSED string name="pref_walls_xclose_title">Separation</string -->
+  <!-- UNUSED string name="pref_walls_xclose_summary">Minimum separation of wall points along the shot [m]</string -->
+  <!-- UNUSED string name="pref_walls_concave_title">Concavity</string -->
+  <!-- UNUSED string name="pref_walls_concave_summary">Maximum concavity [%]</string -->
+  <!-- UNUSED string name="pref_walls_xstep_title">Step</string -->
+  <!-- UNUSED string name="pref_walls_xstep_summary">Separation of points along the wall [m]</string -->
+
+
+
+  <string name="pref_3d_sketch_title">3B modelleme</string>
+  <string name="pref_3d_sketch_summary">3B modellemeyi etkinleştir (yalnızca hata ayıklama derlemesi)</string>
+  <string name="pref_sketch_splay_buffer_title">Yan ölçüm tamponu</string>
+  <string name="pref_sketch_splay_buffer_summary">Kesit yan ölçüm tamponu [m]</string>
+
+<!-- UNUSED NO_LOGS
+  <string name="pref_log_stream_summary" translatable="false">Log output stream</string>
+  <string name="pref_log_stream_title" translatable="false">Log stream</string>
+  <string name="pref_log_append" translatable="false">append logs</string>
+
+  <string name="pref_log_debug" translatable="false">Debug</string>
+  <string name="pref_log_err" translatable="false">Error</string>
+  <string name="pref_log_main" translatable="false">Main window</string>
+  <string name="pref_log_perm" translatable="false">Permissions</string>
+  <string name="pref_log_prefs" translatable="false">Preferences</string>
+  <string name="pref_log_input" translatable="false">User input</string>
+  <string name="pref_log_path" translatable="false">File paths</string>
+  <string name="pref_log_io" translatable="false">Sketch i/o</string>
+  <string name="pref_log_bt" translatable="false" copyable="all">Bluetooth</string>
+  <string name="pref_log_comm" translatable="false">BT communication</string>
+  <string name="pref_log_distox" translatable="false">BT device</string>
+  <string name="pref_log_proto" translatable="false">BT protocol</string>
+  <string name="pref_log_device" translatable="false">Device window</string>
+  <string name="pref_log_calib" translatable="false">Calibration</string>
+  <string name="pref_log_db" translatable="false">Database</string>
+  <string name="pref_log_units" translatable="false">Units</string>
+  <string name="pref_log_data" translatable="false">Shot data</string>
+  <string name="pref_log_shot" translatable="false">Shot management</string>
+  <string name="pref_log_name" translatable="false">Station naming</string>
+  <string name="pref_log_survey" translatable="false">Surveys</string>
+  <string name="pref_log_note" translatable="false">Survey notes</string>
+  <string name="pref_log_stats" translatable="false">Statistics</string>
+  <string name="pref_log_num" translatable="false">Data reduction</string>
+  <string name="pref_log_fixed" translatable="false">Fixed points</string>
+  <string name="pref_log_loc" translatable="false">Geolocation</string>
+  <string name="pref_log_photo" translatable="false" copyable="fr">Photo</string>
+  <string name="pref_log_sensor" translatable="false">Sensors</string>
+  <string name="pref_log_plot" translatable="false">Sketches</string>
+  <string name="pref_log_bezier" translatable="false">Bezier curves</string>
+  <string name="pref_log_therion" translatable="false">Therion</string>
+  <string name="pref_log_csurvey" translatable="false">cSurvey</string>
+  <string name="pref_log_ptopo" translatable="false">PocketTopo</string>
+  <string name="pref_log_zip" translatable="false">ZIP</string>
+  <!- - UNUSED string name="pref_log_sync" translatable="false">Co-surveying</string - ->
+-->
+
+  <!-- UNUSED string name="line_bezier">Bezier</string -->
+  <!-- UNUSED string name="line_fine">fine</string -->
+  <!-- UNUSED string name="line_normal">normal</string -->
+  <!-- UNUSED string name="line_coarse">coarse</string -->
+  <!-- UNUSED string name="units_ddmmss">DMS</string -->
+  <!-- UNUSED string name="units_dd">degrees</string -->
+  <!-- UNUSED string name="units_grads">grads</string -->
+  <!-- UNUSED string name="units_meters">meters</string -->
+  <!-- UNUSED string name="units_feet">feet</string -->
+  <!-- UNUSED string name="alt_wgs">ellipsoid</string -->
+  <!-- UNUSED string name="alt_ortho">orthometric</string -->
+  <!-- UNUSED string name="splay_extend">estimate splay extend</string -->
+
+    <string name="perms_mandatory">TopoDroid bu izinler olmadan çalışamaz:</string>
+    <string name="perms_optional">Bu izinler olmadan bazı işlevler devre dışı kalır:</string>
+    <string name="perm_location">\nKonum</string>
+    <string name="perm_camera">\nKamera</string>
+    <string name="perm_microphone">\nMikrofon</string>
+
+    <string name="welcome_db_version">Veritabanı s. %1$d, %2$d</string>
+    <string name="welcome_text">
+\nTopoDroid\'i seçtiğiniz için teşekkürler.
+\n\nTopoDroid, elektronik tümleşik ölçüm cihazlarıyla mağara ölçümü yapmak için geliştirilmiş Açık Kaynaklı bir Android uygulamasıdır.
+\nDesteklenen cihazlar: DistoX, Cavway, BRIC, SAP, DiscoX ve JedEye.
+\n\nGaranti yoktur: uygulamayı kullanarak, oluşabilecek herhangi bir veri kaybı veya zarardan geliştiricinin sorumlu olmadığını kabul edersiniz.
+\n\nYenilikler: https://github.com/marcocorvi/topodroid/blob/master/changes/%1$s.md
+\nYardım: "YARDIM" menüsü
+\nKılavuz sayfaları: Yardım penceresindeki Kitap simgesi
+\nBelgeler: https://sites.google.com/site/speleoapps
+\nİndirme: https://marcocorvi.altervista.org/caving/speleoapps/speleoapks/TopoDroidApks.html
+\nYorumlar, hata bildirimleri, özellik istekleri: marco.corvi@gmail.com
+\n
+\nTürkçe çeviri: Furkan Berk Kaya (kaya.furkanberk@gmail.com)
+\n
+    </string>
+
+<!-- FIRMWARE DIALOG STRINGS CAN BE LEFT UNTRANSLATED -->
+  <string name="firmware_title">Firmware Güncelleyici</string>
+  <string name="firmware_file_title">Firmware Dosyaları</string>
+  <string name="firmware_text">
+FIRMWARE YÜKLEMEYE ÇALIŞMADAN ÖNCE YARDIMI OKUYUN
+\nBu yalnızca bir hatırlatmadır:
+\n[1] Firmware yüklemeyi veya firmware\'i dosyaya aktarmayı seçin.
+\n[2] Yüklenecek veya kaydedilecek dosyayı seçin. Firmware dosyaları bin dizinindedir.
+\n[3] Yüklenecek firmware sürümünün DistoX2 veya DistoXBLE donanım sürümüyle uyumlu olduğundan emin olun.
+\n[4] Cihazı bootloader moduna alın: DIST tuşuyla açarken ARTI ve EKSİ tuşlarına basın.
+\n[5] Tamam düğmesine dokunun.
+\n[6] Devam etmeyi onaylamadan önce mesajı okuyun.
+\n[7] İşlem tamamlanana kadar bekleyin. Bu biraz zaman alır.
+\n[8] Cihazı CLR tuşuyla kapatın.
+\n
+   </string>
+   <!-- UNUSED string name="firmware_wait_dump">Reading firmware &#8230; wait</string -->
+   <!-- UNUSED string name="firmware_wait_check">Checking hardware &#8230; wait</string -->
+   <!-- UNUSED string name="firmware_wait_upload">Uploading firmware &#8230; wait</string -->
+   <string name="firmware_none">firmware dosyası yok</string>
+   <string name="firmware_file">firmware dosyası</string>
+   <string name="firmware_file_exists">Firmware dosyası zaten var</string>
+   <string name="firmware_file_missing">Firmware dosyası eksik</string>
+   <!-- UNUSED string name="ask_dump">Dump firmware? (be patient)</string -->
+   <string name="ask_upload">Firmware yüklensin mi? (sabırlı olun)</string>
+   <string name="ask_download">Firmware indirilsin mi? (sabırlı olun)</string>
+   <string name="ask_upload_not_compatible">Firmware dosyası doğru görünmüyor.\nYine de yüklensin mi? (sabırlı olun)</string>
+   <string name="firmware_upload_no_sign">Cihaz donanımı kontrol edilemedi</string>
+   <string name="firmware_upload_bad_sign">Uyumsuz DistoX donanımı</string>
+   <!-- UNUSED string name="firmware_file_dumped">Saved firmware file %1$s size %2$d</string -->
+   <string name="firmware_file_uploaded">%1$s firmware dosyası yüklendi, yazılan %2$d / %3$d</string>
+   <string name="firmware_file_downloaded">%1$s firmware dosyası indirildi, okunan %2$d</string>
+   <!-- UNUSED string name="firmware_file_dump_fail">Failed firmware dump</string -->
+   <string name="firmware_file_upload_fail">Firmware yükleme başarısız</string>
+   <string name="firmware_file_download_fail">Firmware indirme başarısız</string>
+   <string name="firmware_not_supported">Cihaz firmware işlevlerini desteklemiyor</string>
+   <string name="firmware_uploaded">%1$s firmware: %2$d yüklendi</string>
+   <string name="firmware_downloaded">%1$s firmware: %2$d indirildi</string>
+
+    <string name="project">Proje %1$s</string>
+    <string name="no_editor">Düzenleyici bulunamadı</string>
+    <string name="no_file">Dosya bulunamadı</string>
+    <string name="no_path">Dosya yolu eksik</string>
+    <string name="no_equate">Eşleştirme yok</string>
+    <string name="no_surveys">Ölçüm yok</string>
+    <string name="no_tdconfig">tdconfig dosyası eksik</string>
+    <string name="no_th_file">Therion dosyası yok</string>
+    <!-- UNUSED string name="file_exists">File exists</string -->
+    <!-- UNUSED string name="file_create_fail">Failed file create</string -->
+    <!-- UNUSED string name="oom">Warning. Out of memory</string -->
+
+    <string name="ask_delete_tdconfig">TdConfig dosyasını sil</string>
+    <string name="ask_remove_equate">%1$s eşleştirmesi kaldırılsın mı?</string>
+    <!-- UNUSED string name="equate_no_station">No station selected</string -->
+    <string name="equate_no_stations">Çok az istasyon</string>
+    <string name="equate_no_nearby">Yakında seçili istasyon yok</string>
+    <string name="equate_exists">İstasyonlar zaten eşleştirilmiş</string>
+    <!-- UNUSED string name="equate_same_station">Cannot equate a station with itself</string -->
+
+    <!-- UNUSED string name="menu_new">NEW</string -->
+    <!-- UNUSED string name="menu_equate">ADD EQUATE</string -->
+    <!-- UNUSED string name="menu_equates">EQUATES</string -->
+    <string name="menu_open">AÇ</string>
+    <string name="menu_save">KAYDET</string>
+
+    <!-- UNUSED string name="overwrite">overwrite</string -->
+
+    <string name="title_export_settings">Ayarları içe/dışa aktar</string>
+    <string name="title_export">Projeyi farklı dışa aktar …</string>
+    <string name="title_equates">Proje Eşleştirmeleri</string>
+    <string name="title_equate_new">Eşleştirme ekle …</string>
+    <string name="button_equate_all">Tümü</string><!-- HB EQ all-->
+    <string name="button_equate_one">Tek</string><!-- HB EQ one-->
+    <string name="button_equate_search">Ara</string><!-- HB EQ all-->
+    <string name="title_equate_with">%1$s ve %2$s eşleştir</string>
+    <!-- UNUSED string name="title_cwd">Current Work Directory</string -->
+    <string name="title_drop">Ölçümler çıkarılsın mı?</string>
+    <string name="title_tdconfig">Proje adını girin</string>
+    <string name="title_surveys">Ölçümler</string>
+
+    <string name="title_tdsurveys">İstasyon ölçümünü seçin</string>
+    <string name="title_symbols">Etkin araçlar</string>
+    <string name="title_symbol_choose">Araç seçimi</string>
+
+    <string name="exported">%1$s dosyası dışa aktarıldı</string>
+    <string name="export_failed">Dışa aktarma başarısız</string>
+
+    <string name="image_diagram">Yön diyagramı</string>
+    <string name="image_photo">Fotoğraf</string>
+
+    <!-- 3D VIEWER strings -->
+    <!-- UNUSED string name="capp_name" translatable="false">Cave3D</string -->
+
+    <!-- UNUSED string name="cbtn_bind">Rebind</string -->
+
+    <string name="cmenu_open">DOSYA AÇ</string>
+    <string name="cmenu_reset">SIFIRLA</string>
+
+    <string name="cmenu_alpha">YÜZEY</string>
+    <!-- UNUSED string name="cmenu_ble">BT surveys</string -->
+    <string name="cmenu_viewpoint">BAKIŞ AÇISI</string>
+    <!-- UNUSED string name="cmenu_files">Surveys</string -->
+    <!-- UNUSED string name="cmenu_frame">Frame</string -->
+    <!-- UNUSED string name="cmenu_color">Color</string -->
+    <string name="cmenu_info">BİLGİ</string>
+    <string name="cmenu_ico">3B GÜL DİYAGRAMI</string>
+    <string name="cmenu_rose">GÜL DİYAGRAMI</string>
+    <string name="cmenu_wall">DUVARLAR</string>
+    <string name="cmenu_search">ARA</string>
+    <!-- UNUSED string name="cmenu_sketch">SKETCHES</string -->
+    <!-- UNUSED string name="cmenu_fractal" translatable="false">FRACTAL DIM.</string -->
+
+    <string name="illegal_value">Geçersiz değer</string>
+
+    <!-- UNUSED string name="info_title">MODEL INFO</string -->
+    <string name="info_surveys">Ölçümler</string>
+    <!-- UNUSED string name="info_axes">Axes: blue North, green East</string -->
+    <string name="info_grid">Izgara hücresi</string>
+    <string name="info_view">Bakış açısı</string>
+    <string name="info_survey">Ölçümler</string>
+    <string name="info_shot">Atışlar</string>
+    <string name="info_station">İstasyonlar</string>
+    <string name="info_length">Ana hat uzunluğu</string>
+    <string name="info_surface">Yüzey uzunluğu</string>
+    <string name="info_depth">Kot farkı</string>
+    <string name="info_volume">Hacim</string>
+    <string name="info_east">Doğu</string>
+    <string name="info_north">Kuzey</string>
+    <string name="info_z">Rakım</string>
+    <string name="info_origin">Başlangıç</string>
+    <string name="info_lonlat">koord.</string>
+    <string name="info_radii">yarıçaplar</string>
+    <string name="info_grid_value">%1$.0f m</string>
+    <string name="info_view_value">A. %1$.0f E. %2$.0f</string>
+    <string name="info_survey_value">%1$d</string>
+    <string name="info_shot_value">Ana hat %1$d, Yan ölçüm %2$d</string>
+    <string name="info_station_value">%1$d</string>
+    <string name="info_length_value">%1$.1f m</string>
+    <string name="info_surface_value">%1$.1f m</string>
+    <string name="info_depth_value">%1$.1f m</string>
+    <!-- TRYME string name="info_volume_value_tryme">P. %1$.0f m&#00b3; C. %2$.0f m&#00b3;</string -->
+    <string name="info_volume_value">%1$.0f m³</string>
+    <string name="info_east_value">B %1$.1f D %2$.1f</string>
+    <string name="info_north_value">G %1$.1f K %2$.1f</string>
+    <string name="info_z_value">%1$.1f  %2$.1f</string>
+    <string name="info_origin_value">x %1$.0f y %2$.0f z %3$.0f</string>
+    <string name="info_origin_none">tanımsız</string>
+    <string name="info_lonlat_geovalue">boylam %1$.7f enlem %2$.7f</string>
+    <string name="info_lonlat_prjvalue">boylam %1$.1f enlem %2$.1f</string>
+    <string name="info_radii_value">DB %1$.1f KG %2$.1f</string>
+
+    <string name="legs_surface">Yüzey</string>
+    <string name="legs_duplicate">Yinelenen</string>
+    <string name="legs_commented">Yorumlu</string>
+    <string name="legs_backshot">Geri atış</string>
+
+    <string name="proj_perspective">Perspektif parametreleri</string>
+    <string name="proj_orthographic">Ortografik parametreler</string>
+    <string name="proj_focal">Odak</string>
+    <string name="proj_side">Yan</string>
+    <!-- UNUSED string name="proj_near">Near</string -->
+    <!-- UNUSED string name="proj_far">Far</string -->
+
+    <!-- UNUSED string name="query" formatted="false">Surveys: %d Shots: %d Stations: %d\nLength: %d Depth: %d</string -->
+    <!-- UNUSED string name="cno_files">No files</string -->
+    <string name="reading_file">%1$s dosyası okunuyor</string>
+    <string name="read_survey">%1$s ölçümü okundu\n</string>
+    <!-- UNUSED string name="clear">Clear</string -->
+    <string name="plan_proj">Plan</string>
+    <string name="profile_proj">Kesit</string>
+    <string name="dist_no_path">%1$s %2$s: M %3$.2f (%4$.2f %5$.2f %6$.2f) %7$.2f %8$.2f</string>
+    <string name="dist_path">%1$s %2$s: M %3$.2f (%4$.2f %5$.2f %6$.2f) %7$.2f %8$.2f Yol %9$.2f</string>
+    <!-- UNUSED string name="measure">measure</string -->
+
+    <!-- UNUSED string name="style_stroke">Stroke</string -->
+    <!-- UNUSED string name="style_stroke_fill">Fill &amp; Stroke</string -->
+    <!-- UNUSED string name="style_fill">Fill</string -->
+    <string name="surface_projection">Yüzeye izdüşüm</string>
+    <string name="surface_texture">Yüzey DTM</string>
+    <string name="surface_gps">GPS izi</string>
+    <string name="surface_east">Doğu</string>
+    <string name="surface_north">Kuzey</string>
+    <string name="dem_load">DEM Yükle</string>
+    <string name="dem_loading">Yüzey yükleniyor … lütfen bekleyin</string>
+    <string name="dem_failed">DEM yükleme başarısız</string>
+    <string name="dem_ok">DEM verisi okundu</string>
+    <string name="dem">DEM</string>
+    <string name="texture_load">DTM Yükle</string>
+    <string name="texture_failed">DTM yükleme başarısız</string>
+    <string name="texture_ok">DTM dosyası okundu</string>
+    <string name="texture">DTM</string>
+    <!-- UNUSED string name="sketch_load">Load</string -->
+    <!-- UNUSED string name="sketch_failed">Failed sketch loading</string -->
+    <!-- UNUSED string name="sketch_ok">Read sketch data</string -->
+
+    <string name="ctitle">%1$s  Eğim: %2$.0f  Azimut: %3$.0f</string>
+    <string name="ctitle_surface_alpha">Yüzey modeli</string>
+    <!-- UNUSED string name="ctitle_sketches">Sketches</string -->
+    <string name="ctitle_sketch_h">[Y]</string>
+    <string name="ctitle_sketch_v">[D]</string>
+    <string name="ctitle_legs">Ana hat görünürlüğü</string>
+    <!-- UNUSED string name="ctitle_manual_leg">New leg</string -->
+    <!-- UNUSED string name="ctitle_bluetooth" copyable="all">Bluetooth</string -->
+
+    <!-- UNUSED string name="cbtn_laser">Laser</string -->
+    <!-- UNUSED string name="cbtn_scan">Scan</string -->
+    <!-- UNUSED string name="cbtn_shot">Shot</string -->
+    <!-- UNUSED string name="cbtn_start">Start</string -->
+    <!-- UNUSED string name="cbtn_stop">Stop</string -->
+
+    <string name="survey_list">ÖLÇÜMLER</string>
+    <string name="survey_legs"> Ana hatlar: </string>
+    <string name="survey_legs_length"> Ana hat uzunluğu: </string>
+    <string name="survey_splays"> Yan ölçümler: </string>
+    <string name="survey_splays_length"> Yan ölçüm uzunluğu: </string>
+    <string name="cave_east"> D: %1$.2f</string>
+    <string name="cave_north"> K: %1$.2f</string>
+    <string name="cave_vert"> Z: %1$.2f</string>
+    <string name="cave_distance"> 3B mesafe: %1$.2f</string>
+    <string name="horz_distance"> 2B yatay mesafe: %1$.2f</string>
+    <string name="cave_length"> Mağara uzunluğu: %1$.1f D+ %2$.1f D- %3$.1f</string>
+    <string name="cave_angle"> Azimut: %1$.1f  Eğim: %2$.1f</string>
+
+  <string name="east">D</string>
+  <string name="north">K</string>
+  <string name="west">B</string>
+  <string name="south">G</string>
+
+    <!-- UNUSED string name="SURVEYS">S U R V E Y S</string -->
+    <string name="INFO">B İ L G İ</string>
+    <string name="STATIONS">İ S T A S Y O N</string>
+    <string name="STATIONS_DISTANCE">İSTASYONLAR ARASI MESAFE</string>
+    <!-- UNUSED string name="DISTANCE">DISTANCE</string -->
+    <!-- UNUSED string name="CENTER">CENTER</string -->
+    <string name="select_survey_file">Bir ölçüm dosyası seçin</string>
+    <string name="select_export_file">Dışa aktarma dosyası seçin</string>
+    <string name="select_dem_file">Bir DEM dosyası seçin</string>
+    <string name="select_texture_file">Bir DTM dosyası seçin</string>
+    <!-- UNUSED string name="select_sketch_file">Select a sketch file</string -->
+
+    <string name="view_title">BAKIŞ AÇILARI</string>
+    <string name="view_top">Üst</string>
+    <string name="view_east">Doğu</string>
+    <string name="view_north">Kuzey</string>
+    <string name="view_west">Batı</string>
+    <string name="view_south">Güney</string>
+    <!-- UNUSED string name="view_point">Viewpoint</string -->
+    <string name="view_zoom">Yakınlaştırma 1</string>
+
+    <string name="walls_title">DUVARLAR</string>
+    <string name="walls_convexhull">Dışbükey Zarf</string>
+    <string name="walls_hull">Zarf</string>
+    <string name="walls_bubble">Kabarcık</string>
+    <string name="walls_tube">Tüp</string>
+    <!-- UNUSED string name="walls_delaunay" translatable="false">Delaunay</string -->
+
+    <!-- UNUSED string name="powercrust_few_splays">Powercrust: too few splays</string -->
+    <!-- UNUSED string name="powercrust_failed">Powercrust failed</string -->
+    <!-- UNUSED string name="powercrust_successful">Powercrust successful: %1$d / %2$d</string -->
+    <string name="powercrust_dxf_not_supported">powercrust dxf dışa aktarımı desteklenmiyor</string>
+
+    <string name="ok_export">Tamam. %1$s dışa aktarıldı</string>
+
+    <!-- UNUSED string name="no_planview">No plan view</string -->
+    <!-- UNUSED string name="no_surface">No surface DEM</string -->
+    <string name="no_model">3B model yok</string>
+    <!-- UNUSED string name="no_topodroid_model">Not a TopoDroid model</string -->
+
+    <!-- UNUSED string name="error_file_not_found">Error: file %1$s not found</string -->
+    <!-- UNUSED string name="error_file_not_readable">Error: file %1$s not readable</string -->
+    <string name="error_file_read">Hata: %1$s dosyası okunamadı</string>
+    <string name="error_survey_read">Hata: %1$s ölçümü okunamadı</string>
+    <!-- UNUSED string name="error_io_exception">Error: IO exception %1$s</string -->
+    <string name="error_parser_error">Hata: %1$s ayrıştırılamadı</string>
+    <string name="error_export_failed">Hata: %1$s dışa aktarılamadı</string>
+    <string name="unsupported_format">Desteklenmeyen dosya biçimi</string>
+    <string name="unsupported_extension">Desteklenmeyen dosya uzantısı %1$s</string>
+
+    <!-- UNUSED string name="export_gltf_ok">Exported glTF file</string -->
+    <!-- UNUSED string name="export_gltf_fail">Failed glTf export</string -->
+
+    <!-- UNUSED string name="warning_not_overwrite">Warning: not overwriting existing file %1$s</string -->
+    <!-- UNUSED string name="warning_not_txt">Warning: not txt file %1$s</string -->
+    <!-- UNUSED string name="warning_not_kml">Warning: not kml file %1$s</string -->
+    <!-- UNUSED string name="warning_not_las">Warning: not las file %1$s</string -->
+    <!-- UNUSED string name="warning_not_cgal">Warning: not CGAL text file %1$s</string -->
+    <!-- UNUSED string name="warning_not_stl">Warning: not stl file %1$s</string -->
+    <!-- UNUSED string name="warning_no_cwd">Warning: no base path</string -->
+    <!-- UNUSED string name="warning_no_file">Warning: no 3d file found</string -->
+    <!-- UNUSED string name="warning_empty_cwd">Warning: empty base path</string -->
+    <!-- UNUSED string name="warning_no_parent">Warning: cannot go to parent folder</string -->
+    <string name="warning_nogrant_camera">Kamera izni verilmedi</string>
+    <string name="warning_no_csv_type">CSV türü belirtilmedi</string>
+    <string name="warning_cavway_info">Cavway bilgisi alınamadı</string>
+    <string name="no_permissions">Uygulama gerekli izinler olmadan çalışamaz</string>
+    <string name="cavway_sync_failed">Cavway saati eşitlenemedi</string>
+    <string name="cavway_synchronized">Cavway saati eşitlendi</string>
+    <string name="cavway_sync_ok">Cavway saati eşitlendi</string>
+    <string name="cavway_sync_offset">Cavway saat farkı: %1$d [dk]</string>
+
+    <string name="done_convexhull">Dışbükey zarf duvarları tamamlandı</string>
+    <string name="fail_convexhull">Dışbükey zarf duvarları başarısız</string>
+    <string name="done_powercrust">Powercrust duvarları tamamlandı</string>
+    <string name="fail_powercrust">Powercrust duvarları başarısız</string>
+    <string name="done_hull">Basit zarf duvarları tamamlandı</string>
+    <string name="fail_hull">Basit zarf duvarları başarısız</string>
+    <string name="done_tube">Basit tüp duvarları tamamlandı</string>
+    <string name="fail_tube">Basit tüp duvarları başarısız</string>
+    <string name="done_bubble">Kabarcık duvarları tamamlandı</string>
+    <string name="fail_bubble">Kabarcık duvarları başarısız</string>
+
+    <string name="no_database">Veritabanı yok\n</string>
+    <string name="cno_survey">%1$s ölçümü yok\n</string>
+    <!-- UNUSED string name="cno_file">No file %1$s\n</string -->
+    <string name="empty_survey">%1$s ölçümü boş\n</string>
+
+    <string name="viewing_at">Bakış açısı eğim %1$.0f azimut %2$.0f</string>
+
+    <string name="cpref_dem3d">DEM</string>
+    <string name="cpref_walls3d">DUVAR MODELİ</string>
+    <!-- UNUSED string name="cpref_base_path_title">App base path</string -->
+    <!-- UNUSED string name="cpref_base_path_summary">Directory containing the survey files</string -->
+    <!-- UNUSED string name="cpref_text_size_title">Label size</string -->
+    <!-- UNUSED string name="cpref_text_size_summary">Station label size [10 pt]</string -->
+    <!-- UNUSED string name="cpref_size_buttons_title">Buttons size</string -->
+    <!-- UNUSED string name="cpref_size_buttons_summary">Buttons size</string -->
+    <string name="cpref_selection_radius_title">Seçim yarıçapı</string>
+    <string name="cpref_selection_radius_summary">Seçim yarıçapı [20 pxl]</string>
+    <!-- UNUSED string name="cpref_station_toast_title">Station dialog</string -->
+    <!-- UNUSED string name="cpref_station_toast_summary">Station data dialog instead of box [n]</string -->
+    <string name="cpref_station_points_title">İstasyon noktaları</string>
+    <string name="cpref_station_points_summary">İstasyonları her zaman göster [h]</string>
+    <string name="cpref_station_point_size_title">İstasyon nokta boyutu</string>
+    <string name="cpref_station_point_size_summary">İstasyon noktalarının boyutu [8 pxl]</string>
+    <string name="cpref_station_text_size_title">İstasyon metin boyutu</string>
+    <string name="cpref_station_text_size_summary">İstasyon metni boyutu [20 pt]</string>
+    <string name="cpref_measure_dialog_title">Mesafe mesajı</string>
+    <string name="cpref_measure_dialog_summary">Pencere yerine mesafe mesajı göster [h]</string>
+    <string name="cpref_grid_above_title">Üst ızgara</string>
+    <string name="cpref_grid_above_summary">Izgarayı alt yerine üstte göster [h]</string>
+    <string name="cpref_grid_extent_title">Izgara kapsamı</string>
+    <string name="cpref_grid_extent_summary">Ölçüm plan görünümü çevresindeki ızgara kapsamı</string>
+    <string name="cpref_names_visibility_title">Görünür adlar</string>
+    <string name="cpref_names_visibility_summary">İstasyon adları her zaman görünür</string>
+    <string name="cpref_neg_clino_title">Ufuk altı görünümler</string>
+    <string name="cpref_neg_clino_summary">Ufuk altı bakış açılarına izin ver [h]</string>
+    <string name="cpref_dem_buffer_title">DEM tamponu</string>
+    <string name="cpref_dem_buffer_summary">Ölçüm çevresindeki DEM uzantısı [200]</string>
+    <string name="cpref_dem_maxsize_title">DEM maks. boyut</string>
+    <string name="cpref_dem_maxsize_summary">Maksimum hücre sayısı [400]</string>
+    <string name="cpref_dem_reduce_title">DEM küçültme</string>
+    <string name="cpref_dem_reduce_summary">DEM küçültme modu [küçült]</string>
+    <string name="cpref_texture_root_title">Doku kök dizini</string>
+    <string name="cpref_texture_root_summary">Doku kök dizin yolu [/sdcard/]</string>
+    <string name="cpref_all_splay_title">Tüm yan ölçümler</string>
+    <string name="cpref_all_splay_summary">Duvarlar için tüm yan ölçümleri kullan [e]</string>
+    <string name="cpref_splay_use_title">Yan ölçüm kullanımı</string>
+    <string name="cpref_splay_use_summary">Yan ölçüm kullanımı: yok, normal, enine kesitler [normal]</string>
+    <string name="cpref_splay_proj_title">İzdüşümlü yan ölçümler</string>
+    <string name="cpref_splay_proj_summary">Normal düzleme izdüşürülmüş yan ölçümleri kullan [h]</string>
+    <string name="cpref_splay_thr_title">Yan ölçüm eşiği</string>
+    <string name="cpref_splay_thr_summary">Atış dışında tutulacak yan ölçümler [0.5]</string>
+
+    <string name="cpref_split_triangles_title">Üçgenleri böl</string>
+    <string name="cpref_split_triangles_summary">Kesişen duvar üçgenlerini böl [e]</string>
+    <string name="cpref_split_random_title">Noktaları rastgeleleştir</string>
+    <string name="cpref_split_random_summary">Yan ölçümlere eklenen küçük rastgele vektör [0.1]</string>
+    <string name="cpref_split_stretch_title">Duvarları uzat</string>
+    <string name="cpref_split_stretch_summary">Duvar noktalarının ana hat boyunca uzatılması [0.1]</string>
+
+    <string name="cpref_powercrust_delta_title">Powercrust Deltası</string>
+    <string name="cpref_powercrust_delta_summary">Yakınındakilerden çok farklı yan ölçümleri hariç tut [0.1]</string>
+
+    <!-- UNUSED string name="cpref_convex_hull_title">Convex hull</string -->
+    <!-- UNUSED string name="cpref_convex_hull_summary">Convex hull walls</string -->
+    <!-- UNUSED string name="cpref_delaunay_title" translatable="false">Delaunay</string -->
+    <!-- UNUSED string name="cpref_delaunay_summary">Delaunay walls</string -->
+    <!-- UNUSED string name="cpref_hull_title">Hull</string -->
+    <!-- UNUSED string name="cpref_hull_summary">Hull walls</string -->
+
+    <!-- UNUSED string name="TopoGLPerms">Permissions</string -->
+    <!-- UNUSED string name="cperms_mandatory">Cave3D cannot run without:</string -->
+    <!-- UNUSED string name="cperms_optional">Cave3D not fully-functional without:</string -->
+    <!-- UNUSED string name="cwelcome_title">Cave3D %1$s</string -->
+
+    <string name="help_open_3d">3B dosya aç</string>
+    <string name="help_export_3d">3B dosya dışa aktar</string>
+    <string name="help_info_3d">3B bilgi</string>
+    <string name="help_ico_3d">3B ana hat dağılımı</string>
+    <string name="help_rose_3d">Gül diyagramı</string>
+    <string name="help_reset_3d">3B görünümü sıfırla</string>
+    <string name="help_viewpoint_3d">3B bakış açısı</string>
+    <string name="help_alpha_3d">D.E.M.</string>
+    <string name="help_wall_3d">3B model</string>
+    <!-- UNUSED string name="help_temperature">Temperature</string -->
+    <!-- UNUSED string name="help_sketch_3d" copyable="all">3D sketch lifting</string -->
+    <!-- UNUSED string name="help_fractal" translatable="false">Fractal analysis</string -->
+
+    <string name="help_light_3d">Kaydırma ve ışık</string>
+    <string name="help_projection_3d">3B izdüşüm</string>
+    <!-- UNUSED string name="help_stations_3d" copyable="fr">Stations</string -->
+    <!-- UNUSED string name="help_splays_3d" copyable="all">Splays</string -->
+    <string name="help_walls_3d">Duvarlar</string>
+    <!-- UNUSED string name="help_surface_3d" copyable="fr">Terrain</string -->
+    <string name="help_color_3d">Renkler</string>
+    <!-- UNUSED string name="help_frame_3d">Frame</string -->
+    <string name="help_legs">Ana hat görünümü</string>
+
+   
+</resources>

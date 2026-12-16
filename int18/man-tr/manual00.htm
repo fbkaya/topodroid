@@ -1,0 +1,197 @@
+<html><body>
+<h2>TopoDroid KULLANIM KILAVUZU</h2>
+<!-- NOW -->
+<i>marco.corvi@gmail.com</i><br>
+<i>Türkçe çeviri: Furkan Berk Kaya (kaya.furkanberk@gmail.com)</i><br><p>
+
+<img src="icon4.png"><br>
+TopoDroid, mağara ölçümü için geliştirilmiş bir Android uygulamasıdır. TopoDroid ham verileri alır, düzenlemenize yardımcı olur ve ölçümün çizgi haritasını anında oluşturur. Ölçüm yaparken çizgi haritasının etrafına krokiler çizebilirsiniz; böylece krokinize hata girme olasılığını azaltır ve hâlâ mağaradayken verilerdeki hataları tespit etmenize yardımcı olur. TopoDroid, mağaradaki çalışmanızdan en iyi verimi almanızı sağlayacak birçok işleve sahiptir. Bu sayede ölçüm gezisini bitirdiğinizde çalışan bir harita neredeyse hazır olur.
+<br><p>
+
+TopoDroid, mağarada ölçüm yaparken harcadığınız zamanı daha verimli hâle getirir.
+TopoDroid'in amacı, mağaranın nihai haritasını üretmek değil, haritacının verileri daha yüksek doğrulukla toplamasına yardımcı olmak ve ölçüm
+işini daha keyifli hâle getirmektir. Nihai harita için halihazırda iyi PC programları mevcuttur.<br><p>
+
+TopoDroid'in beş farklı "kullanım profili" vardır. En düşük seviyeler bile
+verileri indirmek, istasyon adlarını yönetmek ve basit krokiler çizmek için yeterli işlevlere sahiptir.
+Daha yüksek seviyeler, verileri ve krokileri PC'de daha kolay çalışılacak şekilde hazırlamak için kullanılabilir.<br><p>
+
+TopoDroid, birden fazla farklı ölçümü içeren karmaşık mağara ölçüm projelerini yönetmek için değil, her seferinde tek bir ölçümü işlemek üzere tasarlanmıştır.
+Bununla birlikte, ölçümleri bir mağara/karst projesinde birleştirmek için kullanılabilen bir <i>Mağara Proje Yöneticisi</i>
+ve ölçümlerin ve mağara projelerinin 3B görünümünü inceleyebileceğiniz bir <i>3B Görüntüleyici</i> içerir.<br><p>
+
+TopoDroid <a href="page_distox.htm"><i>DistoX</i></a> (v. 1, 2 ve BLE), 
+<a href="page_sap.htm"><i>SAP</i></a> 5 ve 6, 
+<a href="page_bric.htm"><i>BRIC</i></a> 4 ve 5, 
+<a href="page_cavway.htm"><i>Cavway</i></a> X1, 
+<a href="page_discox.htm"><i>DiscoX</i></a> ve 
+<a href="page_jedeye.htm"><i>JedEye</i></a> ile çalışır.
+Ölçüm verileri elle de girilebilir.<br>
+Android cihazların (ve aktif kalemlerin) çok yakın olmaları durumunda elektronik bir cihazla alınan ölçümleri etkileyebileceğini unutmayın.<br><p>
+
+<i>
+Android robotu, Google tarafından oluşturulan ve paylaşılan çalışmadan çoğaltılmış veya değiştirilmiş olup
+Creative Commons 3.0 Attribution Lisansı'nda açıklanan koşullara göre kullanılmaktadır.
+</i><br><p>
+
+<b><a href="page_quick.htm">TopoDroid hızlı kılavuzu</a></b><br><p>
+
+<img src="map_sample.png" alt="ICON" /><br><p>
+
+<b>SORUMLULUK REDDİ</b><br>
+<i>TopoDroid açık kaynaklı, ücretsiz ve reklamsız bir uygulamadır. Herhangi bir garanti vermez: uygulamayı kullanarak,
+yazarların uğrayabileceğiniz herhangi bir veri kaybından veya özellikle TopoDroid ile kullanılan herhangi bir
+ölçüm cihazında oluşabilecek hasarlardan sorumlu olmadığını kabul edersiniz.
+Yazarlar hatasız bir uygulama sunmak için ellerinden geleni yapsalar da bu garanti edilmez.</i>
+<hr><br><p>
+
+<h4>TopoDroid özel klasörü</h4>
+TopoDroid özel klasörü "Android/data/com.topodroid.TDX/files",
+çizim araçlarının "point", "line" ve "area" klasörlerini, kalibrasyon verilerini içeren
+"device10.sqlite" cihaz veritabanını, dışa aktarılan kalibrasyon dosyalarını ("ccsv" klasörü),
+DistoX2 ve DistoXBLE aygıt yazılımı (firmware) dosyalarını ("bin" klasörü)
+ve DistoX/Cavway bellek dökümlerini ("dump" klasörü) içerir.
+Özel klasör ayrıca kılavuz sayfalarının çevirisi için bir alt klasör barındırır.
+<br><p>
+
+Uygulama verilerini saklama kutusunu işaretlemediğiniz sürece, uygulama kaldırıldığında bu klasör ve içeriği silinir.
+<br><p>
+
+<h4>TopoDroid ölçüm klasörleri</h4>
+TopoDroid temel dizini, <i>birincil harici depolama alanında</i> bulunan "Documents/TDX" klasörüdür.
+"TopoDroid" proje klasörünü içerir. Proje klasöründe
+"distox14.sqlite" veritabanı, "zip" klasörü, geçici dosyalar için "tmp" klasörü bulunur
+ve oluşturulan her ölçüm için bir klasör eklenir.
+<br><p>
+
+Uygulama kaldırıldığında bu klasör ve alt klasörleri silinmez.
+<br><p>
+
+<img src="folders.png" alt="FOLDERS" /><br><p>
+
+<h4>Ölçüm verileri</h4>
+Ölçüm verileri ve krokiler, TDX içindeki "TopoDroid" alt klasörüne kaydedilir.<br>
+Her ölçümün "TopoDroid" altında kendi alt klasörü vardır.<br>
+"TopoDroid" klasörü "distox14.sqlite" veritabanını, ölçüm klasörlerini
+ve mağara projelerinin klasörü olan "thconfig" klasörünü içerir.<br><p>
+
+<h4>Donanım özellikleri</h4>
+TopoDroid şu donanım özelliklerini kullanır: "bluetooth", "camera", "microphone", "GNSS", "multitouch".
+Android cihazınızda bulunmayan bir özelliği gerektiren TopoDroid işlevleri otomatik olarak kapatılır.
+<br>
+Yapay zekâ yardım asistanı için internet bağlantısı gereklidir.<br>
+Ayrıca kullanım kılavuzu çevirilerini yüklemek ve yeni bir sürümün olup olmadığını kontrol etmek için de kullanılır.<br><p>
+
+<a href="page_perms.htm">Android izinleri</a>
+<br><p>
+
+<h4>Erişim izinlerini verme</h4>
+Android-11 ve sonraki sürümlerde TopoDroid, <i>birincil harici depolama alanına</i> erişmek için yeterli izne sahip olmadığından
+temel "TDX" klasörünü veya içindeki bazı alt klasörleri ya da dosyaları oluşturamayabilir.<br>
+Bu durumda "adb" (Android Debug Bridge) kullanarak izin verebilirsiniz.<br>
+<ol>
+<li>PC'nize "adb" indirin</li>
+<li>Android cihazda:
+<ul>
+<li>"Geliştirici seçenekleri"ni etkinleştirin (ayarlarda "Telefon hakkında" bölümüne gidin, "Derleme numarası"na yedi kez dokunun)</li>
+<li>"Geliştirici seçenekleri" içinde "USB hata ayıklama"yı etkinleştirin</li>
+</ul></li>
+<li>PC'de "adb start-server" komutunu girin</li>
+<li>Android cihazı bir USB kablosuyla PC'ye bağlayın:
+<ul>
+<li>Android cihazda sorulursa PC'den gelen adb bağlantısına izin verin</li>
+</ul></li>
+<li>PC'de şu üç komutu girin:
+<ul>
+<li>adb shell appops set com.topodroid.TDX READ_EXTERNAL_STORAGE allow</li>
+<li>adb shell appops set com.topodroid.TDX WRITE_EXTERNAL_STORAGE allow</li>
+<li>adb shell appops set com.topodroid.TDX MANAGE_EXTERNAL_STORAGE allow</li>
+</ul></li>
+</ol>
+<br><p>
+
+<h4>Yerel kütüphaneler</h4>
+TopoDroid, yalnızca seçili mimariler (arm64_v8a, armeabi-v7a ve x86_64) için yerel olarak derlenmiş birkaç kütüphane içerir.
+Bu kütüphaneler şunlardır: <i>station-naming</i>, <i>powercrust</i> ve <i>libtiff</i> için bir <i>tiff</i> sarmalayıcısı.
+Sonuncusu statik olarak bağlanmış <i>libjpeg</i> ve <i>libpng</i> kütüphanelerini içerir.<br><p>
+
+
+<h4>Hatalar ve çökmeler</h4>
+Sınırlı kaynaklar nedeniyle uygulama tamamen test edilememektedir. Uygulamayı güncellemeden önce apk dosyasının ve ölçüm veritabanının yedeğini alın.<br><p>
+
+<ul style="margin-top=0">
+<li>Bir seçim yaptıktan sonra meydana gelen çökmeler eksik çevirilerden kaynaklanabilir.
+Uygulamayı İngilizce dilinde çalıştırın; çökme ortadan kalkarsa çeviri sorumlusu ile iletişime geçin.</li>
+<li>Bir hata bulursanız veya uygulama beklediğiniz gibi davranmazsa bana e-posta gönderin.
+<b>Uygulama sürümünü ve Android sürümünü ekleyin</b>.</li>
+<li>Genel sorular ve özellik istekleri için TopoDroid e-posta listesine yazın: <i>&lt;topodroid@googlegroups.com&gt;</i>.</li>
+</ul><br><p>
+
+<hr>
+<h4>Uygulama çevirileri:</h4>
+<ul>
+<li>Bulgarca: A. Hazday</li> <!-- li>V. Georgiev</li -->
+<li>Çince: S. Tian</li> <!-- H.J. Luo -->
+<li>Çekçe: R. Sevcik</li>
+<li>Fransızca: D. Ros</li> <!-- li>G. Chardin</li -->
+<li>Almanca: M. Keller</li>
+<li>Macarca: B. Holl</li>
+<li>İtalyanca: F. Toso</li>
+<li>Rusça: A. Kozhenkov</li>
+<!-- li>Portuguese: R. Severo</li -->
+<!-- li>Spanish: M. Guerrero</li -->
+<!-- li>K. Borgiel (Polish)</li -->
+<!-- li>S. Farid (Persian)</li -->
+<!-- li>A. Pologea (Romanian)</li -->
+<!-- li>J. Hetesi (Slovak)</li -->
+<!-- li>V. Kozly (Ukrainian)</li -->
+</ul>
+<br><p>
+
+Web sitesi: https://sites.google.com/site/speleoapps/<br>
+Kaynak kodlar: https://github.com/marcocorvi/topodroid<br><p>
+
+<h4>Kullanım kılavuzu çevirileri</h4>
+<ul>
+<li>A. Kozhenkov - Rusça: https://github.com/akozhenkov/TD_manual_RU</li>
+<li>F. Toso - İtalyanca: https://github.com/fato63/TopoItMan</li>
+<li>D. Ros - Fransızca: http://souterweb.free.fr/</li>
+<li>B. Holl - Macarca: https://github.com/BalazsHoll/TopoDroid_manual_hu</li>
+<li>R. Severo - Portekizce: https://github.com/rsevero/Topodroid_Manual_PT</li>
+<li>M. Guerrero - İspanyolca: https://github.com/xguerrero/Topodroid_manual_es</li>
+<li>S. Tian - Çince: https://github.com/tswcmpass/topodroid_man_cn</li>
+</ul>
+<p>
+
+Kullanım kılavuzu çevirileri güncel tutulmuyorsa oldukça eski olabilir.<br>
+<u>Ana pencere</u>deki ilgili ayardan çeviri dili seçilerek yüklenirler.
+(internet bağlantısı gereklidir).<br><p>
+
+Bir kılavuz çevirisi yüklediyseniz ve bir güncelleme varsa, uygulamayı güncellediğinizde çeviri güncellemesini yüklemeniz istenir.
+<br><p>
+
+Yükleme başarısız olursa mesajda sayısal bir hata kodu yer alır:
+<ul>
+<li>1: klasör oluşturulamadı</li>
+<li>2: kılavuz zip dosyası alınamadı (hatalı URL)</li>
+<li>3: zip dosyası açılamadı</li>
+<li>diğer: HTTP hatası</li>
+</ul><br><p>
+
+<h4>TopoDroid web siteleri</h4>
+<b>Web sitesi</b>: <a
+href="https://sites.google.com/site/speleoapps">https://sites.google.com/site/speleoapps</a>
+<br><p>
+
+<b>İndirme</b>: <a
+href="https://marcocorvi.altervista.org/caving/speleoapps/speleoapks/TopoDroidApks.html">https://marcocorvi.altervista.org/caving/speleoapps/speleoapks/TopoDroidApks.html</a>
+<br><p>
+
+<b>Kaynak kodu</b>: <a
+href="https://github.com/marcocorvi/topodroid">https://github.com/marcocorvi/topodroid</a>
+<br><p>
+
+
+<a href="manual01.htm">Giriş &gt;</a>
+
+</body></html>

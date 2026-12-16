@@ -1,0 +1,44 @@
+<html>
+<body>
+
+<h4>COĞRAFİ NOKTA DÜZENLEME</h4>
+
+Bu iletişim kutusu, <a href="page_fixed_list.htm">Coğrafi noktalar listesi</a> penceresinde bir nokta kaydına dokunularak açılır.<br><p>
+
+İletişim kutusu şunları gösterir:
+<ul>
+<li>boylam, enlem ve geoit yüksekliği</li>
+<li>nokta <b>adı</b> ve <b>açıklaması</b></li>
+<li>noktadaki manyetik <b>sapma</b> (geçerli tarihte)</li>
+</ul><br><p>
+
+Düğmeler
+<ul>
+<li><b>Görüntüle</b>: noktayı bir Konum uygulamasında açar (yüklü bir uygulama varsa)</li>
+<li><b>Temizle</b>: dönüştürülmüş koordinatları temizler. Bu işlem anında gerçekleşir.</li>
+<li><b>Dönüştür</b>: coğrafi nokta koordinatlarını başka bir referans sistemine dönüştürür (Proj4 uygulamasını kullanarak)</li>
+<li><b>Sil</b>: coğrafi nokta kaydını siler</li>
+</ul>
+
+Coğrafi noktanın koordinatları elle girilmişse düzenlenebilir.
+GNSS ile alınan veya bir GNSS uygulamasından içe aktarılan koordinatlar değiştirilemez.
+Uygun ayar etkinleştirilmişse, geoit yüksekliği giriş yönteminden bağımsız olarak düzenlenebilir.<br><p>
+
+Boylam veya enlem üzerine uzun dokunmak, gösterimi DMS (derece-dakika-saniye) ile ondalık derece arasında değiştirir.<br><p>
+
+Geoit yüksekliği, EGM2008 geoit modeli kullanılarak elipsoit yüksekliğinden hesaplanır.<br><p>
+
+<b>Dönüştür</b> düğmesi, Proj4 uygulamasını kullanarak coğrafi nokta koordinatlarını başka bir Koordinat Referans Sisteminde hesaplar.
+Dönüşümde geoit yüksekliği kullanılır.
+Dönüştürülmüş koordinatlar (Doğu, Kuzey ve yükseklik) ile tahmini meridyen yakınsaması [derece]
+görüntülenir ve coğrafi nokta ile birlikte veritabanında saklanır.<br><p>
+
+Manyetik sapma, en güncel Dünya Manyetik Modeli (WMM) kullanılarak hesaplanır.
+WMM modelinin sapma belirsizliği ılıman bölgelerde 0.4 dereceye kadar çıkabilir.<br>
+Manyetik sapmayı ölçüme kaydetmek için <b>kaydet</b> kutusunu işaretleyin.<br><p>
+
+<b>Kaydet</b> düğmesi değişiklikleri veritabanına işler.<br><p>
+
+
+</body>
+</html>

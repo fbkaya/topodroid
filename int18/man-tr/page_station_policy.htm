@@ -1,0 +1,87 @@
+<html><body>
+
+<h1>İSTASYON ADLANDIRMA POLİTİKALARI</h1>
+
+Veri indirdiğinizde TopoDroid bunlara otomatik olarak istasyon adları atayabilir. Tekrarlanan bir ölçüm ana hat atışı olarak kabul edilir, diğerleri yan ölçüm (splay) atışlarıdır. Ölçüm alırken belirli bir düzene bağlı kalırsanız TopoDroid'in otomatik istasyon adlandırması oldukça kullanışlı olabilir. TopoDroid, atışlara otomatik olarak istasyon atamak için bir dizi düzeni destekler. Ayarlar üzerinden alışkanlıklarınıza uygun olanı seçebilirsiniz.
+<ol>
+<li><b>yan ölçümler+ileri atış</b> (splays+foreshot). KAYNAK (FROM) istasyonunda: önce yan ölçümleri, ardından ileri ana hat atışlarını alırsınız. Varsayılan düzen budur.</li>
+<li><b>yan ölçümler+geri atış</b> (splays+backshot). HEDEF (TO) istasyonunda: önce yan ölçümleri, ardından geri ana hat atışlarını alırsınız</li>
+<li><b>geri okuma</b> (backsight). Yan ölçümler ve ileri atış alınmadan önce bir geri okuma kontrol ana hattı alınır.</li>
+<li><b>tripod</b> [A]</li>
+<li><b>manyetik anomali</b> düzeltmesi [E]</li>
+<li><b>ileri atış+yan ölçümler</b> (foreshot+splays). KAYNAK (FROM) istasyonunda: önce ileri ana hat atışlarını, ardından yan ölçümleri alırsınız</li>
+<li><b>geri atış+yan ölçümler</b> (backshot+splays). HEDEF (TO) istasyonunda: önce geri ana hat atışlarını, ardından yan ölçümleri alırsınız</li>
+<li><b>TopoRobot</b> [T]</li>
+</ol><br><p>
+
+Düzen örnekleri (aynı istasyonda alınan atışlar parantez içinde gruplanmıştır):
+<ol>
+<li> ... (1-. 1-. 1-. 1-2) (2-. 2-. 2-3) ... </li>
+<li> ... (2-. 2-. 2-. 2-1) (3-. 3-. 3-2) ... </li>
+<li> ... (2-1 2-. 2-. 2-3) (3-2 3-. 3-. 3-4) ... </li>
+<li> ... (2-1 2-. 2-. 2-3) (4-3 4-. 4-. 4-5) ... </li>
+<li> ... (2-1 2-. 2-. 2-3) (3-2 3-. 3-. 3-4) ... ("3" ile aynı)</li>
+<li> ... (1-2 1-. 1-. 1-.) (2-3 2-. 2-.) ... </li>
+<li> ... (2-1 2-. 2-. 2-.) (3-2 3-. 3-.) ... </li>
+<li> ... (1-. 1-. 1-. 1-2) (2-. 2-. 2-3) ... ("1" ile aynı)</li>
+</ol><br>
+
+Birinci (ileri atış) ve ikinci (geri atış) politikalar için a-b-c-d sırası.<br>
+<img src="survey_policy.png">
+<br><p>
+
+<p>
+    Otomatik istasyon ataması her yapıldığında son ana hattan (<i>geri okuma</i> ve <i>tripod</i> politikaları için sondan bir önceki ana hattan) başlar.
+    Ölçümde henüz ana hat yoksa ilk atıştan başlar.
+    Bu nedenle son ana hattan önceki atışlar değiştirilmez; son ana hattı izleyen tüm atışlara istasyon atanır.
+    İstasyon atama politikası değiştirildiğinde bu durum son ana hattın hemen ardından gelen yan ölçümlerin istasyonunu etkileyebilir.
+</p>
+
+<h2>Etkin istasyon</h2>
+
+<p>
+    Etkin istasyon hem <u>Ölçümler</u> penceresinde (seçilen istasyonun adına uzun dokunarak) hem de <u>Çizim</u> ekranında (<a href="page_sketch_station.htm">İstasyon</a> iletişim kutusundaki <i>Uygula</i> düğmesine tıklayarak) elle seçilebilir.
+    Elle seçilen etkin istasyon her iki ekranda da yeşil renkle gösterilir.<br>
+Etkin istasyon ayarlanmamışsa son istasyon kullanılır.
+</p>
+
+<h2><i>Geri okuma (Backsight)</i> politikası</h2>
+
+Her istasyonda önce bir önceki istasyona geri atış, ardından yan ölçüm atışları ve son olarak bir sonraki istasyona ileri atış alırsınız.<br>
+Geri okuma atışları kontrol edilir: bir atış önceki ana hattın tersine yakın değilse geri okuma atışı olarak kabul edilmez.<br>
+Geri okuma atışları "yinelenen" (duplicate) olarak işaretlenir.<br><p>
+
+<h2><i>Tripod</i> politikası</h2>
+
+"1" numaralı istasyonda yan ölçümleri ve ardından "2" numaralı istasyona atışları alırsınız. Sonra "3" numaralı istasyona geçer, "2" numaralı istasyona atışları, ardından yan ölçümleri ve ardından "4" numaralı istasyona atışları alırsınız. "5" numaralı istasyona geçersiniz ve bu şekilde devam eder.<br><p>
+
+<h2><i>Manyetik anomali düzeltmesi</i> politikası [Test düzeyi]</h2>
+
+Manyetik anomali düzeltmesi, her istasyonda o istasyona ulaşan ana hattın azimutu ile geri okuma ana hattının azimutunu karşılaştırarak "yerel" manyetik sapmayı tahmin ederek yapılır. İstasyondaki tüm atışların azimutu daha sonra bu "yerel" manyetik sapma ile düzeltilir. İlk istasyondaki sapma belirlenemediği için genel bir sapma kalır. Ayrıca ölçüm azimut açıları bir poligon geçkisindeki gibi göreceli hale gelir; bu nedenle açı hataları birbirini dengelemek yerine toplanır.<br>
+Manyetik anomali düzeltmesi geri okuma atışlarının alınmasını gerektirir. Ancak manyetik anomali düzeltmesinde bir atışın geri okuma olup olmadığının kontrolünde azimut dikkate alınmaz. Manyetik anomali düzeltmesi veri indirgeme sırasında (çizimler için) gerçekleştirilir.<br><p>
+
+<h2><i>TopoRobot</i> politikası</h2>
+
+"TopoRobot" politikası birinci politika ile aynıdır, ancak istasyon adları TopoRobot düzenini izler.<br><p>
+
+<h2>İstasyon adlandırma politikası ve kullanım profilleri</h2>
+
+Bazı istasyon adlandırma politikaları yalnızca yüksek kullanım profillerinde etkinleştirilir:
+<ul>
+<li>"Tripod", "gelişmiş" düzey gerektirir</li>
+<li>"Manyetik anomali", "uzman" düzey gerektirir</li>
+<li>"TopoRobot", "test" düzeyi gerektirir</li>
+</ul>
+Bunlardan biri etkinken kullanım profilini düşürmek, istasyon politikasını otomatik olarak varsayılan politikaya (yan ölçümler + ileri atış) ayarlar.
+Kullanım profili gerekli değere veya üzerine çıkarılırsa politika otomatik olarak yeniden etkinleştirilir.<br><p>
+
+<h2>Hatalı ana hat atışı (Blunder leg-shot) [T]</h2>
+
+<i>Hatalı atış</i> (blunder shot), mesafe okuması nedeniyle hedeften sapmış olan bir ara ana hat atışıdır.
+Hatalı 'B' atışları içeren tipik ana hat dizileri "A-B-A-A" ve "A-A-B-A" şeklindedir.<br>
+Hatalı ana hat atışı algılama, <i>varsayılan istasyon adlandırma politikasının</i> deneysel bir özelliğidir.
+İkincil bir ayar ile etkinleştirilmelidir.<br>
+Hatalı atışlar algılanır ve liste yenilendiğinde gizlenecek boş bir kayıt olarak işaretlenir.<br>
+Hatalı atışlar geri kurtarılabilir.<br><p>
+
+</body></html>

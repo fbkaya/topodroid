@@ -1,0 +1,41 @@
+<html><body>
+
+<h4>OTOMATİK DUVARLAR</h4>
+
+<div style="font-size=90%">
+Deneysel düzeyde, <i>otomatik duvar</i> düğmesi <u>Çizim penceresinin</u> atış düzenleme iletişim kutusunda bulunur.<br><p>
+
+Otomatik duvarlar, yalnızca duvar ana hatlarından oluşan basit bir mağaranın kaba bir haritasını hızlıca elde etme tekniğidir.
+İyi bir mağara çiziminin yerini tutmaz.
+<br><p>
+
+Yoğun bir yan ölçüm (splay) noktaları kümeniz varsa, 3B model rekonstrüksiyonu ile daha iyi bir sonuç elde edilebilir.
+Plan görünümü için ana hattı yatay düzleme izdüşürün ve kesit görünümü için dikey bir kesit perdesi kesin.
+<br><p>
+
+Otomatik duvarlar ile TopoDroid'e, yan ölçümlerin uç noktaları arasında enterpolasyon yaparak bir atışın sağına ve soluna duvar çizmesini söylersiniz. Ayarlardan bir otomatik duvar mekanizması seçmelisiniz.
+Şu anda iki otomatik duvar algoritması vardır: <i>dışbükey (convex)</i> ve <i>Delaunay</i>.<br><p>
+
+<i>Dışbükey</i> duvarlar için, yan ölçümlerin en dıştaki uç noktalarını birbirine bağlayan bir çoklu çizgi izlenir. Bir duvar oluşturmak için atışın o tarafında en az bir yan ölçüm uç noktası bulunmalıdır. Bu durumda, mümkünse atışın her iki tarafında birer tane olmak üzere iki duvar çizgisi izlenir.<br><p>
+
+<i>Delaunay</i> duvarı, yan ölçüm uç noktalarının (artı "sonsuzdaki" sekiz noktanın) Delaunay üçgenlemesine ve ilişkili Voronoi hücrelerine dayanır. Her yan ölçüm uç noktası, ait olduğu hücrelerin en uzak merkeziyle ilişkilendirilir. Sonsuzdaki hücrelerden dışbükey bir kabuk oluşturulur. Bu kabuk daha sonra, ilişkili merkezi kabuğun dışında kalan yan ölçüm uç noktalarıyla daraltılır. Genellikle atışı içeren tek bir kapalı duvar sınırı izlenir.<br><p>
+
+Otomatik duvarlar her seferinde tek bir atışa uygulanır ve yakındaki atışları dikkate almaz. Bu nedenle bir otomatik duvarın yakındaki galeri parçasına "girmesi" veya onu kaçırması olasıdır. Bu tür eksiklikleri gidermek için otomatik duvarı düzenlemeli, yani eksik parçalar için noktalar eklemeli ve yakındaki galeriye düşen noktaları silmeli veya taşımalısınız.<br><p>
+
+Ayarlar aracılığıyla plan görünümünde duvarlar için dikkate alınan yan ölçümlerin üst eğim sınırını ve kesit görünümü için alt eğim sınırını belirtebilirsiniz. Diğer ayarlar, izin verilen içbükeylik miktarını ve duvar üzerindeki yan ölçüm noktaları arasındaki minimum mesafeyi [m cinsinden] seçmenize olanak tanır.<br><p>
+
+<ul style="margin-top:0; margin-bottom:0">
+    <li><i>Duvar türü</i>: otomatik duvarların türü. Varsayılan "yok" (devre dışı) şeklindedir.</li>
+    <li><i>Yan ölçüm plan eşiği</i>: plan görünümünde otomatik duvarlarda kullanılan yan ölçümlerin maksimum eğimi.</li>
+    <li><i>Yan ölçüm kesit eşiği</i>: kesit görünümünde otomatik duvarlarda kullanılan yan ölçümlerin minimum eğimi.</li>
+    <li><i>Nokta ayrımı</i>: atış yönü boyunca yan ölçüm noktalarının minimum ayrımı. İki yan ölçüm bu değerden daha yakınsa yalnızca atıştan en uzak mesafedeki yan ölçüm kullanılır.</li>
+    <li><i>Nokta adımı</i>: duvarlar boyunca iki çizgi noktası arasındaki maksimum mesafe. İki yan ölçümü birleştiren bir duvar parçası çok uzunsa, araya noktalar enterpole edilerek bölünür.</li>
+    <li><i>İçbükeylik</i>: kabul edilen duvar içbükeyliği miktarı.</li>
+</ul><br><p>
+
+<i>Uyarı</i><br>
+Aynı atış için otomatik duvarları iki kez çizerseniz duvar çizgi(ler)inin iki kopyasını elde edersiniz.
+<br><p>
+</div>
+
+</body></html>

@@ -1,0 +1,68 @@
+<html><body>
+<h3>[7] ATIŞ LİSTESİ</h3>
+
+Atışlar bir liste halinde gösterilir. Yer tasarrufu sağlamak için listenin başlığı yoktur. Atış bilgileri şunlardır:
+<ul style="margin-top=0">
+<li>İndeks (isteğe bağlı: yalnızca <i>görüntüleme modu</i> iletişim kutusunda ilgili seçenek işaretliyse gösterilir)</li>
+<li>Başlangıç istasyonu (From)</li>
+<li>Bitiş istasyonu (To)</li>
+<li>Mesafe</li>
+<li>Azimut</li>
+<li>Eğim</li>
+<li>Uzatma yönü (Extend): sol (&lt;), sağ (&gt;), düşey (|) veya yoksay (boşluk). Yan ölçümlerin (splay) "uzatma" değeri yalnızca kullanıcı tarafından atış düzenleme iletişim kutularından birinde açıkça ayarlandıysa görünür.</li>
+</ul>
+Yan ölçüm (splay) bayrakları, atış bayrağı ve fotoğraf varlığı (#) için ek karakterler bulunabilir. Son olarak varsa yorumun başlangıcı yer alır.<br>
+Atış bayrağı şunlar olabilir: yinelenen atış (&#x00b2;), yüzey atışı (&#x00f7;), yalnızca kesit (&#x00a7;), yalnızca plan (_) ve geri atış (&#x266d;).<br><p>
+
+Yan ölçüm işaretleri kapanış paranteziyle ayırt edilir:
+işaretsiz (düz köşeli parantez), özellik (üst yıldız), sırt (çift parantez),
+geri görüş (aşağı ok) ve genel (üst daire).<br>
+<img src="shot_marks.png" alt="atış işaretleri">
+<br><p>
+
+Varsayılan olarak <i>indeks</i>, atışın ölçümdeki indeksidir. Bunun yerine <i>BRIC</i> atış indeksini kullanmak için bir ayar vardır.
+Ölçüm atış indeksi benzersiz olmayı garanti eder. <i>BRIC</i> belleği sıfırlanabildiği için <i>BRIC</i> indeksi benzersiz değildir.<br><p>
+
+Boş atışlar ve tekrarlanan ana hatlar gizlenebilir. Atış listesini sadeleştirmek için yan ölçümler de gizlenebilir. Ancak yan ölçümler gösterilmese bile, bir ana hat atışındaki istasyon adına dokunarak o istasyondaki yan ölçümleri görebilirsiniz. Bunları gizlemek için istasyon adına tekrar dokunun (bir yan ölçümdeki ada dokunmak da yeterlidir).<br><p>
+
+TopoDroid, <a href="page_station_policy.htm">istasyon atama politikasına</a> göre istasyon adlarını otomatik olarak belirleyebilir.<br><p>
+
+<b>Atış öğesine dokunma eylemleri</b>
+<ul style="margin-top=0">
+<li>bir istasyon adına dokunmak onu <i>düzenleme moduna</i> alır ve istasyonun altı çizilir.
+Satır içi istasyon düzenleme etkinse istasyon adı düzenlenebilir.
+İstasyon adı düzenlemesinin geçerli olması için ENTER tuşuyla tamamlanması gerekir.</li>
+<li>istasyonun altı çiziliyken birkaç kez dokunmak o istasyondaki yan ölçümlerin görüntülenmesini açıp kapatır (yalnızca yan ölçümler genel olarak gizliyse).</li>
+<li>atış verilerine dokunmak, istasyonları ve atışın diğer özniteliklerini ayarlayabileceğiniz <a href="page_shot_edit1.htm">atış düzenleme</a> iletişim kutusunu açar.</li>
+<li>bir istasyon adına uzun dokunmak onu <a href="page_current.htm">etkin</a> istasyon yapar (yeşil renkle vurgulanır).</li>
+<li>bir atışa uzun dokunmak çoklu atış seçimini başlatır.</li>
+</ul>
+<br><p>
+
+TopoDroid'in otomatik <a href="page_station_policy.htm">istasyon adlandırma</a> özelliğini kullanıyorsanız, atış iletişim kutusuna muhtemelen yalnızca yorum girmek ve "uzatma" yönünü değiştirmek için ihtiyaç duyarsınız. Bu iki işlem <u>Çizim penceresinden</u> de yapılabilir; bunun için "düzenle" modunda [A] atışı seçip <i>Not</i> düğmesine basın. Uzatma yönü kroki üzerinde grafiksel olarak da değiştirilebilir. Bu işlemler <u>Çizim penceresi</u> bölümünde açıklanmıştır.<br><p>
+
+<b>Çoklu atış seçimi</b><br>
+Seçilen atışların arka planı gridir (bazen yalnızca istasyonların arkasında).
+Bir atışa dokunmak onu seçime ekler veya seçimden çıkarır.
+Ardışık uzun dokunmalar, önceden seçilen veya seçimi kaldırılan atıştan mevcut atışa kadar olan tüm girişleri seçer veya seçimini kaldırır.<br>
+Çoklu atış seçiminde, son dokunulan atışın istasyonları açık sarı renkle vurgulanır.<br>
+
+Seçimdeki atış sayısı başlık çubuğunda açılı parantezler içinde gösterilir.<br>
+
+Düğme çubuğu, çoklu atış eylemlerine ait düğmelerle değişir:
+<ul>
+<li><img src="btn_ignore.png"   width="36" border="1"> atışların uzatma (extend) yönünü temizle</li>
+<li><img src="btn_left.png"     width="36" border="1"> atışların uzatma yönünü <i>sola</i> ayarla</li>
+<li><img src="btn_multishot_flip_extend.png"     width="36" border="1"> atışların uzatma yönünü ters çevir</li>
+<li><img src="btn_right.png"  width="36" border="1"> atışların uzatma yönünü <i>sağa</i> ayarla</li>
+<li><img src="btn_multishot_special_actions.png" width="36" border="1"> <a href="page_multishot.htm">özel eylemler</a> iletişim kutusu [T]</li>
+<li><img src="btn_delete.png" width="36" border="1"> atışları sil ve <a href="page_shot_paste.htm">atış arabelleğine</a> koy. Uyarı: ilgili ana hat atışı silindiğinde gizli ikincil ana hat atışları da silinir</li>
+<li><img src="btn_copy.png"   width="36" border="1"> atışları <a href="page_shot_paste.htm">atış arabelleğine</a> kopyala ("kurtar" menü öğesine uzun basarak herhangi bir ölçüme kopyalanabilir)</li>
+<li><img src="btn_clear.png"  width="36" border="1"> çoklu atış seçimini kapat</li>
+</ul>
+<br><p>
+
+<a href="manual06.htm">&lt; Ölçüm verileri</a> |
+<a href="manual08.htm">Ölçüm bilgisi &gt;</a>
+
+</body></html>

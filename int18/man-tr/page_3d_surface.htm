@@ -1,0 +1,35 @@
+<html><body>
+<h4>3B GÖRÜNTÜLEYİCİ - Yüzey DEM</h4>
+
+Bir yüzey DEM (Sayısal Yükseklik Modeli / Digital Elevation Model) TopoDroid modellerine eklenebilir veya yüklenen bir model dosyasının içindeyse (ör. bir lox dosyasında) görüntülenebilir.<br><p>
+
+<u>3B Görüntüleyici penceresi</u>nin <i>Yüzey</i> düğmesi DEM görünümünü açıp kapatır.<br><p>
+
+Bu iletişim kutusu <u>3B Görüntüleyici penceresi</u>nin <i>Yüzey</i> menüsünden açılır.<br><p>
+Bir DEM, DEM üzerine bindirilecek bir yüzey dokusu yüklemek ve opaklığını ayarlamak için kullanılır.<br>
+
+İçeriği:
+<ul>
+<li>bir DEM dosyası seçmek için düğme</li>
+<li>bir DEM yüklendikten sonra (veya modelde zaten bir DEM varsa) bir doku dosyası seçmek için düğme</li>
+<li>opaklığı ayarlamak için kaydırıcı</li>
+<li>modelin DEM üzerindeki izdüşümünün görüntülenmesini etkinleştirmek için onay kutusu</li>
+<li>yüzey dokusunun (varsa) görüntülenmesini etkinleştirmek için onay kutusu</li>
+</ul><br>
+
+<b>DEM dosyası</b><br>
+
+3B görüntüleyici, ascii formatındaki DEM dosyalarını veya <i>Therion</i> ızgara (grid) formatını destekler (dosya formatları ve koordinat referans sistemleri hakkında ayrıntılar için Therion kılavuzuna bakın).<br>
+<i>DEM ascii</i> formatı, altı başlık satırından ("cols", "rows", "xllcorner", "yllcorner", "cellsize" ve "NODATA_value") ve ardından değerlerin soldan sağa (batı-doğu) sıralandığı veri satırlarından oluşan bir metin dosyasıdır. Satırlar yukarıdan aşağıya (kuzey-güney) sıralanır.<br><p>
+
+<b>Doku dosyası</b><br>
+
+3B görüntüleyici, GeoTIFF doku görüntü dosyalarını ve OSM harita dosyalarını destekler.<br><p>
+
+3B görüntüleyici koordinat dönüşümü yapmadığından, DEM ve doku X-Y koordinatları modelin Koordinat Referans Sisteminde olmalıdır (sabit istasyon iletişim kutusundan değiştirilebilir).<br><p>
+
+OSM dosyaları WGS84 coğrafi koordinatlarındadır. Değerler UTM kartografik koordinatlarındaki modellerle
+kullanılabilir ancak dönüşüm yaklaşıktır.<br><p>
+
+
+</body></html>

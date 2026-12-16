@@ -1,0 +1,188 @@
+<html>
+<body>
+
+<h4>ATIŞ DÜZENLEME</h4>
+
+Bu iletişim kutusu, <u>Ölçüm Verileri penceresi</u>nde bir atış verisi girişine dokunularak açılır.<br><p>
+
+Şunları gösterir:
+<ul>
+<li><b>uzunluk, azimut, eğim</b>. Elle girilen atışlar için düzenlenebilir; indirilen atışlar için düzenlenemez. DistoX geri atışları '*' ile işaretlenir</li>
+<li>ivme, manyetik alan ve manyetik eğim açısının (dip) ilgili ortalama değerlerden farkları. Yalnızca DistoX2 atışları için</li>
+<li>atışın tarih ve saati</li>
+<li><b>istasyonlar</b> ve
+<ul>
+<li><b>sol ok</b>: önceki ana hattı yükle</li>
+<li><b>ters çevir</b> düğmesi: istasyonları yer değiştir</li>
+<li><b>sağ ok</b>: sonraki ana hattı yükle</li>
+</ul>
+</li>
+<li>atış <b>açıklaması</b></li>
+<li>kesit <b>uzatma (extend)</b> yönü: "sola", "düşey", "sağa". Hiçbiri işaretli değilse uzatma "ayarlanmamış" olur</li>
+<li>Atışın bir <b>işareti</b> varsa, bu uzatmanın sağında gösterilir: (x) özellik, (&#8741;) sırt, (v) geri atış, (o) genel.</li>
+</ul><br><p>
+
+Özellik düğmeleri:
+<ul>
+<li><img src="btn_duplicate.png" width="36" border="1" > "yinelenen" (duplicate) işareti [A]</li>
+<li><img src="btn_surface.png" width="36" border="1" > "yüzey" (surface) işareti [A]</li>
+<li><img src="btn_comment.png" width="36" border="1" > "açıklamalı" (commented) işareti [A]. Açıklamalı atışlar çizimlerde yalnızca çok soluk gösterilir ve mağara uzunluğu hesaplamasının dışında tutulur.</li>
+<li><img src="btn_backsight.png" width="36" border="1" > "geri atış" (backshot) işareti.</li>
+<li><img src="btn_leg_after.png" width="36" border="1" > atış hemen önceki ana hatta aittir.</li>
+<li><img src="btn_leg_before.png" width="36" border="1" > atış hemen sonraki ana hatta aittir.</li>
+<li><img src="btn_backleg.png" width="36" border="1" > atış bir geri atış ana hattıdır; ters yönde alınan ikinci bir ana hattır (yani "backleg" türü olarak işaretlenir ve mağara uzunluğu hesaplamasının dışında tutulur).</li>
+<li><img src="btn_numbers.png" width="36" border="1" > mevcut istasyon adlandırma politikasını izleyerek bu ana hattan itibaren atış istasyonlarını yeniden atar. Yalnızca ana hatlar için: hem BAŞLANGIÇ (FROM) hem de BİTİŞ (TO) istasyonları belirtilmiş olmalıdır.</li>
+<li><img src="btn_splays_no.png" width="36" border="1" > istasyon değişikliğini, yan ölçümle aynı istasyona sahip yan ölçüm grubundaki tüm yan ölçümlere uygular. Yalnızca yan ölçümler için.</li>
+<li><img src="btn_plan_profile.png" width="36" border="1" > yan ölçümü plan görünümünde, kesit görünümünde veya her ikisinde birden gizler (yalnızca yan ölçüm) [A]</li>
+<li><img src="btn_xsplay.png" width="36" border="1" > bu yan ölçüm ve olası önceki yan ölçümler için yan ölçüm sınıfını temizler (veya ayarlar) [A]</li>
+</ul>
+
+<b>Geri atış kontrol yan ölçümü</b><br>
+İkincil ayarlardan <i>Geri atış yan ölçümü</i> etkinleştirilmişse, bir ana hattan sonraki ilk yan ölçüm o ana hattın geri atış kontrolü olarak kabul edilir: ters çevrilmiş ana hat ile karşılaştırılır ve ikisi uyuşmazsa istasyon mor renkle vurgulanır.<br>
+Böyle bir yan ölçümün istasyonunu değiştirmek, ek eylemler arasındaki <img src="btn_backsplay.png" width="36" border="1"> düğmesinin yaptığı gibi geri atış kontrol işaretini temizler.<br><p>
+
+Eylem düğmeleri:
+<ul>
+<li><b>İptal</b>: iletişim kutusunu kaydetmeden kapatır</li>
+<li><b>Daha fazla/Daha az</b>: ek eylemleri gösterir/gizler [A]</li>
+<li><b>Kaydet</b>: iletişim kutusunu kapatmadan değişiklikleri kaydeder</li>
+<li><b>Tamam</b>: değişiklikleri kaydeder ve iletişim kutusunu kapatır</li>
+</ul>
+<br><p>
+
+<b>İstasyon adları</b><br>
+İstasyon adları özel karakterler ('/', '\', '?', '&lt;', '&gt;', '|', ':', '"') içeremez ve alfanümerik bir karakterle veya '-', '.', '_', '@' karakterlerinden biriyle bitmelidir.
+<br><p>
+
+<i>BRIC</i> atışları için tarih ve saat, cihazdan atış verileriyle birlikte indirilen değerlerdir.
+Diğer cihazlar ve elle girilen atışlar için ise indirme/ekleme zamanıdır.<br><p>
+
+"Yinelenen", "yüzey", "açıklamalı" ve "geri atış" işaretleri birbirini dışlar (aynı anda yalnızca biri seçilebilir).
+Ölçüm veri bilgisi bu işaretleri dikkate alır.
+Atışın dışa aktarımı da biçim destekliyorsa bir dışa aktarma işaretiyle veya açıklama olarak bu işaretten etkilenir.<br><p>
+
+Bir ana hat atışı düzenlenirken aynı istasyonlar arasındaki başka bir ana hattan uzunluk olarak dörtte birinden veya 15&deg;'den fazla farklılık gösterirse bir uyarı verilir.<br><p>
+
+<b>İstasyon kes-kopyala-yapıştır</b><br>
+İstasyon adları, istasyon giriş alanı bulunan herhangi bir iletişim kutusunda uygulama genelinde 'kesilebilir', 'kopyalanabilir' ve 'yapıştırılabilir'.<br><p>
+
+İstasyon giriş alanına uzun dokunmak üç seçenekli açılır menüyü açar:
+<ul>
+<li>kes</li>
+<li>kopyala</li>
+<li>yapıştır</li>
+</ul>
+
+<div style="font-size=90%">
+<b>İstasyon yeniden atama</b><br>
+İstasyon yeniden atama yalnızca bir ana hattan başlatılabilir.
+Varsayılan olarak yeniden atama, bu ana hattı izleyen sondaki tüm atışları etkiler.
+İkincil ayarlardan <i>yan ölçüm istasyonu</i> devre dışı bırakılırsa, yan ölçüm atışlarının istasyonları yeniden atanmaz.
+<br><p>
+
+Normal yeniden atama, yalnızca bir ana hattın algılanmadığı (ör. yalnızca iki veri) veya yanlış algılandığı (birbirine çok yakın yan ölçümlerin ana hat olarak algılanması) durumlarda son birkaç ana hat için kullanılmalıdır.<br><p>
+
+Yeniden atanacak atışlar üzerinde daha fazla kontrol, kullanıcının yeniden atanacak atışları tek tek seçebildiği "çoklu atış" seçimiyle sağlanır.
+<br><p>
+</div>
+
+<div style="font-size=90%">
+<b>Yan ölçüm grubu</b><br>
+Bir yan ölçüm grubu, iki ana hat arasındaki tüm yan ölçümlerden oluşur.
+Yan ölçüm grubu istasyon değişikliği, yalnızca düzenlenen atışla aynı istasyona sahip bitişik yan ölçüm kümesine uygulanır.
+Yalnızca BAŞLANGIÇ (FROM) istasyonu belirtilmiş olmalıdır.
+<br><p>
+
+İkincil ayarlardan "Yan ölçüm grubu" ayarlıysa, yalnızca düzenlenen atıştan sonraki yan ölçümler değiştirilir.
+<br><p>
+</div>
+
+<div style="font-size=90%">
+<b>Yan ölçüm sınıfları</b><br>
+Yan ölçüm sınıfları bir ikincil ayarla etkinleştirilir. Dört sınıf vardır:
+<ul>
+<li><i>normal</i> yan ölçümler: Mavi</li>
+<li><i>enine kesit</i> yan ölçümleri: Yeşil</li>
+<li><i>yatay</i>, plan görünümü yan ölçümleri: Koyu mavi</li>
+<li><i>düşey</i>, kesit görünümü yan ölçümleri: Mor</li>
+</ul>
+
+<i>Yan ölçüm sınıfı</i> düğmesi bu dört sınıf arasında geçiş yapar.
+Veriler kaydedildiğinde yan ölçüm atışı seçilen sınıfa ayarlanır.
+<img src="btn_splays_no.png" width="36" border="1"> "tüm yan ölçümler" düğmesi işaretliyse, sınıf önceki tüm bitişik "normal" yan ölçümlere de uygulanır.<br><p>
+
+Yan ölçüm sınıfları "çoklu atış" seçimiyle de ayarlanabilir.
+Çoklu atışta bitişik olmayan yan ölçümleri seçip hepsine bir yan ölçüm sınıfı atayabilirsiniz.<br><p>
+
+Yan ölçüm atışlarını tutarlı bir düzenle alırsanız, ana hat atışını düzenleyip yan ölçüm grubu düğmesini işaretleyerek yan ölçüm sınıfları ayarlanabilir.
+Önce +90'dan başlayıp daire çizerek enine kesit yan ölçümlerini almalısınız.
+Ardından yatay (H) yan ölçümleri alırsınız. Son olarak yine +90'dan başlayarak düşey düzlemdeki yan ölçümleri alırsınız.<br><p>
+</div>
+
+
+<b>Ek eylemler</b><br>
+
+"Temel" veya "Normal" kullanım profillerinde ek eylemler yalnızca atışı <i>sil</i>mek için bir düğmeden ibarettir.<br><p>
+
+Daha yüksek kullanım profillerinde daha fazla düğme bulunur:<p>
+
+<ul>
+<li><img src="btn_photo.png" width="36" border="1" > <a href="page_photo_dialog.htm">fotoğraf</a></li>
+<li><img src="btn_audio.png" width="36" border="1" > <a href="page_audio.htm">sesli</a> not</li>
+<li><img src="btn_sensor.png" width="36" border="1" > <a href="page_sensors.htm">Sensör ölçümleri</a></li>
+<li><img src="btn_backsplay.png" width="36" border="1" > geri atış kontrol işaretini temizle (yalnızca geri atış kontrol yan ölçümü için ve <i>Geri atış yan ölçümü</i> ayarı etkinse)</li>
+<!-- li><img src="btn_shot.png" width="36" border="1" > add a shot before this (manually entering the data)</li -->
+<li><img src="btn_split.png" width="36" border="1" > bu atışta <a href="page_survey_split_move.htm">ölçümü böl</a> (yeni bir ölçüm oluşturarak veya başka bir ölçüme ekleyerek)</li>
+<li><b>Renk</b>, yalnızca yan ölçümler için</li>
+<li><img src="btn_calib_check.png" width="36" border="1" > atışı kalibrasyon kontrolü olarak işaretle (yalnızca ana hatlar için)</li>
+<li><img src="btn_recompute.png" width="36" border="1" > bu atıştan başlayarak ölçüm atışlarının yönünü <a href="page_recalibrate_dialog.htm">yeniden hesapla</a> (yalnızca Cavway için) [T]</li>
+<li><img src="btn_delete.png" width="36" border="1" > atışı sil</li>
+</ul>
+<br><p>
+
+Ana hatlar için ayrıca ara Sol-Sağ-Yukarı-Aşağı (LRUD) ekleme alanları da bulunur.<br><p>
+
+<b>Sil</b> düğmesi atışı veritabanından kalıcı olarak kaldırmaz.
+Atış "silindi" olarak işaretlenir ve daha sonra
+<a href="./page_undelete.htm">Kurtarma</a> iletişim kutusuyla geri getirilebilir.
+Atış bir ana hattın ilk atışıysa, onu izleyen ikincil ana hat atışları da silinir.
+<br><p>
+
+Ana hat atışlarında ayrıca bir <b>kalibrasyon</b> düğmesi bulunur. Bu düğme atışı "kalibrasyon kontrolü" olarak işaretler.
+Bu atışlar ölçümde kullanılmaz ve verileri farklı yuvarlanma (roll) açılarında alınmalıdır.
+Veritabanına kaydedilirler ve ölçüm yapıldığı sıradaki cihaz kalibrasyonunun güvenilirliğine dair bir kayıt oluştururlar.
+<a href="./page_undelete.htm">Kurtarma</a> iletişim kutusuyla görüntülenebilirler.
+<br><p>
+
+<b>Ölçüm bölme</b><br>
+Bu düğme yeni ölçüm bilgileri için bir iletişim kutusu açar.
+Ardından bu atıştan başlayarak ölçüm verileri yeni ölçüme atanır.
+Sonrasında program yeni ölçümle devam eder.
+Cihazda iki (ayrı) ölçüm parçasına ait veriler depolandığında ölçümleri bölmeniz gerekebilir:
+bunlar tek bir ölçüme indirilir ve ardından buna göre bölünmelidir.<br>
+
+Test edici düzeyinde ayrıca verileri başka bir ölçüme <b>taşıma</b> seçeneği de bulunur.
+Açılır seçenek kümesinden hedef ölçümü seçin ve "Taşı" düğmesine dokunun.
+<br><p>
+
+<b>Uyarı</b>. Ölçümü bölmeden/taşımadan önce bir zip arşivi oluşturup güvenli bir yere yedeklemeniz önerilir.<br><p>
+
+<!--
+<b>At-station LRUD</b><br>
+LRUD shots, at either the FROM or the TO station, are added by filling the four LRUD edit boxes
+and tapping the <i>Add LRUD</i> button. <br>
+It is also possible to add "intermediate" LRUD entering the distance (in the current units) along the shot,
+between the LRUD point and the FROM station.<br>
+For splay shots there is only the FROM station.<br>
+"Intermediate" LRUD are appended to the data list, the others are added before the shot.<br>
+The manual LRUD are marked as "x-splays".<br>
+<br><p>
+-->
+
+<b>Yan ölçüm rengi</b><br>
+Yan ölçümler için atışa bir renk atamak üzere bir düğme de bulunur.<br>
+Atış listesi renklerle anında güncellenmez.
+Yan ölçümü renkli görüntülemek için "Yenile" düğmesine basın.<br><p>
+
+</body>
+</html>

@@ -1,0 +1,596 @@
+<html><body>
+<h1>TopoDroid AYARLARI</h1>
+
+TopoDroid, bölümler ve alt bölümler halinde düzenlenmiş çok sayıda ayara sahiptir.
+Nadiren kullanılan ayarlar "ikincil" bölümler altında toplanmıştır.<br>
+Ayarlar dışa ve içe aktarılabilir. Dışa/içe aktarmayı belirli ayar kategorileriyle sınırlandırmak mümkündür.<br>
+<i>Ayarlar Penceresindeki</i> "AI" düğmesi, ayarlarda yapay zeka destekli değişiklik yapmak için bir iletişim kutusu açar.<br>
+<ul>
+  <li><a href="#main">Ana</a></li>
+  <li><a href="#import_export">İçe/Dışa Aktarma</a></li>
+  <li><a href="#survey_data">Ölçüm verileri</a>
+    <ul>
+      <li><a href="#units">Birimler</a></li>
+      <li><a href="#shot_data">Atış verileri</a></li>
+      <li><a href="#location">Konum</a></li>
+      <li><a href="#accuracy">Doğruluk</a></li>
+    </ul>
+  </li>
+  <li><a href="#sketching">Çizim</a>
+    <ul>
+      <li><a href="#points">Noktalar</a></li>
+      <li><a href="#lines">Çizgiler</a></li>
+      <li><a href="#sketch">Kroki</a></li>
+    </ul>
+  </li>
+  <li><a href="#devices">Cihazlar</a>
+    <ul>
+      <li><a href="#calibrations">Kalibrasyonlar</a></li>
+    </ul>
+  </li>
+  <li><a href="#3d_viewer">3B görüntüleyici</a>
+    <ul>
+      <li><a href="#dem">DEM</a></li>
+      <li><a href="#wall_model">Duvar modeli</a></li>
+    </ul>
+  </li>
+  <li><a href="#second_main">Ana - ikincil</a>
+    <ul>
+      <li><a href="#second_survey_data">Ölçüm Verileri - ikincil</a></li>
+      <li><a href="#second_splay_data">Yan ölçüm verileri - ikincil</a></li>
+      <li><a href="#second_sketching">Çizim - ikincil</a></li>
+      <li><a href="#second_lines">Çizgiler - ikincil</a></li>
+      <li><a href="#second_devices">Cihazlar - ikincil</a></li>
+      <li><a href="#second_import_export">İçe/dışa aktarma - ikincil</a></li>
+    </ul>
+  </li>
+  <li><a href="#settings_import_export">Ayarları içe/dışa aktar</a></li>
+</ul>
+
+<hr style="height:2px;background-color:black;">
+
+<h2 id="main">Ana</h2>
+<ul>
+  <!-- li><a href="page_cwd.htm">Work directory.</a> Default "unset" (ie "TopoDroid")</li -->
+  <li><i>Kullanım profili</i> {temel, normal, gelişmiş, uzman, test}. [normal]</li>
+  <li><i>Metin boyutu</i>: listelerdeki metin boyutu. &gt;= 1. [14]</li>
+  <li><i>Düğme boyutu</i> {küçük, normal, orta, büyük, çok büyük}. [normal]</li>
+  <li><i>Sembol boyutu</i> [18 pt]</li>
+  <li>Gizli <i>Gezinme çubuğu</i> [hayır]</li>
+  <li><i>Ekran yönelimi</i> (belirtilmemiş, dikey, yatay) [belirtilmemiş]</li>
+  <li>Uygulama <a href="page_language.htm">dili</a> {varsayılan, Bulgarca, Çince, İngilizce, Almanca, Macarca, İtalyanca, Portekizce, Rusça, İspanyolca.}. Varsayılan "default" (yani sistem dili)</li>
+  <li><i>Kullanım kılavuzu</i>: mevcut çeviriler. Bu ayarı İngilizceden başka bir dile değiştirmek için TopoDroid'in internet erişimine ihtiyacı vardır {İngilizce, İspanyolca, İtalyanca, Rusça, Macarca, Fransızca, Portekizce, Çince}.</li>
+  <li>İşlev kullanım <i>analitiği</i> [etkin]</li>
+  <!-- li>Co-surveying service. Default OFF</li -->
+  <!-- li>Backup clear menu</li -->
+</ul>
+
+<hr style="height:2px;background-color:black;">
+
+<h2 id="import_export">İçe/Dışa Aktarma</h2>
+<ul>
+<li>Genel
+  <ul>
+    <li><i>Otomatik Zip kaydı</i>: ölçüm her kapatıldığında bir zip arşivi kaydedilip kaydedilmeyeceği [hayır]</li>
+    <li><i>Veri dışa aktarma biçimi</i>: varsayılan veri dışa aktarma türü {cave,cav,csv,csx,dat,dxf,grt,gtx,srv,sur,svg,svx,th,top,tro} [yok]</li>
+    <li><i>Çizim dışa aktarma biçimi</i>: varsayılan çizim dışa aktarma türü {none,th,csx,dxf,svg,xvi} [yok]</li>
+    <li><i>Çizim otomatik dışa aktarma biçimi</i> [yok]</li>
+    <li><i>Compass</i> <i>LRUD yan ölçüm açısı</i>. LRUD minimum yan ölçüm-ana hat açısı.</li>
+    <li><i>UD yan ölçüm eğimi</i>: Yukarı/Aşağı minimum yan ölçüm eğimi. [0&deg;]</li>
+    <li><i>LR yan ölçüm eğimi</i>: Sol/Sağ maksimum yan ölçüm eğimi. [90&deg;]</li>
+    <li><i>Nokta aralığı</i>: çizgi noktaları arasındaki mesafe</li>
+  </ul>
+</li>
+<li>Etkinleştir: dışa aktarma iletişim kutusunda hangi dışa aktarma biçimi seçeneklerinin görüneceğini ayarlar.
+  Desteklenen biçimler:
+  <ul>
+    <li><i>Compass</i> (DAT)</li>
+    <li><i>cSurvey</i> (CSX)</li>
+    <!-- li><i>GHTopo</i> (GTX)</li -->
+    <li><i>Polygon</i> (CAVE)</li>
+    <li><i>Survex</i> (SVX)</li>
+    <li><i>Therion</i> (TH)</li>
+    <li><i>Topo</i> (CAV)</li>
+    <li><i>TopoRobot</i> (TAB)</li>
+    <li><i>VisualTopo</i> (TRO, TROX)</li>
+    <li><i>Walls</i> (SRV)</li>
+    <li><i>Winkarst</i> (SUR)</li>
+    <li><i>CSV</i></li>
+    <li><i>DXF</i></li>
+    <li><i>KML</i></li>
+    <li><i>GPX</i></li>
+  </ul>
+</li>
+<li>İçe aktar:
+  <ul>
+    <!-- li><a href="page_pt_cmap.htm">PocketTopo color map</a>: map of <i>PocketTopo</i> colours to TopoDroid types</li -->
+    <li><i>Compass</i> ve <i>VisualTopo</i> dosyaları içe aktarılırken <i>Sol/Sağ açılımını tahmin et</i>. [evet]</li>
+    <!-- li>Import datamode: normal or diving. Diving applies only to <i>Compass</i>. [normal]</li -->
+  </ul>
+</li>
+<li><i>Survex</i> dışa aktarımı:
+  <ul>
+    <li><i>Satır ayırıcı</i>: satır sonu karakterleri {Linux,Windows}. [Linux]</li>
+    <li><i>Survex yan ölçüm istasyonu</i>: yan ölçümlere HEDEF istasyonu ekle. [hayır]</li>
+    <li><i>LRUD</i>: dışa aktarıma LRUD ekle. [hayır]</li>
+  </ul>
+</li>
+<li><i>Therion</i> dışa aktarımı:
+  <ul>
+    <li><i>Yapılandırma</i>: <i>Therion</i> thconfig dosyası oluştur [hayır]</li>
+    <li><i>Önce haritalar</i>: <i>Therion</i> map komutlarını ölçüm verilerinden önce yerleştir. [hayır]</li>
+    <li><i>Yan ölçümler</i>: <i>Therion</i> paftalarına (scrap) yan ölçüm çizgileri ekle. [evet]</li>
+    <li><i>LRUD</i>: dışa aktarıma LRUD ekle. [hayır]</li>
+    <li><i>Therion ölçeği</i>: dışa aktarma ölçeği. [1:100]</li>
+    <li><i>xvi görüntüsü</i>: th2 dosyalarına xvi görüntüsü referansı ekle</li>
+  </ul>
+</li>
+<li><i>cSurvey</i> dışa aktarımı:
+  <ul>
+    <li><i>İstasyon ön eki</i> [yok]</li>
+    <li><i>Medya dışa aktarımı</i> [hayır]</li>
+  </ul>
+</li>
+<li><i>Compass</i> dışa aktarımı:
+  <ul>
+    <li><i>Compass</i> <i>istasyon ön eki</i>. [hayır]</li>
+    <li><i>Yan ölçümler</i>: <i>Compass</i> dosyalarına yan ölçümleri ekle</li>
+    <li><i>Sol/Sağ değiştir</i>: <i>Compass</i> dışa aktarımında Sol ve Sağ değerlerini değiştir. [hayır]</li>
+  </ul>
+</li>
+<li><i>Polygon</i> dışa aktarımı:
+  <ul>
+    <li><i>LRUD</i>: LRUD değerlerini dahil et</li>
+    <li><i>Yan ölçümler</i>: <i>Polygon</i> dosyalarına yan ölçümleri ekle</li>
+  </ul>
+</li>
+<li><i>VisualTopo</i> dışa aktarımı:
+  <ul>
+    <li><i>Yan ölçümler</i>: <i>VisualTopo</i> dosyalarına yan ölçümleri ekle</li>
+    <li><i>KAYNAK (FROM) istasyonunda LRUD</i></li>
+    <li><i>Trox biçimi</i>: dosya biçimi, tro veya trox</li>
+  </ul>
+</li>
+<li><i>Walls</i> dışa aktarımı:
+  <ul>
+    <li><i>Yan ölçümler</i>: <i>Walls</i> dosyalarına yan ölçümleri dahil et</li>
+  </ul>
+</li>
+<li><i>SVG</i> dışa aktarımı:
+  <ul>
+    <li><i>SVG gidiş-dönüş (roundtrip)</i>: gidiş-dönüşe hazır <i>SVG</i> dışa aktarımı [hayır]</li>
+    <li><i>Izgara</i>: <i>SVG</i> dışa aktarımına çizim ızgarası ekle. [hayır]</li>
+    <li><i>Çizgi yönelimi</i> [hayır]</li>
+    <li><i>Yan ölçümler</i>: yan ölçümleri dahil et. [hayır]</li>
+    <li><i>Nokta çizgi kalınlığı</i> [0.5]</li>
+    <li><i>Etiket çizgi kalınlığı</i> [1.5]</li>
+    <li><i>Çizgi kalınlığı</i> [2.5]</li>
+    <li><i>Izgara çizgi kalınlığı</i> [2.5]</li>
+    <li><i>Atış çizgi kalınlığı</i> [2.5]</li>
+    <li><i>Yönelim çentiği</i> boyutu. [12]</li>
+    <li><i>İstasyon boyutu</i> [32]</li>
+    <li><i>Etiket boyutu</i> [48]</li>
+    <li><i>SVG programı</i>: hedef SVG programı. <i>Inkscape</i> veya <i>Illustrator</i></li>
+  </ul>
+</li>
+<li><i>Shapefile</i> dışa aktarımı:<br>
+  <ul>
+  <li><i>Coğrafi referanslı çizim</i>: coğrafi referanslı plan çizimini dışa aktar [hayır]</li>
+  </ul>
+</li>
+<li><i>DXF</i> dışa aktarımı:
+  <ul>
+    <li><i>DXF yan ölçüm uç noktaları</i> [evet]</li>
+    <li><i>DXF sürümü</i> {6,12,16}. [6]</li>
+    <li><i>Eğriler (Splines)</i>: Bezier parçaları için spline kullan</li>
+    <li><i>Referans</i>: <i>DXF</i> çizim dışa aktarımında X-Y eksenleri</li>
+    <li><i>Pafta (Scrap) katmanları</i>: paftalara göre <i>DXF</i> katmanları</li>
+  </ul>
+</li>
+<!-- li>PNG:<br>
+  <ul>
+  <li>Image resolution [0.5, 100]. Default 1.5 [x200 pxl]</li>
+  <li>Background color (RGB in 0-100). [0 0 0, ie, black]</li>
+  <li>Grid: add metric sketch grid</li>
+  <li>Splays: add splay lines</li>
+  <li>Stations: add stations</li>
+  </ul>
+</li -->
+<li><i>KML</i> dışa aktarımı:
+  <ul>
+    <li><i>KML istasyonları</i>: <i>KML</i> dışa aktarımına istasyonları ekle. [evet]</li>
+    <li><i>KML yan ölçümleri</i>: <i>KML</i> dışa aktarımına yan ölçümleri ekle. [hayır]</li>
+  </ul>
+</li>
+<li><i>GPX</i> dışa aktarımı:<br>
+  <ul>
+    <li><i>Tek iz</i> verileri tek bir <i>GPX</i> izi olarak dışa aktar [evet]</li>
+  </ul>
+</li>
+<li><i>CSV</i> dışa aktarımı:<br>
+  <ul>
+    <li><i>Tam CSV</i>: tüm verileri csv olarak dışa aktar. [hayır]</li>
+    <li><i>Ayırıcı</i>: alan ayırıcı [dikey çizgi / pipe]</li>
+    <li><i>Satır ayırıcı</i>: satır ayırıcı [satır başı / line-feed]</li>
+  </ul>
+</li>
+</ul>
+
+<hr style="height:2px;background-color:black;">
+
+<h2 id="survey_data">Ölçüm Verileri</h2>
+<ul>
+  <li><i>Ekip</i>: varsayılan ölçüm ekibi. Varsayılan olarak boştur. Yeni bir ölçüm oluşturduğunuzda ekibi girmelisiniz.</li>
+  <li><i>İstasyon politikası</i>: ölçüm istasyonları ad atama politikası {yok, yan ölçüm+ileri, yan ölçüm+geri, ileri+yan ölçüm, geri+yan ölçüm, geri+yan ölçüm+ileri, tripod, manyetik anomali}.
+    Seçenek sayısı kullanım profiline göre değişir.
+    Varsayılan "yan ölçüm+ileri".</li>
+  <li><i>İstasyon adları</i>: {alfanümerik, sayısal}. [alfanümerik]</li>
+  <li><i>Başlangıç istasyon adı</i>: varsayılan olarak boştur ve program "0" kullanır. Özel karakterlere izin verilmez.</li>
+  <li><i>Küçük resim boyutu</i>: fotoğraf küçük resim boyutu [80,400]. [200 pxl]</li>
+  <li><i>Düzenlenebilir istasyonlar</i>: satır içi düzenlenebilir istasyonlar [hayır]</li>
+  <li><i>Çizim başlangıç noktası</i>: başlangıç noktasının tüm çizimler için ortak olup olmayacağı</li>
+  <!-- li><i>Shared x-sections</i>: x-sections shared among sketches</li -->
+</ul>
+
+<hr style="height:1px;background-color:black;">
+
+<h3 id="units">Birimler</h3>
+<ul>
+  <li><i>Uzunluk birimleri</i>: {m, ft}. [m]</li>
+  <li><i>Açı birimleri</i>: {deg, grad}. [deg]</li>
+  <li><i>Çizim birimleri</i>: çizim ızgarası birimleri {m, yd, 2ft, dm}. [m]</li>
+  <li><i>Cetvel birimleri</i>: ölçme cetveli birimleri {hücre, m, ft}.</li>
+</ul>
+
+<hr style="height:1px;background-color:black;">
+
+<h3 id="shot_data">Atış Verileri</h3>
+<ul>
+  <li><i>Ana hat toleransı</i>: aynı ana hattın atışları arasındaki tolerans &gt; %0. [0.05, yani %5]</li>
+  <li><i>Maksimum atış uzunluğu</i> [50 m]</li>
+  <li><i>Minimum ana hat uzunluğu</i> [30 cm]</li>
+  <li><i>Ana hat minimum atış sayısı</i>: ana hat başına minimum atış sayısı. [3]</li>
+  <li><i>Atış düşey açılımı</i>: atış düşey eşiği. Atışların "düşey" olarak açıldığı 90&deg; civarındaki bölge [0,90]. [10&deg;]</li>
+  <li><i>Ana hat WENS eşiği</i>: ana hat düşey eşiği [0,90]. [80&deg;]</li>
+  <li><i>Elle açılım referansı</i>: "açılım" referansı. Ayarlanabilir veya elle Sol/Sağ açılım referansı. [hayır]</li>
+  <li><i>Önceki/Sonraki düğmeleri</i>: atış düzenleme iletişim kutusunda önceki/sonraki düğmeleri. [evet]</li>
+  <li><i>Geri okuma (Backsight)</i>: kullanıcı tarafından girilen atış iletişim kutusunda geri okuma alanları. [hayır]</li>
+  <li><i>Ana hat atışı geri bildirimi</i>: ana hat tanımlama geri bildirimi {yok, ses, titreşim} [yok]</li>
+</ul>
+
+<hr style="height:1px;background-color:black;">
+
+<h3 id="location">Konum</h3>
+<ul>
+  <li><i>Koordinat birimleri</i>: konum birimleri {ddmmss, dec.deg}. [ddmmss]</li>
+  <li><i>CRS</i>: Proj4'te kullanıldığı şekliyle CRS adı. [Long-Lat, yani coğrafi WGS84]</li>
+  <li><i>Neg. rakımlar</i>: negatif rakımlara izin ver</li>
+  <li><i>Düzenlenebilir rakım</i></li>
+  <li><i>Hassas konum</i>: saniye cinsinden hassas konum süresi</li>
+  <li><i>GNSS uygulaması</i>: tercih edilen GNSS uygulaması {belirtilmemiş, Mobile Topographer, <i>GPX</i> Recorder, GPS Position, GPSTest, GPS Logger} [belirtilmemiş]</li>
+</ul>
+
+<hr style="height:1px;background-color:black;">
+
+<h3 id="accuracy">Doğruluk</h3>
+<ul>
+  <li><i>İvme toleransı</i>: atışların ivmesi için yüzde tolerans &gt; 0. [%1]</li>
+  <li><i>Manyetik alan toleransı</i>: atışların manyetik alanı için yüzde tolerans &gt; 0. [%1]</li>
+  <li><i>Manyetik eğim açısı (Dip) toleransı</i>: atışların manyetik eğim açısı için tolerans &gt; 0. [2.0&deg;]</li>
+  <li><i>Kardeş atış eşiği</i>: kardeş (sibling) atışlar için tolerans eşiği &gt; 0. [%5]</li>
+</ul>
+
+<hr style="height:2px;background-color:black;">
+
+<h2 id="sketching">Çizim</h2>
+<ul>
+  <!-- li>Drawing tool picker {recent, list, grid, triple grid}. [most-recent]</li -->
+  <!-- li><i>Corner drag</i>: enable corner-drag in <u>Drawing window</u> and <u>Overview window</u>. [no]</li -->
+  <li><i>Yakınlaştırma kontrolleri</i> {kapalı, geçici, kalıcı}. [kapalı]</li>
+  <li><i>Enine kesit Y-eşiği</i>: enine kesit yatay eşiği</li>
+  <li><i>Merkez hattı kontrolü</i>: istasyonların merkez hattına bağlı olup olmadığını kontrol et. [evet]</li>
+  <li><i>Ana hat açılım kontrolü</i>: ana hat açılımlarının ayarlanıp ayarlanmadığını kontrol et [evet]</li>
+  <li><i>Araç çubuğu boyutu</i>: son kullanılan araç sayısı {3, 4, 5, 6}. [4]</li>
+  <li><i>Araç çubuğu güncellemesi</i>: yeni araçların araç çubuğuna nasıl ekleneceği: başa koy, en eskisinin yerine koy veya en eskisini çıkarıp başa koy [en eskisinin yerine koy]</li>
+  <li><i>Çizim önbelleği</i> [evet]</li>
+</ul>
+
+<hr style="height:1px;background-color:black;">
+
+<h3 id="points">Noktalar</h3>
+<ul>
+  <li><i>Ölçeklenmeyen nokta simgeleri</i>: nokta simgeleri yakınlaştırılmaz [hayır]</li>
+  <li><i>Nokta araçları ölçeği</i> [1.2]</li>
+  <li><i>Etiket boyutu</i> [24 pxl]</li>
+  <li><i>Etiket ölçekleme</i> [hayır]</li>
+  <li><i>Kesit noktası kaydırması</i> [20 pxl]</li>
+</ul>
+
+<hr style="height:1px;background-color:black;">
+
+<h3 id="lines">Çizgiler</h3>
+<ul>
+  <li><i>Ölçeklenmeyen çizgi efektleri</i>: çizgi efektleri (ör. kuyu) yakınlaştırılmaz [hayır]</li>
+  <li><i>Çizgi kalınlığı</i>: çizim çizgi kalınlığı (Not: duvar çizgileri bunun iki katıdır). [1 pxl]</li>
+  <li><i>Çizgi stili ölçeği</i>: çizgi çizim stillerinin ölçek faktörü</li>
+  <li><i>Çizgi stili</i> {Bezier, ince, normal, kaba, basitleştirilmiş}. [normal]</li>
+  <li><i>Çizgi noktası aralığı</i>: çizgi noktaları arasındaki minimum mesafe. [10 pxl]</li>
+  <li><i>Kapalı çizgileri kapat</i>: "kapalı" türdeki çizgilerin kapatılıp kapatılmayacağı. [evet]</li>
+  <li><i>Eğim çizgisi l-boyutu</i>: kesit çizgileri "yön çentiği" boyutu [1,20]. Varsayılan 8 [x birim]</li>
+  <li><i>Kesit çizgisi çentik boyutu</i>: kesit çizgisi çentiğinin boyutu</li>
+  <!-- li><i>Section-points</i>: add <i>Therion</i> section-point to section-line. [yes]</li -->
+  <!-- li><i>Line join</i>: enable line join (closed lines cannot be joined)</li -->
+  <li><i>Alan sınırı görünürlüğü</i> alan sınırının varsayılan görünürlüğü [evet]</li>
+</ul>
+
+<hr style="height:1px;background-color:black;">
+
+<h3 id="sketch">Kroki</h3>
+<ul>
+  <li><i>Ölçüm çizgisi kalınlığı</i> [0.5,10]. [1 pxl]</li>
+  <li><i>İstasyon adı boyutu</i> [24 pxl]</li>
+  <li><i>Yeşil nokta boyutu</i>: yeşil noktaların yarıçapı [0.5,100]. [5 pxl]</li>
+  <!-- li><i>Selection radius</i> [24 pxl]</li -->
+  <!-- li><i>Eraser size</i> [36 pxl]</li -->
+  <!-- li><i>Shift sensitivity</i> [60 pxl]</li -->
+  <!-- li><i>Pointing tolerance</i>: pointing radius. [16 pxl]</li -->
+  <li><i>Yan ölçüm saydamlığı</i> [%80 opaklık]</li>
+</ul>
+
+<hr style="height:2px;background-color:black;">
+
+<h2 id="devices">Cihazlar</h2>
+<ul>
+  <li><i>Bluetooth</i>: başlangıçta BT'nin etkin olup olmadığını kontrol et. [evet]</li>
+  <li><i>Veri bağlantı modu</i>: {isteğe bağlı, sürekli, çoklu toplu}. [isteğe bağlı]</li>
+  <!-- li>Auto reconnect (in continuous mode). [yes]</li -->
+  <li><i>Yeni veri sayısı</i>: toplu indirmeden önce yeni veri sayısını al</li>
+  <li><i>Soket</i>: BT soket türü {normal, güvensiz}. [cihaza bağlı varsayılan]</li>
+  <!-- li><i>Z6 workaround</i>: enable Z6 data download workaround [yes]</li -->
+  <li><i>Otomatik eşleştirme</i> [evet]</li>
+  <li><i>Bağlantı geri bildirimi</i>: bağlantı durumu geri bildirim türü {yok, ses, titreşim} [yok]</li>
+  <li><i>Adsız cihazlar</i>: adsız cihazları elle ekle</li>
+</ul>
+
+<hr style="height:1px;background-color:black;">
+
+<h3 id="calibrations">Kalibrasyonlar</h3>
+<ul>
+  <li><i>Grup politikası</i>: varsayılan grup politikası {TopoDroid, PocketTopo). [TopoDroid]</li>
+  <li><i>Grup toleransı</i>: aynı gruptaki atışlar arasındaki tolerans. [40&deg;]</li>
+  <li><i>Algoritma hatası</i>: kalibrasyon algoritması sonlandırma hatası. [0.000001]</li>
+  <li><i>Algoritma yinelemeleri</i>: kalibrasyon maksimum yineleme sayısı. [200]</li>
+  <li><i>Uzak verileri indir</i>: uzak kalibrasyon verilerini hemen indir</li>
+  <li><i>Ham veriler</i>: kalibrasyon ham verilerini göster. {Yok, G-M Ondalık, G-M Hex, G Ondalık, G Hex, M Ondalık, M Hex} [Yok]</li>
+  <!-- li>Default calibration algorithm {auto,linear,non-linear}. [auto]</li -->
+  <!-- li>Parameters for the min-algo: alpha, beta, gamma, delta</li -->
+</ul>
+
+<hr style="height:2px;background-color:black;">
+
+<h2 id="3d_viewer">3B görüntüleyici</h2>
+<ul>
+  <li><i>Ufuk altı görünümler</i>: ufuk altı görünümlere izin ver [hayır].</li>
+  <li><i>İstasyon noktaları</i>: istasyonları her zaman göster [hayır].</li>
+  <li><i>İstasyon noktası boyutu</i>: istasyon noktalarının boyutu [8 pxl].</li>
+  <li><i>İstasyon metin boyutu</i>: istasyon metinlerinin boyutu [20 pts].</li>
+  <li><i>Seçim yarıçapı</i> [50 pxl]</li>
+  <li><i>Mesafe mesajı</i>: kutu yerine mesafe mesajı göster [hayır].</li>
+  <!-- li><i>Station dialog</i>: show station dialog instead of box [no].</li -->
+  <li><i>Üst ızgara</i>: ızgarayı modelin altı yerine üstünde göster [hayır].</li>
+  <li><i>Izgara kapsamı</i> [10 hücre]</li>
+  <li><i>Görünür adlar</i>: ölçüm gizli olsa bile istasyon adlarının her zaman görünür olup olmayacağı (Android 9 üzeri) [hayır]</li>
+</ul>
+
+<hr style="height:1px;background-color:black;">
+
+<h3 id="dem">DEM</h3>
+<ul>
+  <li><i>DEM tamponu</i>: ölçüm etrafındaki DEM tamponunun genişliği [200 m].</li>
+  <li><i>DEM maks. boyutu</i> lox dosyaları için [400 hücre]</li>
+  <li><i>DEM küçültme</i>: DEM küçültme modu. {alt örnekleme (subsample), kırpma (clip)} [alt örnekleme]</li>
+</ul>
+
+<hr style="height:1px;background-color:black;">
+
+<h3 id="wall_model">Duvar modeli</h3>
+<ul>
+  <li><i>Yan ölçüm kullanımı</i>: ayrıştırıcının yan ölçüm verilerini kullanma biçimi {yok, normal, enine kesit} [normal]</li>
+  <li><i>Tüm yan ölçümler</i>: Convex Hull modeli için tüm yan ölçümlerin kullanılıp kullanılmayacağı [evet].</li>
+  <li><i>İzdüşüm duvarlar</i>: normal düzleme izdüşürülmüş yan ölçümlerin kullanılıp kullanılmayacağı [hayır].</li>
+  <li><i>Yan ölçüm eşiği</i>: yan ölçüm-atış kosinüsünün minimum değeri (Hull modeli) [0.5].</li>
+  <li><i>Üçgenleri böl</i>: kesişen duvar üçgenlerinin bölünüp bölünmeyeceği (Convex Hull modeli) [evet].</li>
+  <li><i>Noktaları rastgeleleştir</i>: yan ölçümlere eklenen küçük rastgele vektör (Convex Hull modeli) [0.1 m].</li>
+  <li><i>Duvarları uzat</i>: duvar noktalarını ana hat boyunca küçük bir miktar kaydır (Convex Hull modeli) [0.1 m]</li>
+  <li><i>Powercrust Delta</i>: yakındakilerden çok fazla farklılık gösteren yan ölçümleri hariç tut (Powercrust modeli) [0.1 m].</li>
+  <!-- <li>Hull wall model
+    <ul>
+      <li><i>Project</i> splays on the normal plane [no]</li>
+      <li>Splay <i>threshold</i>: use only splays extending out of the shot (angle cosine) [0.5 ie 30&deg;]</li>
+    </ul>
+  </li>
+  <li>Convex hull wall model
+    <ul>
+      <li>All splays [yes]</li>
+      <li>Split intersecting <i>triangles</i> [yes]</li>
+      <li>Random <i>point shift</i> [0.1m]</li>
+      <li><i>Leg</i> stretch [0.1 m]</li>
+    </ul>
+  </li>
+  <li>Powercrust wall model
+    <ul>
+    <li><i>Delta</i> parameter</li>
+    </ul>
+  </li> -->
+</ul>
+
+<hr style="height:2px;background-color:black;">
+
+<h2 id="second_main">Ana - ikincil</h2>
+<ul>
+  <li><i>Tek geri tuşu</i>: pencerelerin tek geri tuşuyla kapatılıp kapatılmayacağı [hayır]</li>
+  <li><i>Gezinme çubuğu</i>: gezinme çubuğunun gizlenip yalnızca yukarı kaydırmayla gösterilmesi [hayır]</li>
+  <li><i>Paletler</i>: ek paletler menüsü [hayır]</li>
+  <li><i>Klavye</i>. Android varsayılan klavyesi yerine <a href="page_keypad.htm">ikincil klavyeleri</a> etkinleştir [hayır]</li>
+  <li><i>Klavye imleci yok</i> [evet]</li>
+  <li><i>Toplu ölçüm işlemleri</i></li>
+  <li><i>Paket günlüğü</i> [hayır]</li>
+  <li><i>Çizim düzenleme</i>: <i>Therion</i> th2 düzenleme [hayır]</li>
+  <li><i>AI anahtarı</i> (Gemini API anahtarı)</li>
+  <!-- li>Developer mode</li -->
+</ul>
+
+<hr style="height:1px;background-color:black;">
+
+<h3 id="second_survey_data">Ölçüm Verileri - ikincil</h3>
+<ul>
+  <li><i>Dalış modu</i></li>
+  <li><i>Atış düzenleme izni</i>: indirilen verilerin değiştirilmesine izin ver</li>
+  <li><i>Geri okuma kontrolü</i>: bir ana hattan sonraki ilk yan ölçümün ana hattın geri okuma kontrolü olarak kabul edilip edilmeyeceği (yalnızca yan ölçümlerden sonra ana hat alınan ileri politikada: başarısız geri okuma kontrolü mor renkle vurgulanır). [hayır]</li>
+  <li><i>Son atışlar</i>: son verilerin vurgulanması.</li>
+  <li><i>Son veri zaman aşımı</i></li>
+  <li><i>Kesirli açılım</i>: kesirli açılıma izin verilip verilmeyeceği. [hayır]</li>
+  <li><i>DistoX ters atış</i>: DistoX ters atışları için istasyonların yer değiştirilip değiştirilmeyeceği. [hayır]</li>
+  <li><i>Düzlem uydurma</i>: yan ölçümlere düzlem uydurmayı etkinleştir</li>
+  <li><i>Sensörler</i>: Android sensörlerini etkinleştir [hayır]</li>
+  <li><i>Poligon kapanması</i>: yok, normal, ağırlıklı, seçici, üçgenler [yok]</li>
+  <li><i>Poligon eşiği</i>: poligon seçici kapanma eşiği (poligon uzunluğunun yüzdesi)</li>
+  <li><i>Android pusula</i>: Android pusula/eğimölçeri etkinleştir</li>
+  <li><i>Atış yön zamanlayıcısı</i>: atış yönü zamanlayıcı geri sayımı. [10 sn]</li>
+  <li><i>Bip ses düzeyi</i>: atış yön zamanlayıcısı ve ana hat geri bildirimi için bip sesi düzeyi [10,%100]. [%50]</li>
+  <li><i>Bip süresi</i>: ana hat geri bildirimi için bip süresi [milisaniye]. [500]</li>
+  <li><i>Hatalı atışlar</i>: hatalı ana hat atışlarını atla (yalnızca uzunluk bakımından farklı olan atışlar)</li>
+  <li><i>Yan ölçüm istasyonu yeniden atama</i>: yeniden numaralandırmada atanmış yan ölçüm istasyonlarını koru</li>
+  <li><i>Yan ölçüm grup-yeniden adlandırma</i>: yan ölçüm grup-istasyon atamasını yalnızca ileri yönde yap</li> 
+</ul>
+
+<hr style="height:1px;background-color:black;">
+
+<h3 id="second_splay_data">Yan ölçüm verileri - ikincil</h3>
+<ul>
+  <li>Yan ölçüm sınıfları [hayır]</li>
+  <li>Yan ölçüm renklendirme: yok, renk seçici, renk paleti [yok]</li>
+  <li>Yan ölçüm plan görünümü eşiği. [80&deg;]</li>
+  <li>Yan ölçüm kesikli çizgi modu: yok, azimuta göre, eğime göre, görünüme göre. [yok]</li>
+  <li>Yan ölçüm kesikli çizgi eğim eşiği. [50&deg;]</li>
+  <li>Yan ölçüm kesikli çizgi azimut eşiği. [60&deg;]</li>
+  <li>Yan ölçüm kesikli çizgi açı eşiği. [60&deg;]</li>
+  <li>Kesikli yan ölçüm rengi</li>
+  <li>Noktalı yan ölçüm rengi</li>
+  <li>En son yan ölçümlerin rengi</li>
+</ul>
+
+<hr style="height:1px;background-color:black;">
+
+<h3 id="second_sketching">Çizim - ikincil</h3>
+<ul>
+  <li><i>Çizim kaydırma/ölçekleme</i> [hayır]</li>
+  <li><i>Çizim bölme/birleştirme</i> (böl, kopyala, dış hatlar, birleştir) [hayır]</li>
+  <li><i>Yalnızca kalemle (Stylus) çizim</i>: piksel cinsinden kalem X el dokunuşu için maksimum kalem boyutu. Sıfır yok say anlamına gelir [0]</li>
+  <li><i>Yedek sayısı</i>: çizim dosyası yedeklerinin sayısı [5]</li>
+  <li><i>Yedekleme aralığı</i>: yedekler arasındaki minimum süre [60 sn]</li>
+  <li><i>Kaydedilmiş istasyon</i>: kaydedilmiş istasyon renklendirmesini etkinleştir [hayır]</li>
+  <li><i>Yalnızca ana hat yenileme</i>: merkez hattını yalnızca yeni ana hatlarda güncelle [hayır]</li>
+  <li><i>Afin dönüşüm</i>: tam afin çizim dönüşümlerini etkinleştir [hayır]</li>
+  <li><i>Katmanlar</i>: tuval katmanlarını etkinleştir [hayır]</li>
+  <li><i>Milimetrik kağıt ölçeği</i></li>
+  <li><i>Eğik enine kesitler</i> [hayır]</li>
+  <li><i>Eğik izdüşüm</i>: maksimum eğik izdüşüm açısı [0&deg;]</li>
+  <li><i>Çizgi ucu kesme</i>: yalnızca kalemle çizerken çizgi uçlarından atılacak nokta sayısı [0]</li> 
+  <li><i>Ekrana sığdırma sınırı</i>: ekrana sığdırma minimum "ölçeği" [0.1]</li> 
+</ul>
+
+<hr style="height:1px;background-color:black;">
+
+<h3 id="second_lines">Çizgiler - ikincil</h3>
+<ul>
+  <li><i>Düzleştirme açısı</i> [45&deg;]</li>
+  <li><i>İnterpolasyon doğruluğu</i>: Bezier çizgileri için</li>
+  <li><i>Bezier köşe eşiği</i>: Bezier köşe algılama eşiği</li>
+  <li><i>Sadeleştirme nokta mesafesi</i>: sadeleştirme (weeding) için maks. nokta/parça mesafesi. [0.5 m]</li>
+  <li><i>Sadeleştirme parça uzunluğu</i>: metre cinsinden sadeleştirme için maks. parça uzunluğu. [2.0 m]</li>
+  <li><i>Sadeleştirme parça tamponu</i>: piksel cinsinden bir çizgi parçası etrafındaki tampon.</li>
+  <li><i>Çizgi/Alan yapıştırma (snap)</i> [hayır]</li>
+  <li><i>Parçaları yumuşat/düzleştir</i></li>
+  <li><i>Çizgileri düzleştir</i> [hayır]</li>
+  <!-- li><i>Line/area clipping</i> to outline [no]</li -->
+  <li><i>Yol çoklu seçimi</i>: çizgi-alan yolu çoklu seçimini etkinleştir.</li>
+  <!-- li><i>Composite actions</i>: enable line/area long-tap actions.</li -->
+</ul>
+
+<hr style="height:1px;background-color:black;">
+
+<h3 id="second_devices">Cihaz - ikincil</h3>
+<ul>
+  <li><i>BT takma adları</i>: ölçüm cihazları için BT takma adlarını elle ayarla.</li>
+  <li><i>adsız cihazlar</i> [hayır] </li>
+  <li><i>Bağlantı gecikmesi</i> [0 sn]</li>
+  <li><i>Çift Cihazlı ölçüm</i>: iki DistoX ile ölçümleri etkinleştir [hayır]</li>
+  <li><i>Veri beklemesi</i>: veri indirme sonrası bekleme [250 msn]</li>
+  <li><i>Veri hazır bekleme gecikmesi</i>: verinin hazır olması için bekleme gecikmesi [500 msn]</li>
+  <li><i>Lazer beklemesi</i> [2000 msn]</li>
+  <li><i>Atış beklemesi</i> [2000 msn]</li>
+  <li><i>Yazılım (Firmware) kontrolü</i>: donanım yazılımı tutarlılık kontrolü [evet]</li>
+  <li><i>BRIC modu</i>: BRIC veri indirme modu. {Yalnızca temel, Tüm bilgiler} [tümü]</li>
+  <li><i>BRIC sıfır atış</i>: BRIC sıfır uzunluklu atışların kaydedilip kaydedilmeyeceği [hayır]</li>
+  <li><i>BRIC indeksi</i>: BRIC indeksinin atış kimliği olarak kullanılıp kullanılmayacağı [hayır] </li>
+  <li><i>SAP5 bit-16 hatası</i> [evet]</li>
+</ul>
+
+<hr style="height:1px;background-color:black;">
+
+<h3 id="second_import_export">İçe/dışa aktarma - ikincil</h3>
+
+<ul>
+  <li><i>Sıkıştırılmış sembol dosyaları</i>: sembol dosyalarını zip arşivlerine kaydet/yükle</li>
+  <li><i>İçe aktarma veri modu</i></li>
+  <li><i>Otomatik enine kesitler</i>: çizim dışa aktarımlarına enine kesitleri ekle</li>
+  <li><i>İstasyonlar</i>: çizim dışa aktarımlarına istasyonları dahil et</li>
+  <li><i>LRUD yan ölçüm sayısı</i>: LRUD için kullanılan yan ölçüm sayısı [varsayılan yanlış]</li>
+  <li><i>Zip-paylaşım kategorisi</i>: kategorize edilmiş zip paylaşımı [varsayılan yanlış]</li> 
+</ul>
+
+LRUD sayısı yanlış (false) ise, LRUD hesaplamak için (toleranslar dahilindeki) tüm yan ölçümler kullanılır. Enine
+boyut, yan ölçüm izdüşümlerinin yatay veya düşey eksenlerdeki maksimum değerine ayarlanır.
+Tolerans içindeki bir yan ölçüm hem yatay hem de düşey boyutlar için dikkate alınabilir.<br>
+LRUD sayısı doğru (true) ise yalnızca toleransları karşılayan ilk dört yan ölçüm kullanılır ve tolerans içindeki
+bir yan ölçüm yalnızca düşey veya yatay boyutlar için kullanılır. Her boyut, kabul edilebilir ilk yan ölçümün
+değerine ayarlanır. Zaten ayarlanmış bir yönde yan ölçüm atışı yapılarak bir boyut sıfır değerinde bırakılabilir.<br>
+Varsayılan olarak toleranslar oldukça geniştir: düşey yönler için 0&deg; ve yatay yönler için 90&deg;.<br><p>
+  
+Zip paylaşımı, işlenmesini belirli uygulamalarla sınırlamak için kategorize edilebilir.
+Bu durumda uygulamanın SEND eylemini uygulaması ve TopoDroid kategorisi olan
+"com.topodroid.TDX.CATEGORY_SURVEY"i işlemesi gerekir.<br>
+Paylaşımı işleyebilecek bir uygulama yoksa işlem başarısız olur.<br>
+
+<hr style="height:2px;background-color:black;">
+
+<h2 id="settings_import_export">Ayarları içe/dışa aktar</h2>
+
+Ayarlar "settings.txt" dosyasına (TopoDroid özel klasöründe) dışa aktarılabilir.
+Bu, tüm ayarların değerlerini listeleyen bir metin dosyasıdır.<br>
+Ayarlar aynı dosyadan içe aktarılabilir. Tüm ayarların mı yoksa yalnızca işlevsel
+olanların mı içe aktarılacağını seçmek mümkündür.<br>
+Dosya ayrıştırılırken bir sorun çıkarsa ayarlar değiştirilmez.<br>
+Bazı arayüz ayarlarının (düğme boyutu gibi) etkili olması için uygulamanın yeniden başlatılması
+gerekir.<br><p>
+
+<!-- <div style="font-size:90%">
+Auto-walls
+<ul>
+<li>Wall type. [none]</li>
+<li>Plan splay clino</li>
+<li>Profile splay clino</li>
+<li>Minimum separation along the shot</li>
+<li>Concavity</li>
+<li>Point separation on the wall</li>
+</ul>
+</div><br> -->
+
+<!-- 3D modeling
+<ul>
+<li>3D model enable [no]</li>
+<li>Splay <i>buffer</i> (unused) [2]</li>
+</ul><br><p> -->
+
+</body></html>

@@ -1,0 +1,769 @@
+<html><body>
+<h3>[13] İÇE AKTARMA VE DIŞA AKTARMA</h3>
+İşiniz bittiğinde, mağara haritalarını tamamlamak üzere ölçüm verilerini ve krokileri tercih ettiğiniz biçimde dışa aktarın ve dışa aktarılan dosyaları bilgisayarınıza aktarın.<br><p>
+
+Ölçüm verileri ve zip arşivi <u>Ölçüm Bilgisi penceresinden</u> dışa aktarılır.<br>
+Ölçüm krokileri <u>Çizim penceresinden</u> (tek kroki) ve <u>Genel Bakış penceresinden</u> (bir görünümdeki tüm krokiler tek dosyada) dışa aktarılır.<br><p>
+
+TopoDroid zip arşivleri "TopoDroid" klasörünün <i>zip</i> alt klasöründe saklanır.<br><p>
+
+Dışa aktarılan veri ve kroki dosyaları ölçüm klasörünün <i>out</i> alt klasöründe saklanır.<br><p>
+
+3D modellerin dışa aktarılacağı hedef dosya, sistem dosya yöneticisi ile seçilir.<br><p>
+
+<!--
+File for survey import are searched in the <i>import</i> folder.<br>
+Zip archives for import are searched in the <i>zip</i> folder.<br><p>
+
+<b>Default export formats</b><br>
+TopoDroid has two settings to set a default export format for the survey data and one for the sketches.
+By default these are both set to "none", ie, no export.
+<br><p>
+
+When the default survey data export format is set, TopoDroid exports the survey data in that format before creating a zip archive, so that the export is included in the archive.<br><p>
+
+When the default sketch export format is set, the sketches are exported in this format whenever they are closed from the <u>Drawing window</u>.<br>
+For  <i>cSurvey</i> x-sections are saved as PNG images.<br><p>
+-->
+
+<h4>ZIP ARŞİVLERİ ".zip"</h4>
+Güvenlik için bir TopoDroid zip arşivi oluşturun ve bilgisayarınıza aktarın.
+Zip arşivi ölçümünüzün tam bir yedeğidir ve ölçüm verileri ile diğer bilgileri veritabanına geri yüklemek için gerekli komutu içerir.
+Ölçümü başka bir Android cihazdaki TopoDroid'e aktarmak için bunu kullanabilirsiniz.<br><p>
+
+Zip arşivleri <u>Ölçüm Bilgisi penceresindeki</u> "Dışa Aktar" menüsünden dışa aktarılır.<br>
+
+Bir zip arşivi dışa aktarılırken, hemen ardından paylaşmak üzere ilgili kutuyu işaretleyebilirsiniz.
+Dışa aktarılan zip arşivlerini işlemek için özel bir uygulamanız varsa, "category" değerini belirterek varsayılan sistem paylaşım uygulamalarını geçersiz kılabilir ve bu uygulamanın çağrılmasını sağlayabilirsiniz.<br><p>
+
+Zip arşivleri, mevcut TopoDroid çalışma klasörünün <i>zip</i> alt klasöründe saklanır.<br>
+Zip arşivinin adı ölçüm adıdır.<br>
+Varsayılan olarak, arşiv yeniden dışa aktarıldığında zip dosyasının üzerine yazılır.
+Kullanıcı <i>Üzerine Yaz</i> kutusunun işaretini kaldırırsa zip dosyalarının üzerine yazılmaz ve zip dosya adı ölçüm adının ardından bir sayı gelecek şekilde oluşturulur.<br><p>
+
+Zip arşivleri <u>Ana penceredeki</u> "İçe Aktar" düğmesi ile içe aktarılır.<br><p>
+
+Zip dosyası TopoDroid'dekinden çok eski veya daha yeni bir veritabanı sürümüne sahipse zip içe aktarımı başarısız olur.
+Hata kodları şunlardır:
+<ul>
+<li>1: G/Ç (IO) hatası</li>
+<li>2: zip TopoDroid sürümü çok eski</li>
+<li>3: zip veritabanı sürümü çok eski</li>
+<li>4: zip veritabanı sürümü çok yeni</li>
+<li>5: ölçüm adı dosya adından farklı</li>
+<li>6: ölçüm zaten mevcut</li>
+<li>7: veritabanı açılamadı</li>
+<li>8: zip SQL hatası</li>
+<li>9: sayı biçimi hatası</li>
+<li>10: manifest biçimi hatası</li>
+<li>11: manifest bulunamadı</li>
+<li>12: manifest G/Ç (IO) hatası</li>
+<li>13: beklenmeyen hata</li>
+</ul><br><p>
+
+Not: İlgili ayar etkinleştirilmedikçe özel yan ölçüm (splay) renkleri içe aktarılmaz.
+<br><p>
+
+<a href="page_import.htm">Ölçüm verisi içe aktarma</a><br><p>
+
+<h4>ÖLÇÜM VERİSİ DIŞA AKTARMA</h4>
+TopoDroid, ölçüm verilerini şu mağara programı biçimlerine dışa aktarır:
+<ul>
+<li><a href="#compass"><i>Compass</i></a> ".dat"</li>
+<li><a href="#csurvey"><i>cSurvey</i></a> ".csx"</li>
+<li><a href="#survex"><i>Survex</i></a> ".svx"</li>
+<li><a href="#therion"><i>Therion</i></a> ".th"</li>
+<li><a href="#trobot"><i>TopoRobot</i></a> ".text"</li>
+<li><a href="#vtopo"><i>VisualTopo</i></a> ".tro", ".trox"</li>
+<li><a href="#walls"><i>Walls</i></a> ".srv"</li>
+<li><a href="#winkarst"><i>WinKarst</i></a> ".sur"</li>
+<!-- li><a href="#ghtopo"><i>GHTopo</i></a></li -->
+<li><a href="#polygon"><i>Polygon</i></a> ".cave"</li>
+<li><a href="#topo"><i>Topo</i></a> ".cav"</li>
+</ul>
+
+Ayrıca ölçüm verilerini şu biçimlerde de dışa aktarır:
+<ul>
+<li><a href="#csv"><i>CSV</i></a> ".csv"</li>
+<li><a href="#dxf"><i>DXF</i></a> ".dxf"</li>
+<li><a href="#kml"><i>KML</i></a> ".kml"</li>
+<li><a href="#gpx"><i>GPX</i> izi</a> ".gpx"</li>
+<li><a href="#shp"><i>shapefile</i></a> ".shz"</li>
+</ul>
+Ölçüm coğrafi olarak konumlandırılmamışsa (jeoreferanssızsa) ölçüm verileri son üç biçimde dışa aktarılamaz.
+<br><p>
+
+Coğrafi konum noktaları enlem-boylam [ondalık derece] ve ortalama deniz seviyesinden yükseklik [m] koordinatlarıyla dışa aktarılır.<br>
+Yatay/Düşey (H/V) yan ölçümler dışa aktarımlarda normal yan ölçüm olarak işlenir.<br><p>
+
+Ölçüm verisi dışa aktarma iletişim kutusu, yalnızca "İçe/Dışa Aktarma" ayarlarının "ETKİNLEŞTİR" (ENABLE) alt kümesinde etkinleştirilmiş biçimleri gösterir.<br><p>
+
+<i>Dışa aktarılan veriyi/dosyayı etkileyen ayarlar her dışa aktarma biçimi için listelenmiştir.</i><br><p>
+
+Dışa aktarılan dosya, <i>Paylaş</i> onay kutusu işaretlenerek doğrudan paylaşılabilir.<br><p>
+
+
+Aşağıdaki dışa aktarma biçimleri artık desteklenmemektedir:
+<ul>
+<li><a href=""><i>Grottolf</i></a></li>
+<li><a href=""><i>GHTopo</i></a></li>
+<li><a href=""><i>PocketTopo</i></a></li>
+<li><a href="">PLT dosyası (<i>OziExplorer</i>)</a></li>
+<li><a href=""><i>GeoJSON</i></a></li>
+</ul>
+<br><p>
+
+<b id="compass"><i>Compass</i></b> ".dat"<br>
+<i>Compass</i> veri dosyaları hem içe aktarmada hem de dışa aktarmada desteklenir.<br>
+Desteklenen veri biçimleri "normal" ve "dalma" (diving) biçimleridir.<br>
+Veri birimleri 'fit' (feet) ve 'derece'dir (TopoDroid içinde metre ve dereceye dönüştürülür).<br>
+İçe aktarılan azimutlar "dat" dosyasında belirtilen manyetik sapma ile düzeltilir ve TopoDroid ölçümünün manyetik sapması 0 olarak ayarlanır.<br><p>
+
+Ayarlar:<ul style="margin-top=0">
+<li><u>İstasyon ön eki</u>: ön ek ayarlanmışsa istasyon adlarının başına eklenir</li>
+<li><u>Yan ölçümler (Splays)</u>: dışa aktarıma yan ölçümlerin dahil edilip edilmeyeceği</li>
+<li><u>L/R takası</u>: SOL ve SAĞ değerlerinin yer değiştirilip değiştirilmeyeceği</li>
+</ul>
+<br><p>
+
+İstasyon ön eki herhangi bir metin olabilir.
+Varsayılan olarak ölçüm adıdır.
+<br><p>
+
+<b id="csurvey"><i>cSurvey</i></b> ".csx"<br>
+<i>cSurvey</i> dışa aktarma dosyaları <i>cSurvey</i> v. 1.20 veya daha yeni bir sürüm gerektirir.<br>
+<u>Ölçüm Bilgisi penceresinden</u> yapılan <i>cSurvey</i> dışa aktarımı yalnızca ölçüm verilerini içerir ve herhangi bir kroki barındırmaz.<br>
+Kroki (hem plan hem de kesit) içeren bir <i>cSurvey</i> dışa aktarımı yapmak için <u>Çizim penceresinden</u> dışa aktarma yapmalısınız.
+<br><p>
+
+<i>cSurvey</i> dışa aktarımı ölçüm notlarını içerir.<br>
+<!-- Warning: any single line "</note>" is skipped -->
+Ayrıca kalibrasyon kontrol atışlarını da içerir ve medya dosyalarını (ses kayıtları ve fotoğraf) kapsayabilir.<br><p>
+
+Ayarlar:<ul style="margin-top=0">
+<li><u>istasyon ön eki</u>: istasyon adlarının başına ölçüm adının eklenip eklenmeyeceği</li>
+<li><u>medya dışa aktarımı</u>: dışa aktarıma medyanın dahil edilip edilmeyeceği</li>
+</ul><p>
+
+
+<b id="survex">Survex</b> ".svx"<br>
+<i>Survex</i> veri dosyaları hem içe aktarmada hem de dışa aktarmada desteklenir.<br>
+İçe aktarılan azimutlar Survex dosyasında belirtilen manyetik sapma ile düzeltilir ve TopoDroid ölçümünün manyetik sapması 0 olarak ayarlanır.<br><p>
+
+Ölçüm verileri <i>Survex</i> dosyası olarak dışa aktarılabilir.<br>
+Veri birimleri kullanıcı seçeneklerini takip eder.<br><p>
+
+TopoDroid ekip metni varsayılan olarak yorum satırı şeklinde listelenir.<br>
+"Ekip adları" ayarı "Düz metin" (Text plain) dışında bir değere ayarlanmışsa, TopoDroid ekibi ayrıştırılır ve Survex <i>team</i> komutlarına bölünür.<br><p>
+
+Ayarlar:<ul style="margin-top=0">
+<li><u>satır sonu</u>: Linux veya Windows olabilir</li>
+<li>yan ölçüm atışları için <u>adlandırılmış HEDEF (TO) istasyonu</u> (HEDEF adı, KAYNAK istasyonuna bir harf eklenerek oluşturulur)</li>
+<li>dışa aktarıma <u>LRUD</u> ekle</li>
+<li>Survex "cs out" <u>EPSG</u> numarası</li>
+</ul><p>
+
+<b id="therion">Therion</b> ".th"<br>
+<i>Therion</i> veri dosyaları hem içe aktarmada hem de dışa aktarmada desteklenir.<br>
+İçe aktarılan azimutlar Therion dosyasında belirtilen manyetik sapma ile düzeltilir ve TopoDroid ölçümünün manyetik sapması 0 olarak ayarlanır.<br><p>
+
+Ölçüm verileri "normal" veri biçimi kullanılarak <i>Therion</i> biçiminde dışa aktarılır.<br>
+TopoDroid ölçüm adı, alt çizgi '_' karakterleri boşlukla değiştirilerek <i>Therion</i> mağara adı olarak kullanılır.<br>
+Veri birimleri kullanıcı seçeneklerini takip eder.<br><p>
+
+TopoDroid ekip metni varsayılan olarak yorum satırı şeklinde listelenir.<br>
+"Ekip adları" ayarı "Düz metin" dışında bir değere ayarlanmışsa, TopoDroid ekibi ayrıştırılır ve <i>Therion</i> <i>team</i> komutlarına bölünür.<br><p>
+
+İstasyon açıklamaları ve işaretleri (sabit, boyalı) merkez hattı verilerinden önce gelir.<br>
+X-yan ölçümleri "-" (tire) istasyonu ile, diğerleri "." (nokta) istasyonu ile dışa aktarılır.<br>
+Yorumlu atışlar yorum (#) altında dışa aktarılır.<br><p>
+
+Atış açıklamaları, verilerden sonra başına '#' konularak atış satırına eklenir.<br><p>
+
+Uzatma (extend) için herhangi bir ana hattan önce flag değeri "left", "right" veya "vert" olmak üzere "extend &lt;flag&gt;" sözdizimi kullanılır. Uzatması olmayan yan ölçümler için TopoDroid, geçerli bir <i>Therion</i> komutu olmadığından yorum olarak "# extend auto" yazar.<br><p>
+
+Kesirli uzatma <i>Therion</i> v. 5.2.2'den beri desteklenmektedir ve ayarlanmışsa dışa aktarılır.<br><p>
+
+Sabit nokta koordinatları (boylam, enlem ve deniz seviyesinden yükseklik) yorum satırı olarak dışa aktarılır.
+Noktanın özel CRS koordinatları varsa, başına CRS adı eklenerek bunlar da dahil edilir.<br><p>
+
+Ayrıca th2 dosyalarının "input" komutları ve her pafta (scrap) için harita tanımları dosyanın sonuna yorum olarak eklenir.
+<i>Therion</i>'un <i>PDF</i> çıktısında çizimleri elde etmek için bunların yorum işaretleri kaldırılmalıdır.<br><p>
+
+<i>Therion</i> dışa aktarımı kalibrasyon kontrol atışlarını yorum olarak içerir.<br><p>
+
+Ayarlar:<ul style="margin-top=0">
+<li><u>Therion thconfig</u>: etkinleştirilirse <i>Therion</i> yapılandırma komutlarını içeren basit bir thconfig dosyası oluşturulur.</li>
+<li><u>Therion haritaları</u>: etkinleştirilirse "map" komutları merkez hattından önce yerleştirilir.</li>
+<li>dışa aktarıma <u>LRUD</u> ekle</li>
+</ul><p>
+
+<u>thconfig</u><br>
+Bu seçenekle TopoDroid bir <i>Therion</i> yapılandırma dosyası dışa aktarır.
+Bu dosya plan ve açılmış kesit haritalarının PDF'ini oluşturmak için gerekli yapılandırma komutlarını içerir.<br>
+Dışa aktarılan dosya üzerinde <i>Therion</i> çalıştırmak basit bir <i>PDF</i> haritası üretir.<br><p>
+
+
+TopoDroid'in <i>Therion</i> veri sözdizimini ayrıştırması oldukça sınırlıdır. Yalnızca "normal" biçimdeki veriler anlaşılır.
+<i>Therion</i> veri komutlarından "units", "flag", "extend", "mark" ve "station" desteklenir.<br>
+Sabit noktalar ("fix") ayrıştırılır ancak "cs" desteklenmediği için dikkate alınmaz.<br><p>
+
+
+<b id="trobot">TopoRobot</b> ".text"<br>
+<i>TopoRobot</i> veri dosyaları hem içe aktarmada hem de dışa aktarmada desteklenir.<br>
+İçe aktarılan azimutlar TopoRobot dosyasında belirtilen manyetik sapma ile düzeltilir ve TopoDroid ölçümünün manyetik sapması 0 olarak ayarlanır.<br><p>
+
+Ölçüm verileri <i>TopoRobot</i> dosyası olarak dışa aktarılabilir. <i>TopoRobot</i> istasyon adlandırma politikası seçilmiş olmalıdır. İstasyon adları <i>TopoRobot</i> "seri.numara" kuralına uyuyorsa bunlar kullanılır.<br><p>
+
+<i>TopoRobot</i> dışa aktarımında uzantı dahil <u>dosya adı</u> dışa aktarma iletişim kutusunda belirtilebilir.
+Dosya adı yalnızca alfabetik karakterler (a-z, A-Z) ve rakamlar (0-9) içerebilir.
+8 karakterden uzunsa ilk sekiz karaktere kırpılır.
+Dosyadaki ölçüm adı, uzantısız dosya adıdır.<br>
+Dışa aktarılacak <u>ilk atışın</u> dizini belirtilerek dışa aktarım verilerin son bölümüyle de sınırlandırılabilir.<br><p>
+
+Ayarlar:<ul style="margin-top=0">
+<li><i>İstasyon ön eki</i>: ayarlanırsa istasyon adlarının başına ölçüm adı eklenir</li>
+</ul><br><p>
+
+
+<b id="vtopo">VisualTopo</b> ".tro", ".trox"<br>
+<i>VisualTopo</i> veri dosyaları hem içe aktarmada hem de dışa aktarmada desteklenir.<br>
+İçe aktarılan azimutlar VisualTopo dosyasında belirtilen manyetik sapma ile düzeltilir ve TopoDroid ölçümünün manyetik sapması 0 olarak ayarlanır.<br><p>
+
+Etkinleştirilirse <i>VisualTopo</i> yan ölçümleri dahil edilir.<br>
+Varsayılan olarak LRUD değerleri HEDEF (TO) istasyonundadır, ancak KAYNAK (FROM) istasyonuna ayarlanabilir.<br>
+Veri birimleri 'metre' ve 'derece'dir.<br>
+<i>Dalma</i> (diving) veri modundaki ölçümler "trox" biçiminde dışa aktarılır.<br><p>
+
+Ayarlar:<ul style="margin-top=0">
+<li><u>Tro</u> eski biçim. Varsayılan olarak veriler "trox" biçiminde kaydedilir</li>
+<li><u>Yan ölçümler (Splays)</u>: dışa aktarıma yan ölçümlerin dahil edilip edilmeyeceği</li>
+<li><u>KAYNAK (FROM) istasyonunda LRUD</u></li>
+<li><u>İstasyon ön eki</u>: ayarlanırsa istasyon adları bir seri ile nitelendirilebilir. Varsayılan olarak seri, ölçüm adıdır</li>
+<li><u>Faverjon</u>: serinin son ek yerine ön ek olup olmayacağı.</li>
+</ul>
+<br><p>
+
+<b id="walls">Walls</b> ".srv"<br>
+<i>Walls</i> veri dosyaları hem içe aktarmada hem de dışa aktarmada desteklenir.<br>
+İçe aktarılan azimutlar Walls dosyasında belirtilen manyetik sapma ile düzeltilir ve TopoDroid ölçümünün manyetik sapması 0 olarak ayarlanır.<br><p>
+
+Ölçüm verileri <i>Walls</i> dosyası olarak dışa aktarılabilir (kısmen test edilmiştir).<br>
+Veri birimleri kullanıcı seçeneklerini takip eder.<br>
+"<i>Walls</i> yan ölçümleri" ayarı etkinse yan ölçüm atışları "adlandırılmış" yan ölçümler olarak dışa aktarılır (<i>Compass</i>'ta olduğu gibi).
+Aksi takdirde "anonim nokta atışları" (duvar atışları) olarak dışa aktarılır.<br>
+<p>
+
+Ayarlar:<ul style="margin-top=0">
+<li><u>Walls yan ölçümü</u>: yan ölçümlerin yan ölçüm atışı ("12 12-1") olarak mı yoksa duvar atışı ("12 -") olarak mı dışa aktarılacağı.</li>
+</ul>
+<br><p>
+
+<b id="winkarst">WinKarst</b> ".sur"<br>
+Ölçüm verileri <i>WinKarst</i> dosyası olarak dışa aktarılabilir (test edilmemiştir).<br><p>
+
+Ayarlar:<ul style="margin-top=0">
+<li><u>İstasyon ön eki</u>: istasyon ön eki ayarlanmışsa istasyon adlarının başına eklenir</li>
+</ul>
+<br><p>
+  
+İstasyon ön eki herhangi bir metin olabilir.
+Varsayılan olarak ölçüm adıdır.
+<br><p>
+
+<!--
+<b id="ptopo">PocketTopo</b> ".top"<br>
+TopoDroid supports <i>PocketTopo</i> only in import.<br><p>
+
+<i>PocketTopo</i> export contains only the survey data.<br><p>
+If the station naming policy is set to "<i>TopoRobot</i>" and the station names follow <i>TopoRobot</i> convention "series.number"
+these are used in the export, otherwise the names are converted to numbers.
+Alphabetic characters are replaces each character with two digits. More precisely 'a' goes to '00', 'b' to '01' and so on, 'A' to '50', 'B' to '51', and so on. Every other character (i.e., non-alphanumeric) goes to '99'.<br><p>
+
+
+The "outline" and "profile" sketches are imported.
+<i>PocketTopo</i> uses only a few colors to differentiate line types.
+Therefore a <a href="page_pt_cmap.htm">mapping</a> from colors to TopoDroid types is used. The mapping can be changed through a setting.<br><p>
+
+It may happen that the imported sketch is not aligned with the survey data. In this case you can shift the sketch in the
+<u>Drawing window</u>, to fit the centerline.<br><p>
+-->
+
+<b id="polygon">Polygon</b> ".cave"<br>
+TopoDroid ölçüm verilerini <i>Polygon</i> biçiminde dışa aktarabilir.
+Sabit noktalar enlem-boylam olarak dışa aktarılır.<br>
+Dışa aktarırken yan ölçümleri LRUD verisine dönüştürmeyi, S_xx biçiminde numaralandırmayı veya HEDEF (TO) noktasının adına - işareti eklemeyi seçebilirsiniz.<br><p>
+
+
+<!--
+<b id="ghtopo">GHTopo</b> ".gtx"<br>
+TopoDroid can export survey data in <i>GHTopo</i> format (partially tested).<br><p>
+-->
+
+<!--
+<b id="grottolf">Grottolf</b> ".grt"<br>
+TopoDroid can export survey data in <i>Grottolf</i> format (untested).
+If the first station has geographical coordinates these are exported, otherwise local coordinates are used.
+The profile at the stations are computed by projecting the splay shots onto a vertical plane perpendicular to the
+leg.<br><p>
+-->
+
+
+<b id="topo">Topo</b> ".cav"<br>
+Ölçüm verileri <i>Topo</i> dosyası olarak dışa aktarılabilir.<br><p>
+
+Ayarlar ("Survex" ayarları altında):<ul style="margin-top=0">
+<li><u>satır sonu</u>: Linux veya Windows olabilir</li>
+</ul><p>
+
+
+<b id="csv">CSV</b> ".csv"<br>
+Ölçüm verileri virgülle ayrılmış alanlardan oluşan bir kayıt listesi olarak dışa aktarılabilir:
+<ul style="margin-top=0">
+<li>"kaynak" (from) ve "hedef" (to) istasyonlar</li>
+<li>mesafe, azimut, eğim</li>
+<li>bayrak (L yineleme, S yüzey, C yorumlu)</li>
+</ul><br>
+Atış açıklamaları dışa aktarılmaz. Veri listesinin başına kısa bir başlık eklenir.<br>
+
+Ölçümün tam verileri <i>CSV</i> biçiminde dışa aktarılabilir. Bu durumda her kayıt (satır) şunları içerir:
+<ul style="margin-top=0">
+<li>atış kimliği (shot id)</li>
+<li>"kaynak" (from) ve "hedef" (to) istasyonlar</li>
+<li>mesafe, azimut, eğim, yuvarlanma (roll)</li>
+<li>ivme, manyetik alan, eğim açısı (dip)</li>
+<li>zaman damgası, tür (cihaz veya manuel), cihaz adresi</li>
+<li>uzatma (extend), bayrak, ana hat türü (leg_type), durum, açıklama</li>
+<li>ham değerler</li>
+</ul><br>
+Tam veri dışa aktarımında ana hat atışlarının ortalaması alınmaz, ayrı ayrı dışa aktarılır.<br><p>
+
+Ayarlar:<ul style="margin-top=0">
+<li><u>tam veri</u>: tam verilerin dışa aktarılıp aktarılmayacağı</li>
+<li><u>ayırıcı</u>: alan ayırıcı (virgül, dikey çizgi veya sekme)</li>
+<li><u>EOL</u>: kayıt ayırıcı (Linux veya Windows)</li>
+</ul><br><p>
+
+
+<b id="dxf">DXF</b> ".dxf"<br>
+Ölçüm verileri şu katmanlarla 3B <i>DXF</i> olarak dışa aktarılır:
+<ul style="margin-top=0">
+<li>istasyonlar (stations)</li>
+<li>ana hatlar (legs)</li>
+<li>yan ölçümler (splays)</li>
+</ul><br>
+Veriler manyetik sapma ile düzeltilir.<br><p>
+
+Ayarlar:<ul style="margin-top=0">
+<li>Yan ölçüm <u>uç noktaları</u>: etkinleştirilirse çarpı ile işaretlenir</li>
+</ul><br><p>
+
+<!--
+<b id="plt">PLT</b> ".plt"<br>
+Survey data can be exported as track file (<i>OziExplorer</i>) if you have georeferenced a station.
+If the survey contains disjoint pieces, the track file includes all the pieces with a georeferenced station.
+Data are corrected with the magnetic declination.<br><p>
+-->
+
+<b id="kml">KML</b> ".kml"<br>
+En az bir istasyonu coğrafi olarak konumlandırdıysanız ölçüm verileri <i>KML</i> dosyası (<i>Keyhole Markup Language</i>) olarak dışa aktarılabilir.
+Ölçüm birbirinden kopuk parçalar içeriyorsa, <i>KML</i> dışa aktarımı coğrafi konumlu istasyona sahip tüm parçaları içerir.
+Veriler manyetik sapma ile düzeltilir.<br><p>
+
+Ayarlar:<ul style="margin-top=0">
+<li><u>istasyonlar</u></li>
+<li><u>yan ölçümler</u></li>
+</ul>
+<br><p>
+
+<!--
+<b id="geojson">GeoJSON</b> ".json"<br>
+Survey data can be exported as <i>GeoJSON</i> file (<i>RFC 7946</i>) if you have georeferenced at least a station.
+Shots are exported as <i>LineString</i>, stations as <i>Point</i>.
+If the survey contains disjoint pieces, the <i>GeoJSON</i> export includes all the pieces with a georeferenced station.
+Data are corrected with the magnetic declination.<br><p>
+
+Settings:<ul style="margin-top=0">
+<li><u>stations</u></li>
+<li><u>splays</u></li>
+</ul>
+<br><p>
+-->
+
+<b id="gpx">GPX izi</b> ".gpx"<br>
+<i>GPX</i> dışa aktarımı istasyonları (yol noktaları olarak) ve merkez hattını (iz olarak) içerir.<br>
+Veri koordinat sistemi WGS-84 coğrafi sistemidir.
+<br><p>
+
+
+<b id="shp">Shapefile</b> ".shz"<br>
+Ölçüm verileri shapefile olarak dışa aktarılabilir.
+İstasyonlar için bir shapefile ve atışlar (hem ana hatlar hem de yan ölçümler) için bir shapefile oluşturulur.
+Ölçüm birbirinden kopuk parçalar içeriyorsa, coğrafi konumlu istasyona sahip her parça için bir shapefile dışa aktarılır.
+Veriler manyetik sapma ile düzeltilir.
+Her shapefile dört dosyadan oluşur: ".shp" uzantılı veri dosyası, ".shx" dizin dosyası, ".dbf" öznitelik dosyası ve karakter kodlamasını belirten ".cpg" dosyası.
+Coğrafi konumlu istasyon koordinatları yalnızca coğrafi WGS84 ise veya UTM'ye dönüştürüldüyse, her shapefile'ın bir ".prj" dosyası da olur.
+Dosyalar zip ile sıkıştırılır ve zip dosyası ".shz" uzantısıyla kaydedilir.
+<br><p>
+
+En az bir istasyonu coğrafi olarak konumlandırdıysanız ve dışa aktarma iletişim kutusunda ilgili onay kutusunu işaretlediyseniz, veriler WGS84 referans sisteminde ve manyetik sapma ile düzeltilerek dışa aktarılır.<br>
+Aksi takdirde veriler yerel koordinatlarda dışa aktarılır ve manyetik sapma düzeltmesi uygulanmaz.<br><p>
+
+"stations" DBF dosyası yalnızca "name" alanını içerir.<br><p>
+
+"shots" DBF dosyası şu alanları içerir:
+<ul style="margin-top=0">
+<li><i>type</i>: "leg" veya "splay"</li>
+<li><i>from</i> istasyonu</li>
+<li><i>to</i> istasyonu (yan ölçümler için "-")</li>
+<li>onaltılık (hex) olarak atış <i>bayrağı (flag)</i>: 1-yüzey, 2-yineleme, 4-yorumlu</li>
+<li>atış <i>açıklaması (comment)</i></li>
+</ul><br>
+
+Ayarlar:<ul style="margin-top=0">
+<li><u>istasyonlar</u>: istasyonların dışa aktarılıp aktarılmayacağı</li>
+<li><u>yan ölçümler</u>: yan ölçümlerin dahil edilip edilmeyeceği</li>
+</ul><br><p>
+
+
+
+<h4>KROKİ DIŞA AKTARMA</h4>
+
+TopoDroid, ölçüm krokilerini şu biçimlere dışa aktarır:
+<ul>
+<li><a href="#csx">cSurvey</a> ".csx"</li>
+<li><a href="#th2">Therion</a> ".th2"</li>
+<li><a href="#xvi">xtherion</a> ".xvi"</li>
+<li><a href="#dxf2">DXF</a> ".dxf"</li>
+<li><a href="#svg">SVG</a> ".svg"</li>
+<li><a href="#pdf">PDF dosyası</a> ".pdf"</li>
+<li><a href="#shp2">shapefile</a> ".shz"</li>
+<!-- li><a href="#tunnel">Tunnel</a></li -->
+</ul>
+
+Aşağıdaki kroki dışa aktarma biçimleri artık desteklenmemektedir:
+<ul>
+<li><a href="">PNG görüntüsü</a></li>
+<li><a href="">Cave3D</a></li>
+</ul>
+<br><p>
+
+Kroki penceresinin ve genel bakış penceresinin ekran görüntüleri ses açma düğmesi ile alınabilir.
+Ekran görüntüleri ölçümün <i>out</i> klasörüne kaydedilir.<br><p>
+
+
+<b id="csx">cSurvey</b> ".csx"<br>
+<i>cSurvey</i> dışa aktarma dosyaları <i>cSurvey</i> v. 1.20 veya daha yeni bir sürüm gerektirir.<br>
+Bu dışa aktarımlar hem plan hem de kesit krokilerinin yanı sıra ölçüm verilerini de içerir.
+"Kesit" (section) noktaları tanımlandığında kesit çizimleri ilgili noktaya eklenir.<br>
+
+<i>cSurvey</i> "cave" özniteliği ölçüm adıyla, "branch" özniteliği ise kroki adıyla ('p' veya 's' son eki olmadan) ayarlanır.
+Merkez hattı ana hatları, yan ölçümler ve kroki öğeleri bu öznitelikleri paylaşır.<br><p>
+
+Ölçümünüzde yalnızca tek bir kroki varsa bu, çalışmanızın tam bir dışa aktarımıdır (enine kesitler hariç).
+Ölçümde birden fazla kroki varsa, her krokiyi ayrı ayrı dışa aktarmalı ve dışa aktarımları <i>cSurvey</i> ile birleştirmelisiniz.<br><p>
+
+Kroki öğeleri uygun <i>cSurvey</i> katmanlarına dağıtılır.<br><p>
+
+Ayarlar:<ul style="margin-top=0">
+<li><u>istasyon ön eki</u>: istasyon adlarına ön ek eklenip eklenmeyeceği</li>
+<li><u>çizgi-nokta aralığı</u>: düzgün çizgilerdeki ara değerleme noktaları arasındaki maksimum mesafe</li>
+</ul><p>
+
+<b id="th2">Therion</b> ".th2"<br>
+Krokiler, <u>Çizim penceresinden</u> dışa aktarılırsa dosya başına bir kroki olarak, <u>Genel Bakış penceresinden</u> dışa aktarılırsa aynı görünüme (plan veya açılmış kesit) sahip tüm krokileri içeren tek bir dosya olarak <i>Therion</i> biçiminde dışa aktarılır. İkincisinde her kroki için bir pafta (scrap) bulunur ve otomatik "kesit" noktaları etkinse enine kesit paftaları da dahil edilir.
+<br><p>
+
+<i>Therion</i> <i>pafta (scrap)</i> adları ölçüm adı, kroki adı ve plan için 'p' ya da kesit için 's' son ekinden oluşur.<br>
+Çok paftalı krokilerde ilkinden sonraki paftaların <i>Therion</i> <i>scrap</i> adlarının sonuna 1'den başlayan bir pafta numarası da eklenir.<br>
+Enine kesit <i>Therion</i> <i>pafta</i> adları ölçüm adı, iki harfli 'xx' kodu ve bir sayıdan oluşur.<br><p>
+
+Kesit noktaları içeren bir kroki <u>dışa aktarma</u> iletişim kutusu aracılığıyla dışa aktarıldığında, kesit noktalarına ait enine kesitler de dışa aktarılır.<br><p>
+
+Kroki, <i>Therion</i> kümesinde yer almayan semboller içeriyorsa, th2 dosyasını kullanmadan önce desteklenmeyen sembol adlarının başına "u:" ön ekini eklemelisiniz.<br><p>
+
+Ayarlar:<ul style="margin-top=0">
+<li>otomatik <u>istasyon noktaları</u>. [varsayılan: evet].</li>
+<li>paftaya <u>yan ölçümleri</u> ("splay" türünde çizgiler olarak) ekle [varsayılan: hayır].</li>
+<li>krokinin <u>XVI</u> görüntüsünü okumak için bir xtherion komutu ekle [varsayılan: hayır].</li>
+<li>dışa aktarma <u>ölçeği</u>. Varsayılan 1:100</li>
+<li><u>nokta aralığı</u>: çoklu çizgilerdeki noktalar arasındaki minimum mesafe. Ara noktalar dışa aktarılmaz. Varsayılan 20 cm</li>
+</ul><p>
+
+XVI görüntüleri, <i>Therion</i> dosyasına onu dahil edecek bir xtherion komutu eklense bile <i>Therion</i> "th2" dosyasıyla birlikte otomatik olarak dışa aktarılmaz; çünkü <i>Therion</i> dosyasından daha fazla bilgi içermez.
+Bu komut, başka bir program tarafından oluşturulan bir XVI görüntüsünü xtherion'da yüklemek için kullanılabilir.
+<br><p>
+
+<!--
+<u>Note</u>. With version 3.1 TopoDroid saves sketches "natively" in its binary format.<br>
+Previous versions used <i>Therion</i> format.
+The conversion from <i>Therion</i> to binary is "automatic" when you open a sketch: if TopoDroid does not find the binary file, it looks for the <i>Therion</i> file.<br>
+From v. 4.1.2 TopoDroid does not load any more sketches in <i>Therion</i> format.<br>
+-->
+
+<!--
+<b id="tunnel">Tunnel</b> ".xml"<br>
+Sketch can be exported in Tunnel XML format. The files are saved in the "tnl" subdirectory.<br>
+The following lines are mapped to Tunnel lines: wall, presumed, pit, chimney, and slope.
+All the other lines are mapped to Tunnel line "details".<br>
+Area borders are mapped to Tunnel line "filled".<br>
+The following points are mapped to Tunnel points: air-draught, archeo, blocks, clay, column, curtain, flowstone, gradient,
+guano, mud, pebbles, popcorn, sand, soda-straw, stalactite, stalagmite, water, water-flow.
+All the other points are mapped to Tunnel point "bedrock".<br>
+<p>
+-->
+
+<b id="xvi">xtherion</b> ".xvi"<br>
+"xvi" dışa aktarımı xtherion'da arka plan görüntüsü olarak eklenebilir.<br>
+"duvar" (wall) türündeki çizgiler kırmızı, "eğim/şev" (slope) turuncu, "kesit" (section) gri, diğer tüm çizgiler kahverengidir.
+Alan sınırları siyahtır.
+Nokta simgeleri basitleştirilmiş bir biçimde çizilir.
+Etiket çizimi yalnızca Latin karakterlerini, rakamları ve birkaç karakteri ('+', '-', '/', '_', '&gt;', '&lt;', '?') destekler.
+Diğer karakterler bir "elmas" şekli ile değiştirilir.<br>
+Kroki ızgara hücreleri 1 m'dir.
+<br><p>
+
+XVI ayarları <i>Therion</i> ayarları arasında yer alır:<ul style="margin-top=0">
+<!-- li>Drawing <u>section-point</u>: if section-points are automatically added to section-lines,
+the section drawing is inserted in the xvi file, at the "section" point</li -->
+<li>dışa aktarıma eklenen <u>ızgara</u> çizgileri (hücre boyutu mevcut kroki ızgara birimlerinde). Varsayılan hayır</li>
+<li>dışa aktarma <u>ölçeği</u>. Varsayılan 1:100</li>
+</ul><p>
+
+<!--
+<b id="cave3d">Cave3D</b> ".c3d"<br>
+Sketch exported in "c3d" format can be lifted in the 3D model inside the 3D viewer.<br>
+<br><p>
+-->
+
+<b id="dxf2">DXF</b> ".dxf"<br>
+Krokiler 2B DXF dosyaları olarak dışa aktarılabilir. Tek tek sembol türlerine (nokta, çizgi, alan) veya katmanlara (seviyelere) DXF katmanı atayabilirsiniz.
+Paftaları veya seviyeleri ayırmak için Z koordinatını kullanın. DXF dosyası yalnızca birkaç temel çizgi türü içerir.<br><p>
+
+Krokiler DXF <i>9</i> AC1009, <i>12</i> (R13) AC1012 ve <i>14</i> (R14) AC1014 olarak dışa aktarılabilir.
+DXF-9 için alanlar yalnızca sınırlarıyla dışa aktarılır ve içleri renklendirilmez.
+<br><p>
+<!--
+In DXF export, point symbols are drawn at the default size.
+For example the default medium size for the point <i>blocks</i> is 1 meter.
+<br><p> -->
+
+DXF dosyasına enine kesitleri (krokinin bir "kesit" noktası içerdiği kesitler) ve X-Y eksenini dahil etmek mümkündür.
+<br><p>
+
+Ayarlar:<ul style="margin-top=0">
+<li>DXF sürümü: 9 (R12), 12 (R13) veya 14 (R14). Varsayılan "9"</li>
+<li><u>kesit noktası</u>: herhangi bir kesit çizgisinin kesit noktası varsa, kesitin çizimi dışa aktarımda "kesit" noktasına yerleştirilir</li>
+<li><u>XY referansı</u>: XY eksenleri referansının eklenip eklenmeyeceği</li>
+<!-- li><u>stations</u>: whether to insert station points</li -->
+<!-- li><u>interpolated curves</u>: whether to draw cubics as interpolated polylines</li -->
+<!-- li><u>point spacing</u> maximum distance between interpolating points on smooth lines. Default 20 cm</li -->
+<li>Pafta katmanı: paftalara veya türe göre DXF katmanları. Varsayılan "paftalar" (scraps)</li>
+</ul><p>
+
+<!-- b id="png">PNG</b> ".png"<br>
+Image file in PNG format is used only to export sketches.<br>
+The setting "levels" affects PNG exports: the export includes only the visible items.<br><p>
+
+Settings:<ul style="margin-top=0">
+<li><u>image resolution</u> (1 means that 1 m = 40 pixels). The PNG resolution that fits <i>Therion</i> th2 export is 5.0.
+If the system does not have enough memory to create the image at the set resolution, TopoDroid uses a smaller resolution until the export succeeds (or it gets so small that the program gives up trying).</li>
+<li><u>background color</u>: whether to set the background color white, temporarily.</li>
+<li><u>grid</u>: whether to include or not</li>
+<li><u>splays</u>: whether to include or not</li>
+<li><u>stations</u>: whether to include or not</li>
+</ul><p -->
+
+<b id="pdf">PDF</b> ".pdf"<br>
+Krokiler <i>PDF</i> dosyası olarak dışa aktarılabilir.
+Kroki <i>PDF</i> dosyaları, ölçümü haritacı olmayan kişilerle herkesin açabileceği bir biçimde hızlıca paylaşmak içindir.<br><p>
+
+<i>PDF</i> dosyası beyaz arka planlı tek bir sayfadan oluşur ve yalnızca ekranda görüntülenen referans öğelerini (istasyonlar, yan ölçümler, kroki ızgarası vb.) içerir.<br>
+Etiketlerin, ölçek çubuğu değerinin ve istasyonların metni 1/4 oranında küçültülür.
+1 m kroki ızgarası 1:100'den küçük ölçeklerde çizilmez.
+Görünürlük için belirli öğelerin (ör. etiketler) rengi tersine çevrilir.<br><p>
+
+<!--
+Settings:<ul style="margin-top=0">
+<li><u>background color</u>: whether to set the background color white, temporarily.</li>
+<li><u>splays</u>: whether to include or not the splays [unused]</li>
+</ul><p>
+-->
+
+<b id="shp2">Shapefile</b> ".shp"<br>
+Krokiler istasyonlar, atışlar ve çizgilerle birlikte <i>shapefile</i> olarak dışa aktarılabilir.
+Her shapefile dört dosyadan oluşur: ".shp" uzantılı veri dosyası, ".shx" dizin dosyası, ".dbf" öznitelik dosyası ve karakter kodlamasını belirten ".cpg" dosyası.
+Coğrafi konumlu istasyon koordinatları yalnızca coğrafi WGS84 ise veya UTM'ye dönüştürüldüyse, her shapefile'ın bir ".prj" dosyası da olur.
+<i>Shapefile</i> dışa aktarımını oluşturan dosyalar zip ile sıkıştırılır ve zip dosyası <i>out</i> klasörüne ".shz" uzantısıyla kaydedilir.<br><p>
+
+En az bir istasyonu coğrafi olarak konumlandırdıysanız ve dışa aktarma iletişim kutusunda ilgili onay kutusunu işaretlediyseniz, veriler <i>WGS84</i> referans sisteminde ve manyetik sapma ile düzeltilerek dışa aktarılır.<br>
+Aksi takdirde veriler yerel koordinatlarda dışa aktarılır ve manyetik sapma düzeltmesi uygulanmaz.<br><p>
+
+"point" <i>DBF</i> dosyası şu alanları içerir:
+<ul style="margin-top=0">
+<li>nokta <i>adı (name)</i></li>
+<li><i>yönelim (orientation)</i></li>
+<li><i>seviye (level)</i></li>
+<li><i>pafta (scrap)</i></li>
+<li>isteğe bağlı <i>metin (text)</i> (128 karaktere kırpılır)</li>
+</ul><br>
+
+"extra" <i>DBF</i> dosyası şu alanları içerir:
+<ul style="margin-top=0">
+<li>nokta <i>adı (name)</i></li>
+<li><i>yönelim (orientation)</i></li>
+<li><i>seviye (level)</i></li>
+<li><i>pafta (scrap)</i></li>
+<li>isteğe bağlı <i>metin (text)</i> (128 karaktere kırpılır)</li>
+<li><i>dosya (file)</i></li>
+</ul><br>
+
+"line" ve "area" <i>DBF</i> dosyaları şu alanları içerir:
+<ul style="margin-top=0">
+<li>çizgi ve alanı ayırt eden <i>tür (type)</i></li>
+<li>çizgi veya alan <i>adı (name)</i></li>
+<li><i>seviye (level)</i></li>
+<li><i>pafta (scrap)</i></li>
+</ul><br>
+
+"station" <i>DBF</i> dosyası şu alanları içerir:
+<ul style="margin-top=0">
+<li>istasyonun <i>adı (name)</i></li>
+</ul><br>
+
+"shot" <i>DBF</i> dosyası şu alanları içerir:
+<ul style="margin-top=0">
+<li><i>type</i>: "leg" veya "splay"</li>
+<li><i>from</i> istasyonu</li>
+<li><i>to</i> istasyonu (yan ölçümler için "-")</li>
+<li>onaltılık (hex) olarak atış <i>bayrağı (flag)</i>: 1-yüzey, 2-yineleme, 4-yorumlu</li>
+</ul><br>
+
+
+<b id="svg">SVG</b> ".svg"<br>
+Krokiler <i>SVG</i> dosyası olarak dışa aktarılabilir.<br>
+Kroki dışa aktarımları ortak bir referans çerçevesini paylaşmaz; her kroki dışa aktarımının kendi çerçevesi vardır.<br>
+Dışa aktarımda manyetik sapma dikkate alınmaz.<br>
+<br><p>
+
+Öğeler şu katmanlarda düzenlenir: <i>kroki ızgaraları</i>, <i>istasyonlar</i>, <i>ana hatlar</i>, <i>yan ölçümler</i>, <i>noktalar</i>, <i>çizgiler</i> ve <i>alanlar</i>.<br>
+Bu katmanlar genel bir <i>tuval (canvas)</i> katmanı altında yer alır.<br>
+Her "paftanın" kendi <i>noktalar</i>, <i>çizgiler</i> ve <i>alanlar</i> katmanları vardır.<br>
+<br><p>
+
+Varsayılan dışa aktarma ölçeği 1:100'dür.
+<br><p>
+
+Yan ölçüm sınıfları etkinse yan ölçümler sınıfına göre renklendirilir: normal yan ölçümler gri, yatay olanlar açık deniz yeşili, düşey olanlar açık çelik mavisi ve enine kesit olanlar açık gök mavisidir.
+Yan ölçüm sınıfları "gidiş-dönüş" (round-trip) dışa aktarımında desteklenmez.
+<br><p>
+
+Kuyu çizgilerindeki çentikler gibi çizgi efektleri dışa aktarılmaz, ancak "Çizgi Yönü" ayarı etkinleştirilerek yön gösterilebilir.<br><p>
+
+Ayarlar:<ul style="margin-top=0">
+<li><i>SVG</i> <u>programı</u>: <i>Inkscape</i> veya <i>Illustrator</i>. Bu, dışa aktarma ölçek faktörünü etkiler. [Illustrator]</li>
+<!-- li>Drawing <u>section-point</u>: if section-points are automatically added to section-lines,
+the section drawing is inserted in the export, at the "section" point</li -->
+<li>otomatik <u>istasyon noktaları</u>: etkinleştirilirse tüm istasyonlar dışa aktarıma dahil edilir, aksi takdirde yalnızca kullanıcının seçtiği istasyonlar dahil edilir</li>
+<li>öğeleri türüne göre (yani <i>Therion</i> adına göre) <u>gruplama</u></li>
+<li><u>nokta aralığı</u>: düzgün çizgilerdeki ara değerleme noktaları arasındaki maksimum mesafe</li>
+<li><u>gidiş-dönüş (round-trip)</u>: krokiler <i>Walls</i>/<i>Compass</i> gidiş-dönüş iş akışına hazır olarak dışa aktarılır [hayır]</li>
+<li>dışa aktarıma eklenen <u>ızgara</u> çizgileri (hücre boyutu mevcut kroki ızgara birimlerinde) [hayır]</li>
+<li><u>çizgi yönü</u> çentiği [hayır]</li>
+<li><u>çizgi kalınlıkları</u>: etiketler, simgeler, çizgiler (ve alan sınırları), kroki ızgara çizgileri, atışlar, yönelim çizgisi</li>
+<li><u>istasyon boyutu</u>: istasyon adları metin boyutu. Varsayılan 20</li>
+<li><u>başlangıç noktası (origin)</u>: başlangıç istasyonunun turuncu bir çarpı ile vurgulanıp vurgulanmayacağı [yalnızca dışa aktarma iletişim kutusunda]</li>
+</ul><p>
+
+
+
+<h4>İÇE/DIŞA AKTARMA AYARLARI</h4>
+<ul>
+  <li><i>Varsayılan veri dışa aktarımı</i>: dışa aktarma iletişim kutusunda sunulacak varsayılan veri dışa aktarma biçimi [varsayılan yok]</li>
+  <li><i>Varsayılan kroki dışa aktarımı</i>: dışa aktarma iletişim kutusunda sunulacak varsayılan kroki dışa aktarma biçimi [varsayılan yok]</li>
+  <li><i>Kroki otomatik dışa aktarma</i>: ayarlanırsa krokiler kapatıldıklarında seçilen biçimde dışa aktarılır.
+Dışa aktarılan dosyalar ölçüm klasörünün <i>out</i> alt klasöründe saklanır.
+Kroki otomatik dışa aktarma uygulamaya ek yük getirir ve varsayılan olarak kapalıdır.</li>
+  <li><i>ETKİNLEŞTİR (ENABLE)</i>: veri dışa aktarma biçimlerini etkinleştirme ayarları.</li>
+<li><b>Compass</b>:
+  <ul>
+    <li><i>LR takası</i>: <i>Compass</i> dışa aktarımında L ve R değerlerini değiştir</li>
+  </ul>
+</li>
+<li><b>Compass</b>/<b>VisualTopo</b>:
+  <ul>
+    <li><i>LR uzatmasını tahmin et</i>: <i>Compass</i>/<i>VisualTopo</i> dosyaları içe aktarılırken [evet]</li>
+  </ul>
+</li>
+<li><b>Compass</b>/<b>cSurvey</b>/<b>WinKarst</b>:
+  <ul>
+    <li>istasyonlara <i>ölçüm ön eki</i> [hayır]</li>
+  </ul>
+</li>
+<li><b>Compass</b>/<b>TopoRobot</b>/<b>WinKarst</b>/<b>Polygon</b>/<b>VisualTopo</b>:
+  <ul>
+    <li>LRUD hesaplaması için minimum <i>yan ölçüm-ana hat açısı</i> [0.0]. Bu, LRUD gerekliyse <i>Survex</i>/<i>Therion</i> içinde de kullanılır.</li>
+    <li>yukarı/aşağı LRUD için kullanılan yan ölçümlerin minimum eğimi [0]</li>
+    <li>sol/sağ LRUD için kullanılan yan ölçümlerin maksimum eğimi [90]</li>
+  </ul>
+</li>
+<li><b>Therion</b>:
+  <ul>
+    <li><i>map komutları</i> merkez hattı bloğundan önce veya sonra [sonra]</li>
+    <li><i>otomatik istasyonlar</i>: <i>Therion</i> kroki dosyalarına otomatik olarak istasyon noktaları ekle [evet]. Kroki dosyalarını <i>Therion</i>'da kullanmak istiyorsanız ölçeklerini tanımlamak için istasyon noktalarına sahip olmaları gerekir. Hangi noktanın ekleneceğini manuel olarak seçebilir (kroki çizimini düzenleyerek) veya istasyonları TopoDroid'in eklemesine izin verebilirsiniz. Program, çizimin "içinde" (çizimin dışbükey zarfı içinde) kalan tüm istasyonları ekleyecektir.</li>
+    <li><i>Therion</i> paftalarında <i>yan ölçüm</i> çizgileri [evet]</li>
+  </ul>
+</li>
+<li><b>Therion</b>/<b>Survex</b>:
+  <ul>
+    <li><i>LRUD</i> satırlarıyla dışa aktar [hayır]</li>
+  </ul>
+</li>
+<li><b>Survex</b>:
+  <ul>
+    <li><i>adlandırılmış yan ölçüm</i> HEDEF (TO) istasyonlarıyla dışa aktar [hayır]</li>
+  </ul>
+</li>
+<li><b>Survex<b>/</b>Topo</b>:
+  <ul>
+    <li><i>satır sonu</i>: Linux veya Windows [Linux]</li>
+  </ul>
+</li>
+<!-- li><b>PocketTopo</b>:
+  <ul>
+    <li><i>import color-map</i>: map of <i>PocketTopo</i> colors to sketch item types.</li>
+  </ul>
+</li -->
+<li><b>SVG</b>:
+  <ul>
+    <li>hedef <i>program</i> [<i>Inkscape</i>]</li>
+    <li><i>kroki ızgarası</i> ile dışa aktar [hayır]</li>
+    <li>çizgi yönelim çentiklerini dışa aktar [hayır]</li>
+    <li>çizgi kalınlıkları (etiketler, simgeler, çizgiler, kroki ızgaraları, atışlar, yönelim çentikleri)</li>
+  </ul>
+</li>
+<li><b>DXF</b>:
+  <ul>
+    <li><i>yan ölçüm uç noktaları</i> ile dışa aktar [hayır]</li>
+    <li>DXF dışa aktarımı için <i>DXF sürümü</i>: 6, 12 veya 16. Sürüm 6 DXF dışa aktarımında bezier eğrileri çoklu çizgilerle değiştirilir ve alanlarda tarama bulunmaz. Sürüm 12 ve 16 DXF dışa aktarımları spline ve taramaları kullanır ancak hala hatalıdır.</li>
+  </ul>
+</li>
+<li><b>KML</b>: <!-- <i>GeoJSON</i> -->
+  <ul>
+    <li><i>istasyonlar</i> ile dışa aktar [evet]</li>
+    <li><i>yan ölçümler</i> ile dışa aktar [hayır]</li>
+  </ul>
+</li>
+</ul>
+<br><p>
+
+<a href="page_finalmap.htm">Nihai harita</a><br>
+<a href="page_3d_export.htm">3D model dışa aktarma</a><br>
+<a href="page_tdm_export.htm">Mağara projesi dışa aktarma</a><br>
+<a href="page_calib_import.htm">Kalibrasyonlar</a> içe/dışa aktarma<br>
+<p>
+
+<a href="manual12.htm">&lt; Genel Bakış penceresi</a> |
+<a href="manual14.htm">Mağara Projeleri &gt;</a>
+
+</body></html>

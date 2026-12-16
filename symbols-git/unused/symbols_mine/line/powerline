@@ -4,6 +4,7 @@ name-pt linha_elétrica
 name-ru линия_электропередач
 name-ro linie-curent
 name-hu áram_vezeték
+name-tr enerji_hattı
 th_name powerline
 group powerline
 color 0xff0000

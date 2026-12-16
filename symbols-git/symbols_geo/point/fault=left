@@ -10,6 +10,7 @@ name-it faglia_sinistra
 name-pt falha_esquerda
 name-ro falie-stânga
 name-ru нарушение_левостороннее
+name-tr sol_yanal_fay
 th_name fault:left
 group fault
 color 0xff6666

@@ -1,0 +1,405 @@
+<html><body>
+<h3>[9] KROKİ PENCERESİ</h3>
+
+<u>Ölçüm Verileri penceresindeki</u> <i>kroki</i> düğmesi, <i>Yeni Kroki</i> düğmesinin yanı sıra krokilerin listesini içeren iletişim kutusunu açar. Yeni bir ölçüm krokisi oluşturmak için bu düğmeye dokunun.<br><p>
+
+Her kroki iki kroki dosyasından oluşur: biri plan görünümü, diğeri kesit görünümü (açılmış veya izdüşüm) içindir. Enine kesitlerin her birinin yalnızca bir dosyası vardır. Yeni bir kroki plan görünümünde açılır. Daha sonra kroki iletişim kutusu biri plan, diğeri kesit görünümü için iki sütun gösterir ve hangisinden açacağınızı seçebilirsiniz.<br>
+Her kroki birden fazla pafta (scrap) içerebilir.<br><p>
+
+<u>Açılmış</u> kesit görünümü, atışları "uzatma" (extend) değerlerine göre sola, sağa veya düşey olarak çizilmiş merkez hattıyla gösterir. Bir ana hattın "uzatma" değeri ayarlanmamışsa, merkez hattı o ana hattan itibaren gösterilmez.
+Yan ölçümler (splay), kullanıcı atış düzenleme iletişim kutusu aracılığıyla belirli bir "uzatma" ayarlamadığı sürece, azimut açısından en yakın atışın düşey düzlemine izdüşürülür.
+Örneğin şekildeki plan görünümü için açık renkli bölgedeki yan ölçümler 1-2 atışının düşey düzlemine, koyu renkli bölgedekiler ise 0-1 atışının düşey düzlemine izdüşürülür.<br><p>
+
+<u>İzdüşüm</u> kesit görünümü, merkez hattını ve yan ölçümleri, izdüşüm kesit krokisi oluşturulurken tanımlanan izdüşüm azimutuna dik düşey düzleme izdüşürülmüş olarak gösterir. İzdüşüm yönü, izdüşüm azimutundan bir eğiklik açısı kadar farklılık gösterebilir.<br><p>
+
+
+<img src="splay_extend.png"><br><p>
+
+<b>Görüntüleme modu</b><br>
+<i>Görüntüleme modu</i> düğmesi (aşağıda) görüntülenecek referans nesnelerini seçmenizi sağlar:
+<ul>
+<li>ana hatlar</li>
+<li>yan ölçümler</li>
+<li>istasyon adları veya kotları</li>
+<li>ızgara</li>
+<li>ölçek çubuğu</li>
+</ul><br><p>
+
+<b>Ana hatlar</b><br>
+Ana hat renkleri şunlardır:
+<ul>
+<li>normal: beyaz</li>
+<li>anormal alan değerleri: kırmızı</li>
+<li>kardeş atışlarla tutarsız: turuncu. Bunlar aşağıda gösterildiği gibi zikzak çizgiyle de çizilir.</li>
+</ul><br>
+
+<img src="line_zigzag.png"><br><p>
+
+<b>Yan ölçümler (Splay)</b><br>
+
+Yan ölçümler çizgi parçası veya uç nokta olarak görüntülenebilir ("yan ölçüm" düğmesi).<br>
+Pencere seçim modundayken yan ölçümler her zaman çizgi parçası olarak görüntülenir.<br>
+
+İşaret bayraklı yan ölçümlerin renkleri şunlardır [yalnızca Cavway için]:
+<ul>
+<li>özellik: sarı</li>
+<li>sınır: mor</li>
+<li>geri görüş: mavi</li>
+<li>genel: yeşil</li>
+</ul><br>
+
+Yan ölçüm sınıf renkleri şunlardır [E/G]:
+<ul>
+<li>yorumlu: koyu yeşil</li>
+<li>x-splay (LRUD): yeşil</li>
+<li>h-splay (yatay): koyu mavi (plan), açık pembe (kesit)</li>
+<li>v-splay (düşey): açık pembe (plan), koyu mavi (kesit)</li>
+<li>diğerleri: açık gri</li>
+</ul><br><p>
+
+Yan ölçüm saydamlığını (opaklık düzeyi) ayarlamak mümkündür [G].<br>
+Yan ölçümlere tek tek veya gruplar halinde (çoklu düzenleme ile) farklı renkler atanabilir.
+Yan ölçümler için renkler bir renk paletinden veya renk seçiciden seçilebilir [G].<br>
+Atış plan veya kesit görünümünde gösterilmeyecek şekilde işaretlenmişse yan ölçüm gösterilmez.<br><p>
+
+Yan ölçüm kesikli çizgi ayarı [G] devre dışı değilse, yan ölçümler kesikli veya noktalı çizgiyle görüntülenebilir.<br>
+Yan ölçüm kesikli çizgi ayarı <i>azimut</i> olarak ayarlanmışsa, azimut açısından "en yakın" ana hatla yapılan açı kesikli çizgi azimut eşiğinin üzerindeyse yan ölçüm kesikli çizilir [varsayılan 60&deg;].<br>
+Yan ölçüm kesikli çizgi ayarı <i>eğim</i> (clino) olarak ayarlanmışsa, yan ölçüm eğimi kesikli çizgi eğim eşiğinin üzerindeyse kesikli çizilir: noktalı (pozitif eğim) ve kesikli (negatif eğim).<br>
+Yan ölçüm kesikli çizgi ayarı <i>görünüme göre</i> ayarlanmışsa, yan ölçümler plan görünümünde eğime göre, açılmış kesit görünümünde ise azimuta göre kesikli çizilir. İzdüşüm kesitte yan ölçümler, izdüşüm yönüyle oluşturdukları açıya göre kesikli çizilir.<br><p>
+
+Ayrıca <u>plan</u> görünümünde, yan ölçümün eğimi plan görünümü eşiğinin üzerindeyse [varsayılan 80&deg;] yan ölçüm görüntülenmez.<br>
+
+<u>Enine kesitler</u> için:
+<ul>
+<li>x-splay'ler (LRUD) yeşildir</li>
+<li>diğer yan ölçümler mavidir: BİTİŞ (TO) istasyonunda koyu, BAŞLANGIÇ (FROM) istasyonunda açık</li>
+<li>son olarak, yan ölçüm kesikli çizgi etkinse, yan ölçüm ile enine kesit düzleminin normali arasındaki açı kesikli çizgi açı eşiğinin altındaysa [varsayılan 60&deg;] noktalı veya kesikli çizilir (normal yönündeyse noktalı, ters yöndeyse kesikli).</li>
+</ul><br>
+
+Kesikli ve noktalı yan ölçüm çizgilerinin renkleri ilgili ayarlarla değiştirilebilir [G].<br><p>
+
+<b>Tarama atışı</b><br>
+Tarama atışları yalnızca belirli cihazlar (Cavway) tarafından üretilebilir ve elle oluşturulamaz.
+<ul>
+<li>Genel tarama: sarı yeşil</li>
+<li>H-tarama: açık pembe</li>
+<li>V-tarama: koyu mavi</li>
+<li>X-tarama: koyu yeşil</li>
+</ul>
+<p>
+
+<b>İstasyonlar</b><br>
+İstasyon renkleri şunlardır:
+<ul>
+<li>mor: varsayılan</li>
+<li>yeşil: etkin istasyon</li>
+<li>kırmızı: ötesinde merkez hattının gizlendiği istasyonlar</li>
+<li>mavi: öncesinde merkez hattının gizlendiği istasyonlar</li>
+<li>sarı: kayıtlı istasyonlar [T/G]</li>
+</ul><br><p>
+
+<b>Etkileşim modları</b><br>
+<u>Çizim penceresinin</u> dört etkileşim modu vardır:
+<ul style="margin-top=0">
+<li><b>taşı (move)</b>: tuvali kaydırabilir ve yakınlaştırıp uzaklaştırabilirsiniz. Referanslar iletişim kutusunda "sabit referanslar" kutusu işaretliyse, kaydırma yalnızca çizimleri etkiler [T]</li>
+<li><b>çiz (draw)</b>: bu modda simgesel semboller (etiketler dahil noktalar) ekler, çizgiler ve alanlar (bir renk veya desenle doldurulmuş kapalı bölgeler) çizersiniz.</li>
+<li><b>sil (erase)</b>: krokiden öğeleri ve çizgileri/alanları veya bunların bir kısmını silmek için kullanılır.</li>
+<li><b>düzenle (edit)</b> [A]: nokta bazlı değişiklikler ve öğe silme dahil öğe özelliklerini düzenlemek için kullanılır.</li>
+</ul><br><p>
+
+İki parmak kullanarak <b>çiz</b> ve <b>sil</b> modlarında bile kaydırma ve yakınlaştırma yapılabilir.
+<!-- If "corner-drag" is enabled, --> Kroki, tuvalin köşelerinden "sürüklenerek" kaydırılabilir.
+Köşeler yarı saydam gri olarak görüntülenir.<br>
+Yakınlaştırma kontrolleri (geçici veya kalıcı olarak) etkinleştirilebilir. Geçici ise, tuvalin alt ortasına dokunduğunuzda görünürler.<br>
+"Çizim modunda" en son kullanılan araçları içeren bir alt <b>araç çubuğu</b> ve diğer araçları seçmek için bir "ok" düğmesi bulunur.
+<br><p>
+
+"Çizim modunda" ve "düzenleme modunda", öğenin ölçeğini (XS, S, M, L veya XL) belirtmek için bir alt <b>boyut çubuğu</b> bulunur.<br>
+Ölçek; nokta sembolünün boyutuna, çizgilerin kalınlığına, çizgi efektlerinin boyutuna ve alanların renk saydamlığına yansır.
+<br><p>
+
+<!-- If "corner-drag" is enabled, -->
+Yönlendirilebilir nokta ve alan öğeleri için,
+seçildiklerinde ekranın üst yan köşeleri sarımsı renk alır ve
+sembol/desen sağ üst köşeden aşağı sürüklenerek saat yönünde veya
+sol üst köşeden aşağı sürüklenerek saat yönünün tersine döndürülebilir.<br><p>
+
+
+<h4>DÜĞMELER</h4>
+Modlar soldaki üç yeşil düğmeyle temsil edilir: <i>çiz</i>, <i>sil</i> ve <i>düzenle</i>. Bunlardan biri "açık" olduğunda ilgili düğme parlak yeşil renk alır. Hiçbiri açık değilse mod <i>taşı</i> modudur.<br><p>
+
+Bir yeşil düğme "açık" iken üzerine uzun dokunmak, o düğmenin moduna ilişkin ayarları düzenleme iletişim kutusunu açar.<br><p>
+
+<img src="btn_edit.png" height="36" border="1"><img src="btn_erase.png" height="36" border="1"><img src="btn_select.png" height="36" border="1">
+<br clear=all>
+
+Kalan düğmeler moda göre farklılık gösterir.<br><p>
+<b>Taşı</b> modunda şunlardır:
+<ul style="margin-top=0">
+<li><img src="btn_download.png" width="36" border="1"> veri <i>indirme</i>. Hiçbir cihaz seçili değilse bu düğme gizlenir.
+Varsayılan olarak, bir ana hat indirildiğinde (ve tanımlandığında) yan ölçümler ve ana hatlar yenilenir.
+Merkez hattını zorla yenilemek için yenile düğmesini kullanın.
+Son indirilen atışları diğerlerinden ayırt etmeye yardımcı olmak için mavi renkle vurgulanabilir [G].
+</li>
+<li><img src="btn_bluetooth.png" width="36" border="1"> <a href="page_bluetooth.htm">Bluetooth</a> sıfırlama/kontroller</li>
+<li><img src="btn_mode.png"      width="36" border="1"> çizim <a href="page_drawing_refs.htm">referansları</a>: ana hatlar, yan ölçümler, istasyonlar/kot, kroki ızgarası, ölçek çubuğu.</li>
+<li><img src="btn_plan.png"      width="36" border="1"> <i>plan/kesit</i> geçişi. <img src="btn_splay_group.png" width="36" border="1"> Enine kesitler için <i>yan ölçüm görüntüleme modu</i></li>
+<li><img src="btn_note.png"      width="36" border="1"> ölçüm <a href="page_survey_notes.htm">notları</a></li>
+<li><img src="btn_azimuth.png"   width="36" border="1"> <a href="page_azimuth.htm">"uzatma" referansı</a></li>
+<li><img src="btn_refresh.png"   width="36" border="1"> merkez hattını <i>yenileme</i></li>
+</ul><br><p>
+
+<b>Çiz</b> modunda yeşil düğmelere ek olarak şunlar bulunur:
+<ul style="margin-top=0">
+<li><img src="btn_undo.png"  width="36" border="1"> <i>geri al</i>, çizdiğiniz son öğeleri tek tek kaldırır.</li>
+<li><img src="btn_redo.png"  width="36" border="1"> <i>yinele</i>, kaldırılan öğeyi tek tek krokiye geri koyar. Yeni bir şey çizdiğinizde kaldırılan öğeler listesi boşaltılır. Nokta bazlı düzenleme işlemleri de yineleme listesini etkileyebilir.</li>
+<li><img src="btn_tools.png" width="36" border="1"> Çizim <i>araçları</i> değiştirici.</li>
+<li><img src="btn_splay_display_mode.png" width="36" border="1"> <i>yan ölçüm</i> görüntüleme modu: çizgi parçası veya nokta olarak.</li>
+<li><img src="btn_text.png"  width="36" border="1"> <i>Metin</i> ekle</li>
+<li><img src="btn_cont.png"  width="36" border="1"> Çizgi <i>birleştirme</i> (yalnızca çizgi için)</li>
+</ul><br><p>
+<i>Araçlar</i> düğmesinin simgesi geçerli çizim araçları türünü yansıtır: noktalar, çizgiler veya alanlar.
+Çizgi ve alanlar için çizim modunu da gösterir: normal, üzerinden geçme (retracing) veya kırpma (clipping).<br>
+<i>Metin</i> düğmesi, "etiket" nokta araçlarının iletişim kutusu olmadan "etiket" türünde bir nokta eklemenizi sağlar.<br>
+Çizgi <i>birleştirme</i> yalnızca çizgiler için gösterilir. Çizgi birleştirme etkinken, aynı gruptaki çizgilere yakın başlatılan ve/veya bitirilen yeni bir çizgi bunlarla birleştirilir.<br>
+"Çizgi birleştirme" birleştirilemeyen çizgiler üzerinde (ör. "kesit" çizgisi veya kapalı çizgiler) etki etmez.<br><p>
+
+<b>Sil</b> modunda yeşil düğmelere ek olarak şunlar bulunur:
+<ul style="margin-top=0">
+<li><img src="btn_undo.png"  width="36" border="1"> <i>geri al</i></li>
+<li><img src="btn_redo.png"  width="36" border="1"> <i>yinele</i></li>
+<li><img src="btn_erase_all.png" width="36" border="1"> silinebilir öğe <i>türü</i>: tümü, noktalar, çizgiler, alanlar</li>
+<li><img src="btn_size.png"  width="36" border="1"> silgi <i>boyutu</i> [S, M, L]</li>
+</ul><br><p>
+
+<b>Düzenle</b> [A] modunda yeşil düğmelere ek olarak şunlar bulunur:
+<ul style="margin-top=0">
+<li><img src="btn_select_all.png" width="36" border="1"> seçilebilir öğe <i>türü</i>: tümü, noktalar, çizgiler, alanlar, atışlar, istasyonlar</li>
+<li><img src="btn_size.png"   width="36" border="1"> seçim aracının <i>boyutu</i> [S, M, L]</li>
+<li><img src="btn_delete.png" width="36" border="1"> öğeyi krokiden <i>sil</i> (onay ister ve "geri alınabilir").</li>
+<li><img src="btn_item.png"   width="36" border="1"> öğe <i>özelliklerini</i> düzenle. "Kesit" noktası için enine kesit kroki çizimini açar.</li>
+<li><img src="btn_point.png"  width="36" border="1"> nokta bazlı ve <i>özel eylemler</i>. Kesit noktası öğeleri için bu düğme enine kesit krokisini açar.</li>
+<li><img src="btn_range.png"  width="36" border="1"> <i>aralık</i> seçimi: nokta bazlı veya yerel (yalnızca çizgiler ve alanlar için).</li>
+</ul><br><p>
+Seçili öğeler olduğunda ilk iki düğme, seçili öğeler kümesinde gezinmek için <i>önceki/sonraki</i> düğmelerine dönüşür.<br><p>
+
+<i>Kroki Penceresinde</i> tarama kümeleri bir bütün olarak silinmez.
+Bunun yerine tek tek atışlar tarama kümesinden kaldırılır.<br><p>
+
+Enine kesit krokileri için düğmeler biraz farklıdır.
+<b>Taşı</b> modunda "geçiş", "azimut" ve "yenile" düğmeleri gösterilmez, ancak
+hangi yan ölçümün gösterileceğini seçen bir düğme vardır. Dört durum arasında geçiş yapar: "her ikisi", "görüntülenen istasyon", "arkadaki istasyon", "hiçbiri".
+Buna bağlı olarak, çizim referansları iletişim kutusunda yan ölçümler için bir kutu bulunmaz.
+<br><p>
+
+<b>Uzun dokunma eylemleri</b><br>
+<ul style="margin-top=0">
+<li>Her <i>mod</i> düğmesine uzun dokunmak ilgili ayarlar iletişim kutusunu açar [A].</li>
+<li><i>İndir</i> düğmesi, çoklu toplu (multi-batch) ve dönüşümlü cihaz bağlantı modunda cihazı değiştirir [E].</li>
+<li><i>Görüntüleme modu</i> düğmesi istasyon adları ile kotları arasında geçiş yapar.</li>
+<li>Plan görünümünde, <i>uzatma referansı</i> düğmesine uzun dokunmak, parmağı ekranda kaydırarak referans azimutunun grafiksel olarak düzenlenmesini sağlar. Düğme yeşile döner [E].</li>
+<li>Açılmış kesit görünümünde, <i>plan/kesit</i> düğmesine uzun dokunmak krokiyi ters çevirir [N].
+Referans iletişim kutusundaki <I>Referansları sabitle</i> onay kutusu işaretli değilse, atışların "uzatma" (extend) yönü de tersine çevrilir.</li>
+<li>Enine kesitler için kesit düzlemi dışındaki yan ölçümlerin görüntülenmesini açıp kapatır [T].</li>
+<li><i>Araçlar</i> düğmesine uzun dokunmak modlar arasında geçiş yapar: normal, üzerinden geçme, kırpma (yalnızca çizgi ve alanlar için) [A]</li>
+<img src="btn_tools_line.png" width="36" border="1">
+<img src="btn_tools_line_cont.png" width="36" border="1">
+<img src="btn_tools_line_clip.png" width="36" border="1">
+<img src="btn_tools_area.png" width="36" border="1">
+<img src="btn_tools_area_cont.png" width="36" border="1">
+<img src="btn_tools_area_clip.png" width="36" border="1">
+<li><i>Sil</i> düğmesine uzun dokunmak bir çizginin veya alanın seçili noktasını kaldırır [N].</li>
+<!-- li>When the selected item is a "section" point, a long tap on the item <i>properties</i> button opens the x-section sketch [T].</li -->
+</ul><br><p>
+
+
+<h4>MENÜLER</h4>
+<p><img src="btn_sketch_anomalies.png" width="36" border="1" style="float:left;margin:5px 10px 0 0;"> Ölçüm veri indirgemesinde anomaliler tespit edildiğinde, "menü" düğmesinde (dikey üç nokta) kırmızı bir ünlem işareti bulunur.
+Anomaliler hakkında bir iletişim kutusu görüntülemek için düğmeye uzun dokunun.</p>
+
+<ul style="margin-top=0">
+<li>Pencereyi <u>Kapat</u> veya başka bir krokiye <u>Geç</u>.</li>
+<li><u>Dışa aktar</u>: kroki <i>Therion</i> th2, <i>cSurvey</i>, DXF,
+SVG, PDF, xvi (<i>xtherion</i>), shapefile (<i>QGIS</i>) ve <i>Tunnel</i> olarak <a href="page_plot_export.htm">dışa aktarılabilir</a>.
+Her ikisini tek dosyada barındıran <i>cSurvey</i> hariç, tüm dışa aktarmalar biri plan diğeri kesit için iki dosya üretir.</li>
+<li>Kroki <a href="page_stat2.htm">istatistikleri</a>. Enine kesitler için bu, kesit alanını hesaplar.</li>
+<li>Krokiyi bir <a href="page_backup.htm">yedek kopyadan</a> <u>Yeniden yükle</u> veya öğe sembollerini geri yükle.</li>
+<li><u>Ekrana sığdır (Zoom-fit)</u>: krokiyi ekrana sığdırmak ve dikey veya yatay sunumu seçmek için iletişim kutusu.</li>
+<li>Krokiyi <u>Yeniden adlandır/Sil/Böl</u>. Yeniden adlandırma ve silme aynı anda hem plan hem de kesit görünümünü etkiler. Silinen krokiler kurtarılabilir (<u>Ölçüm Verileri penceresindeki</u> <i>kurtar</i> menüsü). Bölme yalnızca geçerli görünümü etkiler.</li>
+<li><a href="page_plot_scraps.htm">Paftalar (Scraps)</a> iletişim kutusu [T]</li>
+<li><a href="page_tools.htm">Çizim araçları</a> paleti</li>
+<li><u>Genel bakış penceresi</u>, tüm ölçüm krokilerini bir arada gösterir. [Yalnızca plan ve açılmış kesitler için]</li>
+<li><u>Ayarlar</u></li>
+<li><u>Yardım</u></li>
+</ul><br><p>
+
+<b>Uzun dokunmalar</b><br>
+Aşağıdaki eylemler uzun dokunma ile başlatılır:
+<ul>
+<li><u>Kapat/Geç</u> başka bir krokiye geçer.</li>
+<li><u>Yeniden yükle</u> öğe sembollerini geri yükler.</li>
+<li><u>Palet</u>, "çiz" modunda çizim aracı seçici iletişim kutusunu açar.</li>
+</ul><br><p>
+
+
+<h4>KROKİ AYARLARI</h4>
+<ul style="margin-top=0">
+  <!-- li><i>Drawing tool picker</i>: list, grid, or triple-grid view [default: list]</li -->
+  <!-- li><i>Bottom toolbar</i>: single or triple [default: single]</li -->
+  <!-- li><i>Corner drag</i>: enable panning by corner-drag</li -->
+  <li><i>Yakınlaştırma kontrolleri</i>: çoklu dokunmatik cihazlarda yakınlaştırma kontrollerinin nasıl görüntüleneceğini belirtir [B]. Yakınlaştırma kontrolleri gizlenebilir, yalnızca kullanıcı ekranın alt ortasına dokunduğunda kısa bir süre gösterilebilir veya her zaman gösterilebilir.</li>
+  <li><i>H-eşiği</i>: yatay enine kesitler için ana hat eğim eşiği (kesit görünümü).</li>
+  <li><i>Merkez hattı kontrolü</i>: tüm ana hatların merkez hattına bağlı olup olmadığını kontrol eder [devre dışı]</li>
+  <li><i>Uzatma kontrolü</i>: tüm ana hatların "uzatma" (extend) değerinin tanımlı olup olmadığını kontrol eder [etkin]</li>
+  <li><i>Araç çubuğu boyutu</i>: çizim öğeleri araç çubuğunun boyutu [8]</li>
+  <li><i>Araç çubuğu güncellemesi</i>: yeni sembollerin araç çubuğuna nasıl ekleneceği: başa koy, en eskisini değiştir veya en eskisini çıkarıp başa koy [en eskisini değiştir]</li>
+  <!-- li><i>xtherion areas</i> save sketch th2 files with an extra point in area borders</li -->
+  <li><i>NOKTA ARAÇLARI</i>
+    <ul style="margin-top:0; margin-bottom:0">
+    <li><i>Yakınlaştırılmayan simgeler</i>: yakınlaştırma sırasında nokta öğeleri sabit boyutta kalır</li>
+    <li>Nokta sembollerinin <i>çizim birimleri</i></li>
+    <li><i>Etiket boyutu</i>: etiket noktalarının metin boyutu [24 pt]</li>
+    </ul>
+  <li><i>ÇİZGİ/ALAN ARAÇLARI</i>
+    <ul style="margin-top:0; margin-bottom:0">
+    <li>Çizgilerin <i>kalem kalınlığı</i> (Not: duvar çizgileri iki kat kalındır) [1 px]</li>
+    <li>Doğrusal sembollerin <i>çizim birimleri</i> [3.0]</li>
+    <li><i>Stil</i>: ince, normal, kaba, "spline" (enterpolasyonlu eğri), basitleştirilmiş [normal]</li>
+    <li><i>Kapat</i>: "kapalı" türdeki çizgilerin kapatılıp kapatılmayacağı [evet]</li>
+    <li><i>Çizgi noktası aralığı</i>: normal stilde çizgi noktaları arasındaki mesafe [10 px]</li>
+    <!-- li><i>Line-clipping</i>: clipping lines/areas to the outline [no] </li -->
+    <li>Kesit çizgisi <i>yön çentiği uzunluğu</i>: kesit çizgisi çentiğinin boyutu [5 px]</li>
+    <li><i>Kesit noktaları</i>: "kesit" çizgileri için otomatik olarak "kesit" noktası eklenip eklenmeyeceği [evet]</li>
+    <li>Alan <i>sınır görünürlüğü</i> [açık]</li>
+    </ul>
+  </li>
+  <li><i>KROKİ ÖĞELERİ</i>
+    <ul style="margin-top:0; margin-bottom:0">
+    <li>Ölçüm çizgilerinin (merkez hattı/yan ölçüm) <i>kalem kalınlığı</i></li>
+    <li>İstasyon adlarının <i>metin boyutu</i> [18 pt] [N]</li>
+    <li><b>Düzenle</b> modunda görüntülenen <i>yeşil noktaların boyutu</i> [5 px] [A]</li>
+    <li><i>Yan ölçüm saydamlığı</i>: opaklık düzeyi [0: saydam, 100: opak, varsayılan 80]</li>
+    <!-- li><i>Selection radius</i> for fine-editing a sketch; [24 px] [A]</li -->
+    <!-- li><i>Eraser radius</i> [36 px]</li -->
+    <!-- li><i>Shift sensitivity</i>: maximum stepping when moving a sketch [60 px] [E]. Increase it if sketch shifting is jaggy</li -->
+    <!-- li><i>Pointing tolerance</i>: to select you must not move the finger more than this [A]</li -->
+    <!--
+    <li><i>Splay plan-view threshold</i>: splay shots with inclination above this threshold are hidden in the plan-view [80&deg;]</li>
+    <li><i>X-section H-threshold</i>: the inclination angle above which a x-section is horizontal. (Below it x-section are vertical).</li>
+    -->
+    </ul>
+  </li>
+</ul><br><p>
+
+<div style="font-size:90%">
+<a href="page_geek.htm">İkincil ayarlar</a>:
+<ul>
+<li>Kroki kaydırma/ölçekleme</li>
+<li>Kroki bölme/birleştirme (bölme, kopyalama, dış hatlar, birleştirme)</li>
+<li>Yalnızca kalemle (stylus) çizim</li>
+<li>Yedek sayısı</li>
+<li>Yedekleme aralığı</li>
+<li>Kayıtlı istasyon renklendirmesi</li>
+<li>Yalnızca ana hat yenileme</li>
+<li>Afin dönüşüm</li>
+<li>Katmanlar (tuval görünümleri)</li>
+<li>Milimetrik kağıt ölçeği</li>
+<li>Eğik enine kesitler</li>
+<li>Eğik izdüşüm kesitler</li>
+<li>Çizgi uçlarını kesme</li>
+<li>Ana hat düşey eşiği (eşiğin üzerinde LRUD, WENS olur)</li>
+<li>Bir çizgi düzleştirildiğinde köşelerin minimum açısı</li>
+<li>Bezier enterpolasyon doğruluğu ve köşe eşiği</li>
+<li>Çizgi basitleştirme mesafesi, uzunluğu ve tampon bölgesi</li>
+<li>Nokta bazlı eylem bayrakları (Çizgi/Alan yakalama, Yumuşatma/Düzleştirme segmenti, Çoklu seçim)</li> <!-- Composite actions -->
+<li>Yan ölçüm kesikli çizgi (mod, eğim eşiği, azimut eşikleri)</li>
+<!-- <li>Backup clearing menu</li> -->
+<li>Dışa aktarmalarda otomatik enine kesit (csx, svg, dxf, xvi)</li>
+<!-- <li>Auto-walls settings</li> -->
+</ul>
+<br><p>
+</div>
+
+<h4>Kroki önbelleği</h4>
+Açıldıktan sonra krokiler bellekte bir önbellekte tutulur. Bu, krokinin dosyadan okunmasına gerek kalmadığı için <u>Ölçüm Verileri penceresi</u> ile <u>Çizim penceresi</u> arasında geçişi hızlandırır.
+Ölçüm kapatıldığında kroki önbelleği temizlenir.<br>
+Kroki önbellekleme bir <i>kroki</i> ayarıyla devre dışı bırakılabilir.<br><p>
+
+<h4>Kroki dosya biçimi</h4>
+Her kroki, değiştirildiğinde veya <u>Çizim penceresi</u> farklı bir görünüme geçtiğinde dosyaya kaydedilir.
+Performans için TopoDroid krokileri ikili (binary) biçimde kaydeder.<br><p>
+
+<h4>Nokta seçimi [A]</h4>
+Düzenleme yapmak için bir nokta seçmeniz gerekir: bir nokta öğesi, bir çizgi/alan noktası, bir istasyon veya bir atışın orta noktası.<br>
+Bunun için istediğiniz noktanın yakınına dokunun. Ancak dokunduğunuz yere yakın birden fazla nokta varsa, hepsi seçilir ancak yalnızca biri düzenlenir. Seçili küme içindeki "düzenleme" noktasını <i>önceki/sonraki</i> düğmeleriyle değiştirebilirsiniz.<br><p>
+
+<p><img src="btn_multiselection_previous.png" width="36" border="1">&nbsp;<img src="btn_multiselection_next.png" width="36" border="1">
+</p>
+
+<!-- div style="font-size:90%">
+<h4>Composite actions [T]</h4>
+Composite actions are point-wise long-tap actions.<br>
+At the moment the only long-tap action is to <i>insert a point</i> for a line/area and snap it to a nearby point at the same time.
+The selected point is first moved to the nearby point, next it is duplicated and the new point is put after it in the line/area.
+This allows to retrace a small portion of a path by selecting the last point and inserting points backwards.<br>
+To retrace the path forward switch the selected point after each insertion.
+</div><br><p -->
+
+<h4>Dikey/Yatay sunum</h4>
+Dikey sunumda manyetik Kuzey ve Düşey, sırasıyla plan ve kesit görünümlerinde yukarı doğrudur.
+Plan görünümünün düşey yönü her zaman manyetik Kuzeydir.<br>
+Ölçümün manyetik sapması ayarlanmışsa, gerçek Kuzey yönü manyetik Kuzey okuna bir açı olarak gösterilir.<br>
+Yatay sunumda bunlar sola doğrudur; böylece plan görünümünde Doğu yukarı, kesit görünümünde ise Sağ yukarı bakar.<br>
+Yatay sunumda simgesel semboller, cihaz dikey modda tutulurken doğal görünecek şekilde döndürülür.<br><p>
+
+Krokiler her zaman manyetik Kuzey ve düşey yukarı bakacak şekilde kaydedilir ve dışa aktarılır.<br><p>
+
+<b>Uyarı. Kroki ekrandan kaybolursa, TopoDroid'i yenilemeye zorlamak için plan ve kesit arasında geçiş yapın.</b><br><p>
+
+
+<h4>Dosya düzenleyici modu [T]</h4>
+<i>Çizim penceresi</i>, <i>Ana penceredeki</i> "kroki" düğmesinden dosya düzenleme modunda açılır.
+TopoDroid kroki ".tdr" dosyaları ve (basit) <i>Therion</i> ".th2" dosyaları yüklenebilir ve düzenlenebilir.
+Değişiklikler otomatik olarak kaydedilmez; bunları kaydetmek için krokinin dışa aktarılması gerekir.<br><p>
+
+TopoDroid ".tdr" dosyaları bir ölçümle ilişkili değildir. İstasyonlar dosyadan "kullanıcı istasyonu" noktaları olarak yüklenir.<br><p>
+
+<i>Therion</i> ".th2" dosyalarının sözdizimi tam olarak desteklenmez.
+Özellikle çok çizgili sınırlı alanlar desteklenmez, çünkü TopoDroid yalnızca tek çizgili sınırlı alanlara sahiptir.<br><p>
+
+<i>Çizim penceresi</i> düzenleyici olarak açıldığında düğmeler ve menüler değişir.
+Menüler şunlardır:<br>
+<ul>
+<li>Pencereyi <i>Kapat</i></li>
+<li>Değişikliklerle birlikte th2 dosyasını <i>Kaydet</i></li>
+<li>Bir th2 dosyası <i>Aç</i></li>
+<li><i>Ekrana sığdır (Zoom fit)</i></li>
+<li><i>Paftalar (Scraps)</i></li>
+<li><i>Palet</i></li>
+<li><i>Ayarlar</i></li>
+<li><i>Yardım</i></li>
+</ul><br><p>
+
+<i>Taşı</i> modunda yalnızca diğer modlar için üç yeşil düğme vardır.<br>
+<i>Çiz</i> modunda şu düğmeler vardır: <i>geri al</i>, <i>yinele</i>, <i>araçlar</i> ve <i>çizgi/alan devamı</i>.<br>
+<i>Sil</i> ve <i>düzenle</i> modları her zamanki düğmelere sahiptir.<br><p>
+
+th2 dosyası birden fazla pafta içerebilir.
+Kroki bir ölçüme bağlı olmadığı için merkez hattı referansı, yani ana hat ve yan ölçüm yoktur.
+İstasyonlar yalnızca th2 dosyası "station" noktaları içeriyorsa mevcuttur.
+Bu durumda yakında istasyon adıyla birlikte noktalar olarak görüntülenirler.<br><p>
+
+Kroki ızgarası yalnızca bir milimetrik kağıt boyutu ayarlandığında (<i>ekrana sığdır</i> iletişim kutusu aracılığıyla) görüntülenir.<br><p>
+
+
+
+<a href="page_tools.htm">Çizim araçları paleti</a><br>
+<a href="page_therion_stations.htm">Therion istasyon noktaları</a><br>
+<a href="page_undo.htm">Geri alma yığını</a><br>
+<a href="page_shift.htm">Kroki kaydırma ve ters çevirme</a><br>
+<p>
+
+<a href="manual08.htm">&lt; Ölçüm bilgisi</a> |
+<a href="manual10.htm">Kroki çizimi &gt;</a>
+
+</body></html>

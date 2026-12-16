@@ -10,6 +10,7 @@ name-hu járatmagasság
 name-pt altura_do_conduto
 name-ro înălțime_pasaj
 name-ru высота-хода
+name-tr geçit_yüksekliği
 th_name passage-height
 orientation no
 has_value yes

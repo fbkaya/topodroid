@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="surveys_import">
+    <item quantity="zero">Ölçüm içe aktarılmadı</item>
+    <item quantity="one">Bir ölçüm içe aktarıldı</item>
+    <item quantity="other">%1$d ölçüm içe aktarıldı</item>
+  </plurals>
+  <plurals name="surveys_delete">
+    <item quantity="one">Bir ölçüm silinsin mi?</item>
+    <item quantity="other">%1$d ölçüm silinsin mi?</item>
+  </plurals>
+  <plurals name="calib_saturated_values">
+    <item quantity="one">UYARI. Bir doymuş veri</item>
+    <item quantity="other">UYARI. %1$d doymuş veri</item>
+  </plurals>
+  <plurals name="read_data">
+    <item quantity="zero">Veri okunmadı</item>
+    <item quantity="other">%1$d veri okundu</item>
+  </plurals>
+  <plurals name="read_calib_data">
+    <item quantity="zero">Kalibrasyon verisi okunmadı</item>
+    <item quantity="other">%1$d veri okundu (%2$d paket)</item>
+  </plurals>
+  <plurals name="found_calib_groups">
+    <item quantity="zero">Grup bulunamadı</item>
+    <item quantity="one">%1$d grup bulundu</item>
+    <item quantity="other">%1$d grup bulundu</item>
+  </plurals>
+  <plurals name="scan_result">
+    <item quantity="zero">Cihaz bulunamadı</item>
+    <item quantity="one">%1$d cihaz bulundu</item>
+    <item quantity="other">%1$d cihaz bulundu</item>
+  </plurals>
+  <plurals name="trilateration_success">
+    <item quantity="zero">Küme bulunamadı</item>
+    <item quantity="one">Üçgenleme başarılı: %1$d küme</item>
+    <item quantity="other">Üçgenleme başarılı: %1$d küme</item>
+  </plurals>
+  <plurals name="export_data_batch">
+    <item quantity="zero">%1$s dışa aktarma: ölçüm yok</item>
+    <item quantity="one">%1$s dışa aktarma: %2$d ölçüm</item>
+    <item quantity="other">%1$s dışa aktarma: %2$d ölçüm</item>
+  </plurals>
+
+</resources>

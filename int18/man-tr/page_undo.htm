@@ -1,0 +1,15 @@
+<html><body>
+
+<h4>GERİ ALMA YIĞINI</h4>
+
+TopoDroid, geri alma/yineleme (undo/redo) işlevini çizme/silme/düzenleme eylemlerinden oluşan bir yığın (stack) ile gerçekleştirir. Bir şey çizdiğinizde yığının en üstüne bir çizim eylemi eklenir. Geri almak, yığın işaretçisini yığında aşağı taşımak anlamına gelir (çizimi etkilemenin yanı sıra). Yinelemek ise yığın işaretçisini yukarı taşır (ve çizimi krokiye geri ekler).<br><p>
+
+"Devam ettirme" çiziminin geri alma yığını üzerindeki etkisi şudur: yeni bir çizgi oluşturulmaz ve devam ettirilen çizgi geri alma yığınının en üstüne taşınır.<br><p>
+
+Silme ve düzenleme eylemleri de geri alınabilir/yinelenebilir. Ancak bunların yığın üzerindeki etkisi çizimdeki kadar doğrudan değildir.<br><p>
+
+Çizim vektör öğelerinden oluşurken silme işlemi bir raster işlemidir. Vektör öğelerinin silinen bölge altında kalan noktaları kaldırılır. Bu durum geri alma yığınını iki şekilde etkiler. Bir öğe tamamen silinirse (ör. bir nokta öğesi), yığından çıkarılır. Silme eylemini geri almak öğeyi geri koyar, ancak yığının en üstüne yerleştirir. Bir çizginin ortasını silmek çizgi nesnesini yığından kaldırır ve yerine yığının en üstüne eklenen iki çizgi koyar. Bunu izleyen bir "geri al" işlemi iki parçayı kaldırır ve çizgiyi geri koyar, ancak yine yığının en üstüne yerleştirir.<br><p>
+
+
+
+</body></html>

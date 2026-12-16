@@ -1,0 +1,69 @@
+<html>
+<body>
+
+<h4>ATIŞ/KROKİ FOTOĞRAFI</h4>
+
+<div style="font-size=90%">
+Bu iletişim kutusu, ikincil <i>Atış düzenleme</i> iletişim kutusundaki <i>Fotoğraf</i> düğmesinden veya <u>Çizim penceresinde</u> bir "fotoğraf" noktası ya da fotoğraflı enine kesit eklendiğinde açılır.<br><p>
+
+Çekeceğiniz fotoğrafın <b>açıklaması</b> için bir metin alanı bulunur.<br><p>
+
+Düğmeler:
+<ul>
+<li><b>Tamam</b> iletişim kutusunu kapatır ve fotoğraf çekmeye başlar.</li>
+<li><b>İptal</b> iletişim kutusunu kapatır.</li>
+</ul><br><p>
+
+TopoDroid basit bir kamera uygulaması içerir.
+Benzersiz özelliği, cihazın azimut ve eğim değerlerini görüntü dosyasındaki EXIF etiketlerine kaydetmesidir.
+Azimut GPS_LONGITUDE olarak, eğim ise GPS_LATITUDE (işaretiyle birlikte) olarak saklanır.
+<br>
+TopoDroid tarafından ayarlanan EXIF etiketleri şunlardır:
+<ul>
+<li><i>Software</i>: "TopoDroid" ve sürümü, boşlukla ayrılmış [Android 7 ve üzeri]</li>
+<li><i>Orientation</i></li>
+<li><i>Datetime</i> [yyyy.MM.dd]</li>
+<li><i>GPS latitude</i>: eğim [1/100&deg;]</li>
+<li><i>GPS latitude ref</i>: "N" veya "S"</li>
+<li><i>GPS longitude</i>: azimut [1/100&deg;]</li>
+<li><i>GPS longitude ref</i>: "E"</li>
+<li><i>Image description</i>: 1/100&deg; cinsinden azimut ve eğim, boşlukla ayrılmış</li>
+</ul>
+<br><p>
+
+Fotoğrafın yönü, kameranın bakış yönüdür.<br><p>
+
+"Fotoğraf" noktası veya fotoğraflı enine kesit için TopoDroid kamerasının ekranında ortalanmış bir artı işareti (nişangah) bulunur.<br><p>
+
+TopoDroid yönü (azimut ve eğim) almak için Android sensörlerini kullanır.
+Sensör doğruluğu düşükse veya bir sensör arızası varsa bir uyarı görüntülenir.<br><p>
+
+TopoDroid kamerasının sağ alt köşesinde şu düğmeler bulunur:
+<ul>
+<li><b>kamera</b>. Kırmızı: hazır, fotoğraf çekmek için dokunun. Mavi: beklemede, kamerayı etkinleştirmek için dokunun.</li>
+<li><b>düzenle</b> fotoğrafı kaydeder ve üzerine çizim yapmaya izin verir (yalnızca yeni kamera ile) [T]</li>
+<li><b>disket</b> fotoğrafı (JPG) veya çizimi (PNG) kaydeder</li>
+<li><b>geri</b> görüntüyü kaydetmeden pencereyi kapatır.</li>
+</ul>
+
+JPEG görüntüsü kullanılamıyorsa bir uyarı gösterilir.
+Bir saniye bekleyip yeniden denemelisiniz.<br><p>
+
+Ekran dik konumdayken fotoğraf dikey (portre) olur.
+Ekran sola veya sağa çevrildiğinde fotoğraf yatay (manzara) olur.<br><p>
+
+Yakınlaştırma düğmeleri ekranın alt-orta kısmına dokunularak açılır.
+Büyük yakınlaştırma adımları için yakınlaştırma düğmelerine art arda hızlıca dokunun.<br><p>
+
+<b>Kamera uygulaması</b><br>
+TopoDroid'de iki kamera uygulaması bulunur: ilki eski Android camera API'sini, ikincisi yeni Android camera2 API'sini kullanır.<br>
+Android 5'ten itibaren TopoDroid yeni kamera uygulamasını kullanır.
+Eski cihazlarda eski uygulamayı kullanır.<br><p>
+
+Yeni camera2 API'si ile beş fotoğraf çekme denemesi sınırı vardır; bundan sonra <i>kamera</i> düğmesi artık kullanılamaz.<br><p>
+
+
+</div>
+
+</body>
+</html>

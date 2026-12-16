@@ -7,6 +7,7 @@ name-hu kő_járda
 name-pt passarela_de_pedra
 name-ro trotuar_piatră
 name-ru каменная_дорожка
+name-tr taş_yürüyüş_yolu
 th_name walkway:stone
 group trail
 color 0x7f7f7f 0x66

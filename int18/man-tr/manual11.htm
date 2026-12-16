@@ -1,0 +1,131 @@
+<html><body>
+<h3>[11] ENİNE KESİTLER</h3>
+
+Enine kesitler özel bir yapıya sahiptir; çünkü ana çizime ait değillerdir, bunun yerine plan veya kesit görünümüyle ilişkilendirilmiş bağımsız çizimlerdir.
+TopoDroid'de iki tür enine kesit vardır: <u>ana hat</u> enine kesiti ve <u>istasyon</u> enine kesiti.<br>
+İlki bir ana hattı keser ve bir "kesit" (section) çizgisi çizilerek tanımlanır.<br>
+İkincisi ise <i>istasyon noktası</i> iletişim kutusu aracılığıyla bir istasyonda tanımlanır.<br><p>
+
+Enine kesit çizilebilir ve/veya kendisine bir fotoğraf eklenebilir.<br>
+Enine kesit fotoğrafları, ölçüm fotoğrafları listesine dahil edilir ve 3B görüntüleyicide gösterilebilir.<br><p>
+
+
+Plan görünümü enine kesiti her zaman düşey bir düzlemdedir ve yukarı yön düşey eksendir.<br>
+Kesit görünümü enine kesitleri düşey veya yatay olabilir ya da ilgili ayar etkinse eğik olabilir [T].<br><p>
+
+Bir enine kesite açıklama (yorum) ekleyebilirsiniz.<br><p>
+
+<b>Ana hat enine kesiti</b><p>
+TopoDroid'e bir enine kesit çizmek istediğinizi belirtmek için, plan görünümünde veya kesit görünümünde bir "kesit" (section) çizgisi çizmeniz gerekir. Kesit çizgisi, enine kesitin konumunu ve yönelimini belirler.<br><p>
+
+Enine kesit, mağaranın kendisini kesen bir düzlemdeki şeklidir. Enine kesitin yönelimi bu düzlemin yönelimidir; yani düzleme dik olan ve bakış yönünü gösteren doğrunun yönüdür. Enine kesitin yönelimini kesit çizgisini çizme yönünüzle belirlersiniz. Bir gösterge olarak kesit çizgisinde, çizgiden enine kesitin bakış yönüne doğru uzanan bir çentik bulunur.<br>
+Bu "çentiğin" boyutu <i>ayarlar</i> iletişim kutusundan ayarlanabilir.<br><p>
+
+Fotoğraflı enine kesit veya çizimli enine kesit arasında seçim yapabilirsiniz. İlk durumda, mağara haritasını çizerken galerinin şeklini size hatırlatacak bir fotoğraf çekmeniz yeterlidir. Boyut referansı olması için fotoğrafta bir mağaracı arkadaşınızın yer almasına dikkat edin.<br><p>
+
+İkinci durumda, TopoDroid'in normal çizim araçlarını kullanarak enine kesiti bir tuval üzerine çizersiniz. Referans olarak TopoDroid, enine kesitin kestiği ana hat atışını ve uç noktalarındaki yan ölçüm (splay) atışlarını gösterir. Öndeki istasyon (enine kesitin baktığı istasyon) çizim ızgarasının merkezinde yer alır. Öndeki yan ölçümler açık gri, arkadakiler ise daha ince ve koyu gridir. Tüm atışlar enine kesit düzlemine izdüşürülmüş olarak gösterilir. Beyaz bir nokta, kesit düzleminin ana hattı kestiği yeri işaretler [T].<br><p>
+
+Ana hat enine kesitleri, "düzenle" modunda kesit çizgisi veya kesit noktası seçilip <i>düzenle</i> düğmesine dokunularak yeniden açılabilir ve değiştirilebilir.<br><p>
+
+<b>Plan görünümünde enine kesitler</b><br>
+Plan görünümünde tanımlanan enine kesitler her zaman düşey bir düzlemdedir (sıfır eğim). Yönelimleri (yani enine kesit düzleminin azimutu) kesit çizgisinin açısıyla belirlenir. Çoğu zaman kesit düzlemi galeriye diktir, ancak gereken herhangi bir açıda da olabilir. Örneğin, soldan sağa çizilen bir kesit çizgisinin (ör. yatay, düşeyden 90&deg; açı) bakış yönü manyetik Kuzey'edir (yukarı, azimut 0). 120&deg; açıyla hafifçe aşağı doğru çizilirse, bakış yönü 30&deg; azimuta sahip olur.<br>
+Kesilen ana hat, enine kesit ana hatla aynı azimuta sahip olduğunda (yani kesit çizgisi ana hatta dik olduğunda) düşey olarak gösterilir. Aksi takdirde sağa veya sola eğik görünür.<br><p>
+
+Plan görünümünde birden fazla ana hattı kesen bir enine kesit oluşturmak mümkündür. Kesilen tüm ana hatlar ve istasyonlarındaki yan ölçümler, enine kesit çizimi için referans olarak gösterilir. Kesişme noktası her ana hat üzerinde işaretlenir.<br>
+
+<img src="plan-xsection.png" >
+<br><p>
+
+<b>Kesit görünümünde enine kesitler</b><br>
+Kesit görünümündeki enine kesitler "yatay" (kuyulardaki düşey atışlarda) veya "düşey" (az çok yatay galerilerde) olabilir.
+
+Ana hattın eğimi H-eşiği (H-threshold) ayar değerini aşarsa "yatay" olarak kabul edilirler.<br><p>
+
+"Düşey" enine kesitler, neredeyse düşey bir kesit çizgisi çizilerek tanımlanmalıdır.
+Her zaman kesilen ana hattın azimutuna (veya kesit çizgisinin yönü ana hattın yönüne zıtsa bunun tersi azimuta) sahiptirler. Enine kesit ana hatla aynı azimuta sahip olduğundan kesilen ana hat düşey olarak gösterilir.<br><p>
+
+"Yatay" enine kesitler, neredeyse yatay bir kesit çizgisi çizilerek tanımlanır.
+Kesit çizgisi sağdan sola doğru çizilirse enine kesit aşağı yönlü olur ve -90&deg; eğime sahiptir. Bu, yukarıdan bakılan bir "yatay" enine kesittir. Bir haritayı bir yüzeye serip yukarıdan bakmak daha doğal olduğu için çoğu zaman "yatay" enine kesitleri bu şekilde çizmek istersiniz. Kesit çizgisini soldan sağa doğru çizerseniz enine kesit yukarı yönlü olur (+90&deg; eğim).<br><p>
+
+Yatay enine kesitler her zaman manyetik Kuzey yukarıda olacak şekilde gösterilir. Kesit çizgisi sağdan sola çizildiyse yukarıdan, soldan sağa çizildiyse aşağıdan görünürler.
+Bunlara Kuzey'e yönlendirilmiş 4 m uzunluğunda bir referans çizgisi eklenir.
+Kesite yukarıdan bakılıyorsa, manyetik sapma negatif olduğunda Kuzey çizgisi düşey yönün sağında, pozitif olduğunda solundadır.
+Kesite aşağıdan bakılıyorsa, manyetik sapma negatif olduğunda Kuzey çizgisi solda, pozitif olduğunda sağdadır.
+Ana hat kendi azimutunda gösterilir.<br><p>
+
+<img src="hsection.png" >
+<br><p>
+
+"Eğik enine kesitler" ayarı etkinse, kesit görünümü enine kesitlerini değişken eğimli düzlemlerde (kesit çizgisinin eğimine yakın 10&deg;'nin katları) tanımlamak mümkündür.<br><p>
+
+Açılmış kesit görünümünde ana hat enine kesiti tek bir ana hattı kesmelidir.
+İzdüşüm kesit görünümlerinde çoklu ana hat enine kesitlerine izin verilir.
+Düşey enine kesitler için enine kesit düzleminin azimutu, izdüşüm kesitlerde kesit görünümüne dik, açılmış kesitlerde ise kesilen ana hatta diktir.<br><p>
+
+<img src="profile-xsection.png" >
+<br><p>
+
+<b>Ana hat enine kesit iletişim kutusu</b><br>
+Ana hat enine kesit iletişim kutusu şunları gösterir:
+<ul>
+<li>ana hat istasyonları</li>
+<li>enine kesit kimliği (id)</li>
+<li>enine kesit açıklaması için metin alanı</li>
+</ul>
+Çoklu ana hat enine kesitlerinde, iletişim kutusu ana hat istasyonları yerine enine kesitin kestiği ana hatların kimliklerini listeler.
+<br><p>
+
+<b>İstasyon enine kesitleri</b> [E]<br>
+Bu, enine kesit eklemenin başka bir yoludur.
+<i>Düzenle</i> modunda bir istasyon noktasına dokunarak açtığınız "İstasyon" iletişim kutusu, istasyon koordinatlarını gösterir ve şu düğmelere sahiptir:
+<ul style="margin-top=0">
+<li><i>Kaydet</i>: girilen açıklamayı kaydeder.</li>
+<li><i>Tamam</i>: ölçüme bu istasyondan devam eder. İstasyonu "etkin istasyon" (bir sonraki atışın bağlanacağı istasyon) olarak ayarlar.</li>
+<li><i>Yan ölçümler</i>: istasyondaki yan ölçümlerin görünürlüğünü açar/kapatır.</li>
+<li><i>Enine kesit</i>: istasyondaki enine kesiti açar.</li>
+<li>İstasyonda bir enine kesit oluşturmak için üç düğme.</li>
+<li><i>Kayıtlı istasyon</i>: mevcut istasyon seçili olarak <i>Kayıtlı istasyonlar</i> iletişim kutusunu açar, böylece istasyon kaydedilebilir.</li>
+</ul>
+
+İstasyondaki ana hatların ortalama eğimi, atış "düşey eşik" ayarından küçükse istasyon enine kesiti istasyondan geçen düşey bir düzlemde çizilir; aksi takdirde yataydır.
+İstasyon enine kesiti, galerinin şeklini tanımlamak için istasyon çevresinde birkaç yan ölçüm atışı aldığınızda kullanışlıdır.
+Enine kesit düzlemi <i>pusula</i> düğmesi ile yönlendirilebilir.
+İstasyonda yalnızca iki ana hat varsa, düzlem ana hatların (yatay izdüşümlerinin) oluşturduğu açıların açıortayı boyunca yönlendirilir. Yalnızca bir ana hat varsa ona dik olarak yönlendirilir. İkiden fazla ana hat varsa <i>pusula</i> düğmesini kullanmanız gerekir.<br><p>
+
+İstasyon enine kesitleri, "düzenle" modunda istasyon veya kesit noktası seçilip <i>Enine kesit</i> düğmesine dokunularak yeniden açılabilir ve değiştirilebilir.<br><p>
+
+<b>Kesit noktaları</b><br>
+İster bir kesit çizgisi çizerek ister bir istasyonda ekleyerek bir enine kesit oluşturduğunuzda, çizime ilgili bir kesit noktası eklenir.
+Bu nokta, enine kesitin çizim üzerindeki yerini işaretler.
+Kesit noktaları, küçük beyaz bir artı ve bunları ilgili kesit çizgisine veya istasyona bağlayan turuncu bir çizgi olarak gösterilir.<br>
+Enine kesit silinirse, ilgili kesit noktası da silinir.<br><p>
+
+Enine kesit çiziminin taslağı (dış hatları) kesit noktasında gösterilir.<br>
+Taslak, (düzenle modunda) kesit noktası seçilip sürüklenerek taşınabilir.<br>
+Bir kesit noktası seçiliyken "özellikler" düğmesine dokunmak, enine kesit çizimini çizim yapmak üzere açar.<br><p>
+
+<i>Kesit noktasını</i> silmek enine kesiti kaldırmaz, ancak enine kesitin taslağı artık gösterilmez.<br>
+Enine kesit taslağını yeniden göstermek için bir kesit noktası tekrar eklenmelidir.<br>
+İstasyon enine kesitleri için bu işlem istasyon noktası iletişim kutusu aracılığıyla yapılır.<br>
+Ana hat enine kesitleri için ise kesit çizgisi iletişim kutusu aracılığıyla yapılır.<br><p>
+
+
+Enine kesit, yalnızca ana hat enine kesitleri için <i>kesit çizgisi</i> silinerek veya istasyon enine kesitleri için istasyon noktası iletişim kutusu aracılığıyla silinir.<br><p>
+
+<b>Enine kesit dosyaları</b><br>
+Her enine kesit, "tdr" alt klasöründe ayrı bir dosyaya kaydedilir. Dosyalar ardışık adlar alır: "MySurvey-xx0.tdr", "MySurvey-xx1.tdr" vb. Adın "xx0" numaralandırma kısmı, bir kesit oluşturduğunuzda veya düzenlediğinizde açılan Kesit iletişim kutusunda da gösterilir.<br>
+Bir enine kesit silindiğinde dosyası da silinir.<br><p>
+
+Enine kesitler, <i>cSurvey</i> biçimi hariç diğer çizimler gibi başka biçimlere dışa aktarılabilir.
+Enine kesitler, DXF, SVG ve <i>cSurvey</i> biçimlerindeki çizim dışa aktarımlarına ilgili kesit noktasında dahil edilir.<br><p>
+
+Ayrıca bkz.<br>
+<a href="page_sketch_station.htm">Çizim istasyonu düzenleme iletişim kutusu</a>,<br>
+<a href="page_line_dialog.htm">Çizim çizgisi düzenleme iletişim kutusu</a>.
+<a href="page_line_section_dialog.htm">Kesit çizgisi iletişim kutusu</a>.
+<br><p>
+
+<a href="manual10.htm">&lt; Kroki çizimi</a> |
+<a href="manual12.htm">Genel bakış penceresi &gt;</a>
+
+</body></html>

@@ -8,6 +8,7 @@ name-hu alacsony_plafon
 name-pt teto_baixo
 name-ro tavan_jos
 name-ru низкий_потолок
+name-tr alçak_tavan
 th_name low-ceiling
 group ceiling
 color 0x85e0a3 0xff

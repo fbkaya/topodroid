@@ -1,0 +1,140 @@
+<html><body>
+<h3>[3] CİHAZ PENCERESİ</h3>
+
+<u>Cihaz Penceresini</u> açmak için <u>Ana penceredeki</u> <i>Cihaz</i> düğmesine dokunun.
+Bilinen cihazların listesi alt kısımda gösterilir.<br><p>
+
+<img src="btn_devices.png" height="36" border="1"><br><p>
+
+TopoDroid aynı anda tek bir cihazla çalışır.
+Seçmek için listedeki girişine dokunun. Seçilen cihazın adı üst kısımda, düğmelerin hemen altında gösterilir.
+Hiçbir cihaz seçili değilse, "Cihaz seçilmedi" yazan kırmızı bir mesaj görünür.<br><p>
+
+Tanımlanmışsa ve bağlantı modu "sürekli" değilse, alternatif cihazın adı aşağıda sarı renkte gösterilir.<br><p>
+
+<b>Desteklenen cihazlar</b><br>
+TopoDroid yalnızca Android sistemine bağlı ve eşleştirilmiş cihazları kullanır.
+Cihazlar, Bluetooth adlarına göre Android ile eşleştirilmiş cihazlar listesinden seçilir.<br>
+Aşağıdaki cihazlar desteklenmektedir veya desteği geliştirme aşamasındadır:
+<table>
+<tr><td><b>Cihaz</b></td><td><b>Bluetooth modeli</b></td><td><b>Destek</b></td></tr>
+<tr><td>DistoX v. 1</td><td>DistoX</td><td>tam</td></tr>
+<tr><td>DistoX v. 2</td><td>DistoX2</td><td>tam</td></tr>
+<tr><td>DistoX BLE</td><td>DistoXBLE</td><td>tam</td></tr>
+<tr><td>BRIC 4</td><td>BRIC4</td><td>tam</td></tr>
+<tr><td>BRIC 5</td><td>BRIC5</td><td>test edilmedi</td></tr>
+<tr><td>SAP 5</td><td>SAP5</td><td>tam</td></tr>
+<tr><td>SAP 6</td><td>SAP6</td><td>kısmen test edildi</td></tr>
+<tr><td>Cavway X1</td><td>Cavway</td><td>tam</td></tr>
+<tr><td>DiscoX</td><td>DiscoX</td><td>hata ayıklama aşamasında [T]</td></tr>
+<tr><td>JedEye</td><td>JedEye</td><td>hata ayıklama aşamasında [T]</td></tr>
+</table>
+<br>
+TopoDroid, adı bunlardan biri olmayan cihazları tanımaz.<br><p>
+
+<h4>İŞLEMLER</h4>
+<ul style="margin-top=0">
+<li>bir cihaz girişine dokunmak onu etkin mevcut cihaz yapar</li>
+<li>bir cihaz girişine uzun dokunmak cihaz özelliklerini düzenlemek için bir <a href="page_device_name.htm">iletişim kutusu</a> açar</li>
+</ul><br><p>
+
+<b>Cihaz özellikleri</b><br>
+Varsayılan olarak TopoDroid, bir cihazın adı olarak Bluetooth MAC adresini kullanır.
+Birden fazla cihazı daha kolay ayırt edebilmek için cihazlara <u>takma adlar</u> verilebilir.<br><p>
+TopoDroid aynı anda tek bir cihazla çalışsa da bir <u>alternatif cihaz</u> belirlemeye olanak tanır.
+Bu seçenek, ölçüm sırasında iki cihaz arasında daha hızlı geçiş yapmayı sağlar.<br><p>
+Son olarak, bir cihazı <u>unutmak</u> mümkündür: bu işlem cihazı TopoDroid veritabanından
+ve Android bağlı cihazlarından (eşleştirilmişse) etkili bir şekilde kaldırır.<br><p>
+
+<h4>DÜĞMELER</h4>
+<ul style="margin-top=0">
+<li><img src="btn_bluetooth.png" width="36" border="1"> Bluetooth bağlantısını sıfırla.</li>
+<li><img src="btn_info.png" width="36" border="1"> cihaz bilgileri [N,*]</li>
+<li><img src="btn_toggle.png" width="36" border="1"> DistoX kalibrasyon modunu açıp kapat [*] (yalnızca DistoX için)</li>
+<li><img src="btn_2compute.png" width="36" border="1"> <a href="page_calib_dialog.htm">kalibrasyonlar</a> listesi</li>
+<li><img src="btn_read.png" width="36" border="1"> DistoX/Cavway'den kalibrasyon katsayılarını oku ve görüntüle [A,*]</li>
+<li><img src="btn_memory.png" width="36" border="1"> <a href="page_memory.htm">DistoX</a>, <a href="page_bric_memory.htm">BRIC4</a> veya <a href="page_cavway_memory.htm">Cavway</a> bellek işlevleri [*]</li>
+</ul><br><p>
+
+[*] Bu işlemler cihazla iletişim gerektirir.<br><p>
+
+<i>DistoX</i>, <i>Cavway</i> ve <i>JedEye</i> için tüm düğmeler etkindir.<br>
+<i>BRIC</i> için ilk üç düğme etkindir.<br>
+<i>SAP</i> ve <i>DiscoX</i> için yalnızca ilk düğme etkindir.<br><p>
+
+<i>DistoX</i> kalibrasyon modunu açıp kapatma ilk denemede başarısız olursa, ikinci kez tekrarlayın.<br><p>
+
+TopoDroid bağlıysa ve veri indiriyorsa cihaz bilgilerini okuma başarısız olur.
+Bu durum, <u>Cihaz penceresi</u> <u>Ölçüm Verileri penceresinden</u> açıldığında meydana gelebilir.
+<br><p>
+
+<h4>MENÜLER</h4>
+<ul style="margin-top=0">
+<li>Pencereyi <u>Kapat</u>.</li>
+<li>Yeni BLE cihazları için <u>Tara</u> [N,*].</li>
+<li><u>Bağlantıyı kes</u>, etkin cihazı temizler [A]</li>
+<li>DistoX (v. 2 ve BLE) için <a href="page_firmware.htm">donanım yazılımlarını (firmware)</a> döküm al ve yükle [E,*]</li>
+<li>Bluetooth paketlerinin günlüğünü görüntüle [T]</li>
+<li><u>Ayarlar</u></li>
+<li><u>Yardım</u></li>
+</ul><br>
+
+<b>Bluetooth taraması</b><br>
+Bir BLE cihazı MAC adresiyle görünmüyorsa, "BT tarama" menüsü ile keşfedilebilir.
+BLE cihazları eklemek için cihaz açıkken bir BT taraması yapmak yeterlidir. Tarama için <i>Konum</i> izni gereklidir.
+Android 11 ve öncesinde "Konum" etkin olmadığı sürece cihaz bulunamaz.
+Tarama birkaç saniye sürer ve keşfedilen cihazlar listede görünür.
+Tarama sırasında "Bluetooth" düğmesi turuncuya döner ve üzerine basıldığında tarama sona erer.<br><p>
+
+Klasik Bluetooth cihazları (DistoX v. 1 ve 2), sistem Ayarlar uygulaması kullanılarak Android'e bağlanmalı ve eşleştirilmelidir.<br>
+<i>DistoX</i> PIN kodu "0000" (dört sıfır) şeklindedir.<br>
+<i>SAP</i> PIN kodu "000000" (altı sıfır) şeklindedir.<br><p>
+
+<h4>CİHAZ AYARLARI</h4>
+<ul style="margin-top=0">
+<li><i>Bluetooth</i>: başlangıçta etkinleştirme, devre dışı bırakma veya kontrol etme [varsayılan "kontrol et"]</li>
+<li><i>Yeni veri sayısı</i>: indirmeden önce yeni veri sayısını al (isteğe bağlı mod) [varsayılan "hayır"]</li>
+</ul><br><p>
+
+Aşağıdaki ayarlar yalnızca DistoX (klasik Bluetooth kullanan) için geçerlidir.
+<ul style="margin-top=0">
+<li><i>Veri bağlantı modu</i>: "İsteğe bağlı", "sürekli" veya "çoklu toplu" [varsayılan "isteğe bağlı"]</li>
+<!-- li><i>Auto reconnect</i>: automatically reconnect if the connection is lost in "continuous" data download-mode [default "no"]</li -->
+<li>DistoX <i>Soket</i> türü: Normal veya "güvensiz" [varsayılan "güvensiz"]</li>
+<!-- li>DistoX <i>Z6-workaround</i>: a download timeout error on Z6 phone, and possibly other devices. It is safe to leave this enabled [default "on"]</li -->
+<!-- li><i>Auto pairing</i>: whether TopoDroid should try to pair with the DistoX selected from a scan [default "no"]</li -->
+</ul><br><p>
+
+<b>Veri bağlantı modu</b><br>
+DistoX/Cavway için üç bağlantı modu vardır.
+<ul>
+<li><i>İsteğe bağlı</i> modda veriler toplu halde indirilir ve indirilecek başka veri kalmadığında bağlantı kapatılır.</li>
+<li><i>Sürekli</i> modda TopoDroid cihaza bağlı kalır ve atışlar yapıldığı anda indirilir.
+Cihaz ile Android bağlantısı koparsa TopoDroid tekrar tekrar yeniden bağlanmaya çalışır.
+Aksi takdirde Bluetooth bağlantısı kapatılır.</li>
+<li><i>Çoklu toplu</i> mod, "isteğe bağlı" mod gibidir ancak <u>Ölçüm Verileri penceresindeki</u> veya <u>Çizim penceresindeki</u> "indir" düğmesine uzun dokunmak
+cihazı değiştirir. Eğer (<u>Cihaz penceresinde</u>) bir "ikinci" DistoX/Cavway ayarladıysanız mevcut cihazla yer değiştirir.
+Aksi takdirde bilinen cihazlar arasından birini seçmeniz için bir iletişim kutusu açılır.</li>
+</ul>
+<br>
+"Çoklu toplu" modda, mevcut cihaz <u>Ölçüm Verileri</u> ve <u>Çizim pencerelerinin</u> başlığında gösterilir.<br>
+Bağlantı modu yalnızca veri indirme için geçerlidir. Diğer cihaz işlevleri tek seferlik sorgu modu kullanır.
+<br><p>
+
+<i>SAP</i>, <i>BRIC</i>, <i>DiscoX</i> ve <i>JedEye</i> her zaman <i>sürekli</i> modda bağlanır.<br><p>
+
+<a href="page_geek.htm">İkincil ayarlar</a>: <i>Bağlantı gecikmesi</i>, <i>Çift Cihazlı ölçüm</i>, <i>Veri duraklaması</i>, <i>Veri hazır bekleme gecikmesi</i>, <i>Lazer duraklaması</i>, <i>Atış duraklaması</i>.<br><p>
+
+<a href="page_device_select.htm">Cihazlar</a><br>
+<a href="page_trouble.htm">DistoX sorun giderme</a><br>
+<a href="page_distox.htm">DistoX işlevleri</a><br>
+<a href="page_bric.htm">BRIC işlevleri</a><br>
+<a href="page_sap.htm">SAP işlevleri</a><br>
+<a href="page_cavway.htm">Cavway işlevleri</a><br>
+<a href="page_jedeye.htm">JedEye işlevleri</a><br>
+<p>
+
+<a href="manual02.htm">&lt; Ana pencere</a> |
+<a href="manual04.htm">Kalibrasyon Bilgileri penceresi &gt;</a>
+
+</body></html>

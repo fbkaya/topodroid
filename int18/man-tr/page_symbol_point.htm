@@ -1,0 +1,53 @@
+<html><body>
+<h4>NOKTA ARAÇLARI</h4>
+
+
+"Nokta" araçları metin dosyalarında tanımlanır.<br><p>
+
+Üç nokta aracı: "user", "section" ve "label" (metin), programda yerleşiktir.
+Diğerleri TopoDroid özel klasörü olan <i>point</i> içinden yüklenir.
+Bu dizin, dağıtım apk'sinde paketlenmiş nokta araçlarıyla doldurulur.
+İhtiyacınız olmayan araçları silebilir, değiştirmek istediklerinizi düzenleyebilir ve
+apk'de bulunmayan yenilerini ekleyebilirsiniz.<br><p>
+
+Nokta aracı dosyası, çizim aracının özelliklerini belirten satırlar içerir.
+<ul>
+<li>"symbol point" satırı [zorunlu]</li>
+<li>"name NAME", burada NAME noktanın varsayılan adıdır [zorunlu]</li>
+<li>çevrilmiş adlar, ör. "name-es ..." [çevrilmiş adlar isteğe bağlıdır]</li>
+<li>"th_name NAME", burada NAME <i>Therion</i> adıdır. Dosya adı, olası "u" öneki olmadan <i>Therion</i> adıyla aynı olmalıdır: [zorunlu]</li>
+<li>"color rgb" (onaltılık/hex formatında rgb, örneğin kırmızı '0xff0000') [zorunlu]</li>
+<li>"orientation FLAG" [isteğe bağlı, yoksa false, FLAG '1' veya 'yes' ise true]</li>
+<li>"has_text FLAG" [isteğe bağlı, yoksa false, FLAG '1' veya 'yes' ise true]</li>
+<li>"roundtrip VALUE" [isteğe bağlı, SVG-roundtrip için VALUE 1 (walls_shp), 2 (walls_sym), 3 (detail_shp), 4 (detail_sym) olabilir - varsayılan 4]</li>
+<li>"level" view_flag [isteğe bağlı, noktanın görüntüleme seviyesi; yoksa seviye 1 olarak ayarlanır]</li>
+<li>"path" nokta sembolü yolunu başlatır. Bu yol aşağıdaki komutlarla belirtilir:
+<ul>
+<li>"moveTo X Y"</li>
+<li>"lineTo X Y"</li>
+<li>"cubicTo X1 Y1 X2 Y2 X Y"</li>
+<li>"addCircle X Y R": (X,Y) merkez, R yarıçap</li>
+<li>"arcTo X0 Y0 X1 Y1 FROM_ANGLE SPAN_ANGLE": (X0,Y0 - X1,Y1) sınırlayıcı dikdörtgen, açılar derece cinsinden, 0 X ekseni boyunca, yön saat yönündedir (CW)</li>
+</ul>
+<li>"endpath" araç yolunun sonunu işaretler</li>
+<li>"endsymbol"</li>
+</ul>
+
+<b>Ad</b><br>
+İngilizce nokta "name" değeri zorunludur.<br>
+Adın diğer dillere çevirisi isteğe bağlıdır.<br>
+Adlar boşluk içermemelidir; yerine alt çizgi '_' kullanın.<br>
+<i>Therion</i> adı dosya adıyla örtüşmelidir. <i>Therion</i> adı tire '-' içerdiğinde ve bu dosya adlarında geçersiz bir karakter olduğunda
+sorun çıkabilir. Bu durumda dosya adında eşittir karakteri '=' kullanın;
+sembol dosyalarının zip arşivini oluşturan betik, dosya adlarındaki '=' karakterini '-' ile değiştirir.<br>
+<i>Therion</i> adları ve dosya adı boşluk içermemelidir.<br><p>
+
+<b>Yönelim</b><br>
+"orientation" özniteliği ayarlanırsa nokta sembolü belirli bir açıyla çizilebilir ve döndürülebilir.<br><p>
+
+<b>Tuval görünümleri</b> (katmanlar)<br>
+"level" özniteliği, bu nokta öğeleri için etkinleştirilen görünümlerin bayrak değerini alır.<br>
+Bayrak değeri 1 (taban/base), 2 (zemin/floor), 4 (dolgular/fills), 8 (tavan/ceiling) ve 16 (kalıntılar/artifacts) sayılarının toplamıdır.
+<br><p>
+
+</body></html>

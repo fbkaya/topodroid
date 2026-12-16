@@ -1,0 +1,105 @@
+
+<html><body>
+<h4>CİHAZ SEÇİMİ</h4>
+
+TopoDroid aşağıdaki cihazları destekler:
+<ul>
+<li><i>DistoX</i> (birinci sürüm)</li>
+<li><i>DistoX2</i> (ikinci sürüm)</li>
+<li><i>DistoXBLE</i> (üçüncü sürüm)</li>
+<li><i>SAP5</i> ve <i>SAP6</i> (Shetland Attack Pony), yalnızca Bluetooth özellikli modeller</li>
+<lI><i>BRIC4</i> ve <i>BRIC5</i> (Bluetooth Ruggerized Integrated Cartographer)</li>
+<lI><i>Cavway X1</i></li>
+<lI><i>DiscoX</i></li>
+<lI><i>JedEye</i></li>
+</ul>
+
+Tüm cihazlar Android ile eşleştirilmiş olmalıdır.<br><p>
+
+TopoDroid aynı anda yalnızca bir cihazla çalışır, aksi takdirde farklı cihazlardan gelen veriler birbirine karışır.
+Veriler sürekli olarak (<u>sürekli</u> mod) veya toplu halde (<u>isteğe bağlı</u> mod) indirilebilir.
+İki mod arasındaki fark, veri indirme bittiğinde veya cihazla bağlantı koptuğunda <u>sürekli</u> modun etkin kalması, <u>isteğe bağlı</u> modun ise kapanmasıdır.<br><p>
+
+<i>SAP</i>, <i>BRIC</i>, <i>DiscoX</i> ve <i>JedEye</i> verileri yalnızca sürekli modda indirir.<br><p>
+
+<i>DistoX</i> ve <i>Cavway</i> cihazlarıyla TopoDroid aynı anda birden fazla cihazla çalışabilir (<u>çoklu toplu</u> mod), ancak veriler yine de aynı anda yalnızca bir cihazdan indirilir.<br>
+<i>İkinci Disto</i> ayarı etkinleştirilmişse, <i>indir</i> düğmesine uzun dokunmak ayarlanmış olan ikinci Disto cihazına geçiş yapar. Aksi takdirde <a href="page_device_select.htm">Cihaz seçimi</a> iletişim kutusunu açar.
+<i>İkinci Disto</i> etkin değilse ve <i>veri indirme modu</i> <i>çoklu toplu</i> olarak ayarlanmışsa, <i>indir</i> düğmesine uzun dokunmak verilerin hangi Disto cihazından indirileceğini seçmek için <a href="page_device_select.htm">Cihaz seçimi</a> iletişim kutusunu açar.<br><p>
+
+<b>Shetland Attack Pony (SAP)</b><br>
+
+TopoDroid, Bluetooth özellikli Shetland Attack Pony sürüm 5 (<i>SAP5</i>) ve sürüm 6 (<i>SAP6</i>) modellerini destekler.<br>
+SAP, Android <i>Ayarlar</i> uygulaması kullanılarak "eşleştirilmişse" (PIN "000000", altı sıfır) veya uygulama veritabanında kayıtlıysa, <i>SAP</i>, <i>Cihaz Penceresindeki</i> bilinen cihazlar arasında listelenir.
+"SAP XX MAC-adresi" olarak görünür; burada "XX", <i>SAP</i>'ın iki harfli kodudur, örneğin "HG".<br>
+<i>SAP</i>'ı geçerli cihaz olarak seçmek için listedeki girişine dokunun.<br><p>
+
+Bağlıyken <i>SAP</i>, atış verileri cihazda saklansa da silinse de tüm atış değerlerini uygulamaya aktarır.<br><p>
+
+<i>SAP5</i> veri iletim protokolü, verilerin alındığına dair onay (acknowledgment) içermez. Bu nedenle:
+<ul>
+<li><i>SAP5</i> bağlı değilse, atış değerleri uygulamaya <u>aktarılmaz</u>.</li>
+<li>yeniden bağlanıldığında <i>SAP5</i>, bağlı değilken saklanan atış verilerini <u>aktarmaz</u>.</li>
+</ul>
+<br><p>
+
+<i>SAP6</i> veri iletim protokolü alım onayını içerir.<br><p>
+
+<i>SAP</i>, "saklanmış" verileri dahili belleğinde tutar.
+Bunlar <i>SAP</i> <i>PonyTrainer</i> programı kullanılarak Survex dosyası olarak alınabilir.<br><p>
+
+<i>SAP</i> kalibrasyonu cihaz tarafından yapılır ve harici bir program gerektirmez.<br><p>
+
+<b>BRIC</b><br>
+
+TopoDroid, <i>BRIC</i> sürüm 4 ve 5'i destekler.<br>
+Tüm BLE cihazları gibi BRIC'in de Android ile "eşleştirilmesi" gerekmez, ancak <i>Cihaz Penceresi</i> menüsünden keşfedilebilir.
+Uygulama veritabanında kayıtlıysa <i>BRIC</i>, <i>Cihaz Penceresindeki</i> bilinen cihazlar arasında listelenir.
+"<i>BRIC</i> kod MAC-adresi" olarak görünür ('X', 4 veya 5 olmak üzere); burada kod, <i>BRIC</i>'in dört haneli kodudur, örneğin "0039".<br>
+<i>BRIC</i>'i geçerli cihaz olarak seçmek için listedeki girişine dokunun.<br><p>
+
+Bir istemciye bağlandıktan sonra <i>BRIC</i>, kapatılsa bile bağlantıyı hatırlar; bu nedenle "her zaman bağlı" kalır.<br>
+TopoDroid bağlıyken atış okumaları hemen Android'e aktarılır.
+TopoDroid bağlı değilse veriler bellekte tutulur ve uygulama bir sonraki sefer bağlandığında aktarılır.<br><p>
+
+<i>BRIC</i> veri iletim protokolü Android tarafından alım onayını içerir, ancak verilerin uygulama tarafından alındığına dair onay <u>içermez</u>.
+Protokolde bağlantı ile ilk veri aktarımı arasında birkaç saniyelik bir gecikme vardır ve TopoDroid bağlantıyı kapatmadan önce son veriden sonra bir saniyelik gecikme uygular.
+Bu sayede genellikle hiçbir atış kaybolmaz; ancak bu garanti edilmez ve bir sonraki atış gelmeden önce Android uygulamayı bilgilendirmezse atışlar <u>kaybolur</u>.
+<br><p>
+
+<i>BRIC</i> verileri dahili belleğinde CSV dosyaları halinde saklar. USB ile bir bilgisayara bağlandığında cihaz harici bellek olarak görünür ve CSV dosyaları bilgisayara kopyalanabilir.<br><p>
+
+<i>BRIC</i> kalibrasyonu cihaz tarafından yapılır ve harici bir program gerektirmez.<br><p>
+
+<i>BRIC</i> uygulamadan kontrol edilebilir. Özellikle lazeri açıp kapatmak ve atış almak mümkündür. <i>BRIC</i> ayrıca saniyede yaklaşık iki okuma olmak üzere sürekli okuma alınan bir "tarama moduna" (scan mode) sahiptir.<br><p>
+
+TopoDroid üç farklı veri protokolünü izleyebilir ("ikincil" ayarlar kümesindeki bir ayara göre).
+İlki yalnızca birincil verileri (mesafe, azimut ve eğim) alır; bunlar <i>BRIC</i> tarafından atanan veri kimlik numarasını (ID) içermez.
+Diğer ikisi eksiksiz verileri alır. Bunlar, TopoDroid'in sağlanan kimlik numarasını mı kullandığı yoksa kendi numaralarını mı atadığı konusunda farklılık gösterir.
+<br>
+Eksiksiz veriler alındığında TopoDroid, <i>BRIC</i> hata kodlarını ve değerlerini atış yorumuna kaydeder.
+<br><p>
+
+<b>Cavway</b><br>
+
+TopoDroid, <i>Cavway</i> sürüm X1'i destekler.<br>
+Tüm BLE cihazları gibi <i>Cavway</i>'in de Android ile "eşleştirilmesi" gerekmez, ancak <i>Cihaz Penceresi</i> menüsünden keşfedilebilir.
+Uygulama veritabanında kayıtlıysa Cavway, <i>Cihaz Penceresindeki</i> bilinen cihazlar arasında listelenir.
+"CVWYn kod MAC-adresi" olarak görünür ('n', "X1" için 1 olmak üzere); burada kod Cavway'in dört haneli kodudur, örneğin "0002".<br>
+<i>Cavway</i>'i geçerli cihaz olarak seçmek için listedeki girişine dokunun.<br><p>
+
+<i>Cavway</i> kalibrasyonu cihaz tarafından yapılır ve harici bir program gerektirmez.
+Ancak kalibrasyon verileri uygulamaya da indirilebilir ve kalibrasyon TopoDroid içinde hesaplanıp cihaza yüklenebilir. <i>Cavway</i> üzerindeki ve TopoDroid'deki kalibrasyon hesaplaması aynıdır.<br><p>
+
+<b>DiscoX</b><br>
+
+<i>DiscoX</i>, <i>SAP6</i> gibi davranır.<br>
+
+<b>JedEye</b><br>
+
+<i>JedEye</i> bağlantısı <i>SAP</i>'a benzer.<br>
+Bağlıyken <i>JedEye</i> tüm atış değerlerini uygulamaya aktarır.<br>
+Bağlı değilken alınan atışlar bağlantı kurulduktan sonra iletilmez.<br><p>
+
+<i>JedEye</i> veri iletim protokolü alım onayını içermez.<br><p>
+
+</body></html>

@@ -1,0 +1,84 @@
+<html>
+<body>
+
+<h4>COĞRAFİ NOKTA İÇE AKTARMA</h4>
+
+Bu iletişim kutusu, <a href="page_fixed_list.htm">Coğrafi noktalar</a> penceresindeki <i>İçe aktar</i> düğmesinden açılır.<br><p>
+
+Bu iletişim kutusu ile desteklenen GNSS uygulamalarından biriyle alınan bir noktanın koordinatlarını TopoDroid'e içe aktarabilirsiniz.
+<br>
+<img src="gnss_apps.png">
+<br><p>
+
+<b>MobileTopographer</b><br>
+TopoDroid, nokta koordinatlarını bir <i>MobileTopographer</i> nokta listesi dosyasından okur.<br>
+Bir <i>MobileTopographer</i> nokta listesi dosyası seçmezseniz uygulamanın davranışı belirsizdir.
+<br><p>
+<ol>
+<li><img src="mobiletopographer_flag.png"> <i>MobileTopographer</i> uygulamasını açın ve nokta koordinatlarını bulun.</li>
+<li><img src="mobiletopographer_plus.png"> Koordinatlarda yeterli doğruluğa ulaştığınızda noktayı kaydedin.</li>
+<li><img src="mobiletopographer_points.png"> Nokta koordinatlarını elle de girebilirsiniz (ve noktayı kaydedebilirsiniz).</li>
+<li><img src="mobiletopographer_disk.png"> Nokta listesini kaydedin. Liste "MobileTopographer/pointlist" içine kaydedilir.</li>
+<li>Koordinatları TopoDroid'e içe aktarın. Kaydedilen noktalar bir listede gösterilir; içe aktarmak için noktaya dokunun.</li>
+</ol><br>
+<img src="mobiletopographer_updown.png"> İsteğe bağlı olarak <i>MobileTopographer</i> içindeki kayıtlı noktalar listesine gidip
+az önce aldığınız noktayı oklarla en üste taşıyabilirsiniz.<br><p>
+
+<b>GPS Logger</b><br>
+Uygulama nokta koordinatlarını ve diğer bilgileri gösterir.
+İz dosyaları "gnss_log" klasörüne kaydedilir. Cihaz bilgilerini içeren bir başlığa ve CSV kayıtları halinde nokta verilerine sahiptirler:
+takımyıldız, enlem, boylam, yükseklik, hız, doğruluk ve zaman.<br>
+Günlük ayrıca ham GNSS ölçümlerini, navigasyon mesajlarını ve NMEA cümlelerini de içerebilir.<br>
+<ol>
+<li><img src="gpslogger_btn1.png"> İz noktalarını kaydetmeye başlayın.</li>
+<li><img src="gpslogger_btn2.png"> İz kaydını durdurun.</li>
+<li>İzi sonlandırın. İz, "tracklist" listesine eklenir.</li>
+</ol>
+<br><p>
+
+<b>GPSTest</b><br>
+Uygulama nokta koordinatlarını ve uydu verilerini gösterir: konum sabitleme (fix), takımyıldız, taşıyıcı frekansları, taşıyıcı/gürültü oranı, bayraklar, yükselme açısı, azimut.
+Nokta harita üzerinde gösterilebilir ("settings" seçeneği).
+<ol>
+<li><img src="gpstest_btn1.png"> Paylaş/dışa aktar iletişim kutusunu açın.</li>
+<li><img src="gpstest_btn2.png"> Nokta koordinatları panoya kopyalanabilir</li>
+<li><img src="gpstest_btn3.png"> veya dosyaya kaydedilebilir. "Include altitude" kutusunu işaretlemek önemlidir.</li>
+</ol>
+<br><p>
+
+<b>GPX Recorder</b><br>
+Nokta koordinatları, TopoDroid tarafından okunabilen bir iz dosyasına kaydedilir.
+İz dosyaları "gpx_recorder" klasöründedir.
+Biçim xml'dir ve nokta verileri enlem, boylam, yükseklik ve zamandır.<br>
+<ol>
+<li><img src="gpxrecorder_start.png"> Nokta koordinatlarını kaydetmeye başlayın</li>
+<li><img src="gpxrecorder_stop.png"> Kaydı durdurun.</li>
+</ol>
+<br><p>
+
+<b>GPS Point</b><br>
+TopoDroid bir nokta dosyasına dışa aktarılan koordinatları okur: enlem, boylam, yükseklik ve doğruluk.<br>
+<ol>
+<li>Uygulama kayıtlı noktaların bir listesini gösterir</li>
+<li><img src="gpspoint_btn1.png"> GNSS arayüzünü açın</li>
+<li><img src="gpspoint_btn2.png"> GNSS konumunu alın</li>
+<li>Uygulama noktayı harita üzerinde belirsizlik çemberiyle gösterir. Nokta koordinatları ve diğer bilgiler bir kutuda gösterilir.</li>
+<li>İşiniz bittiğinde noktayı kaydedin.</li>
+<li>Listeden noktayı seçin ve (metin) dosyasına dışa aktarın.</li>
+</ol>
+<img src="gpspoint_point.png"><br><p>
+
+<b>GPS Position</b><br>
+Uygulama nokta koordinatlarını ve uydu verilerini gösterir.<br>
+<ol>
+<li><img src="gpsposition_btn1.png"></li>
+<li><img src="gpsposition_btn3.png"> Uydu verilerini görüntüleyin: konum sabitleme (fix), azimut, yükselme açısı, taşıyıcı/gürültü oranı ve bayraklar (almanak, efemeris)</li>
+<li><img src="gpsposition_btn2.png"> Konum panoya kopyalanabilir</li>
+<li>veya bir dosyaya kaydedilebilir.</li>
+</ol>
+<br><p>
+
+
+
+</body>
+</html>

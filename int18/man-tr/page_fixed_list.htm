@@ -1,0 +1,94 @@
+<html>
+<body>
+
+<h4>COĞRAFİ NOKTALAR LİSTESİ</h4>
+
+Bu pencere, <u>Ölçüm Bilgisi penceresindeki</u> <u>GNSS</u> düğmesine dokunularak açılır.<br><p>
+
+<img src="btn_location.png" height="36" border="1" alt="geo-point list buttons">
+Pencere, coğrafi konumlu noktaların (sabit noktaların) listesini gösterir.
+TopoDroid, ölçüm oturumlarının çizimleri için coğrafi konum verilerini kullanmaz.
+Coğrafi konumlandırma yalnızca bilgisayar mağara haritalama programlarına ve coğrafi koordinat gerektiren biçimlere dışa aktarım için kullanılır.
+<br><p>
+
+Yeni bir coğrafi konumlu nokta eklemek için düğmeler bulunur.
+<br>
+<ul>
+<li><a href="page_fixed_gps.htm">GNSS</a> yeni noktanın koordinatlarını GNSS ile alır (<i>Konum</i> izni verilmişse)</li>
+<li><a href="page_fixed_add.htm">Ekle</a> yeni coğrafi noktanın koordinatlarını elle girer</li>
+<li><a href="page_fixed_import.htm">İçe aktar</a> bir GNSS uygulaması tarafından oluşturulmuş nokta dosyasından koordinatları içe aktarır.</li>
+<li><i>GPSTest</i> uygulamasını başlat</li>
+</ul>
+<br><p>
+
+<b>Uyarı. Bir telefonla elde edilen coğrafi noktanın doğruluğu genellikle en iyi ihtimalle 15-20 m'dir.</b><br><p>
+
+Listedeki bir coğrafi nokta kaydına dokunmak <a href="page_fixed.htm">Coğrafi nokta düzenleme</a> iletişim kutusunu açar.<br><p>
+
+TopoDroid koordinatları dahili olarak ondalık derece biçiminde saklar.
+Koordinat iletişim kutularında bunları ondalık derece olarak veya "dd:mm:ss.ss" biçiminde yazabilirsiniz.
+TopoDroid tuş takımında "derece" ve "dakika" için özel tuşlar bulunur.
+İki nokta ':' karakteri olmayan bir klavye kullanıyorsanız bunun yerine boşluk kullanın.
+Klavyede ondalık noktası '.' yoksa bunun yerine eğik çizgi veya virgül kullanın.<br><p>
+
+<b>Menüler</b>:<br>
+<ul>
+<li>Pencereyi kapat</li>
+<li>Koordinat içe aktarmak için harici GNSS uygulamaları arasında geçiş yap. Yalnızca bir GNSS uygulaması varsa bu menü seçeneği gösterilmez.
+Bu menü <i>Harici GNSS uygulaması</i> ayarını etkiler.</li>
+<li>Yardım</li>
+</ul>
+<br><p>
+
+<b>Harici GNSS uygulamaları</b><br>
+TopoDroid şu uygulamalardan coğrafi nokta koordinatlarını içe aktarabilir:
+<ul>
+<li><i>MobileTopographer</i> nokta dosyaları. Coğrafi noktayı seçmek için bir iletişim kutusu açılır.</li>
+<li><i>GPX Recorder</i> iz (gpx) dosyası. Son iz noktası kullanılır.</li>
+<li><i>GPS Position</i> konum (csv) dosyası. TopoDroid konumların ortalamasını hesaplar.</li>
+<li><i>GPSTest</i> günlük dosyasından konum sabitlemesi. TopoDroid son konum sabitlemesini kullanır.</li>
+<li><i>GPS Logger</i> "csv" biçiminde kaydedilmiş iz dosyası. TopoDroid son iz noktasını kullanır.</li>
+</ul><br>
+
+Kullanımdaki GNSS uygulaması pencere başlığında gösterilir.<br><p>
+
+<i>GPX Recorder</i>, <i>GPX Position</i> ve <i>GPSTest</i>'ten içe aktarılan coğrafi noktanın istasyon adı TopoDroid tarafından
+otomatik olarak başına '#' eklenmiş bir sayı şeklinde atanır.<br><p>
+
+<i>MobileTopographer</i> nokta listesi dosyaları <i>MobileTopographer/pointlists</i> klasöründe saklanır.<br><p>
+
+<i>GPS Recorder</i> iz dosyaları <i>gpx_recorder</i> klasöründe saklanır.<br><p>
+
+<i>GPS Position</i> dosyaları <i>birincil harici depolamada</i> saklanır.<br><p>
+
+<i>GPSTest</i> günlük kaydı uygulama ayarlarında etkinleştirilmiş olmalıdır. Yalnızca konum sabitlemelerini (fix) kaydetmek yeterlidir.
+Günlük dosyası uygulama kapatıldığında kaydedilir ve <i>gnss_log</i> klasöründe saklanır.<br>
+Ayrıca <i>GPSTest</i> uygulamasıyla panoya kopyalanan coğrafi nokta koordinatları, <i>coğrafi nokta ekleme</i>
+iletişim kutusundaki alanlara aktarılabilir. Rakımı da panoya kaydetmek için ilgili onay kutusunun işaretli olduğundan emin olun.<br><p>
+
+<i>GPS Logger</i> iz dosyaları "csv" biçiminde dışa aktarılmalıdır. TopoDroid elipsoid yüksekliğini ve doğruluğu kullanır.<br><p>
+
+<b>GNSS uygulama önerileri</b> (ayrıntılar ve nasıl yapılacağı için internette arama yapın)<br>
+<ul>
+<li>"Tam GNSS ölçümlerini zorla" seçeneğini etkinleştirin</li>
+<li>Varsa "kinematik Kalman filtrelemesini" devre dışı bırakın</li>
+<li>Varsa konumu "statik mod" olarak ayarlayın</li>
+<li>Varsa "A-GPS"i devre dışı bırakın. "Mobil veri"yi kapatın ve A-GPS verilerini temizleyin</li>
+<li>Konum "Wi-Fi ve Bluetooth taraması"nı devre dışı bırakın</li>
+</ul><br>
+
+Not. Uygulama için pil optimizasyonunu devre dışı bırakmak yalnızca uygulama ön planda değilken
+sistemin uygulamayı kapatmasını önlemek istiyorsanız gereklidir.<br><p>
+
+<h4>Konum ayarları</h4>
+
+<ul style="margin-top:0; margin-bottom:0">
+<li><i>Koordinat birimleri</i>: dd.mm.ss veya ondalık derece [A]</li>
+<li><i>C.R.S.</i> koordinat referans sistemi [varsayılan boylam-enlem] (devre dışı)</li>
+<li><i>Negatif rakımlar</i> [varsayılan hayır]</li>
+<li><i>Düzenlenebilir rakımlar</i> [varsayılan hayır]</li>
+<li><i>Hassas konum süresi</i> [varsayılan 60 sn]</li>
+<li><i>GNSS uygulaması</i> [varsayılan belirtilmemiş]</li>
+</ul>
+</body>
+</html>

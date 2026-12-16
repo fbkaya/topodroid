@@ -1,0 +1,65 @@
+<html><body>
+<h4>ÇİZİM ARACI SETLERİ</h4>
+
+Çizim araçları üç <i>türe</i> ayrılır: noktalar, çizgiler veya alanlar (bölgeler).<br>
+Nokta araçları, uygulamanın özel <i>files</i> dizininin <i>point</i> alt dizininde depolanır.<br>
+Çizgi araçları <i>line</i> alt dizininde, alan araçları ise uygulamanın özel <i>files</i> dizininin <i>area</i> alt dizininde depolanır.<br>
+<p>
+
+TopoDroid bir varsayılan çizim aracı seti ve sekiz ek set [T] ile birlikte gelir.
+Toplamda bu, 200'den fazla nokta, 60 çizgi ve 30 alan anlamına gelir.
+Temel mağaracılık (speleoloji) setinde yaklaşık 40 nokta, 15 çizgi ve 10'dan az alan bulunur.
+<br><p>
+
+Çizim aracı dosyaları <i>com.topodroid.TDX/files</i> alt klasörlerinde depolanır.
+Bu dosyalar düzenlenebilir, değiştirilebilir ve hatta silinebilir.
+Ayrıca, diğer özel araç dosyaları
+uygun alt klasöre yerleştirilirse TopoDroid bunları yükler ve kullanır.
+<br><p>
+
+Sekiz <i>sistem</i> aracı her zaman mevcuttur:
+üç "user" (kullanıcı) sembolü, "label" (etiket) ve "section" (kesit) noktaları,
+"wall" (duvar) ve "section" (kesit) çizgileri ile "water" (su) alanı.
+Bu araçlar dosya olarak depolanmaz ve değiştirilemezler.
+Bu araçlardan biriyle aynı ada sahip özel bir araç dosyası atlanır.
+<br><p>
+
+Varsayılan olarak yalnızca mağaracılık araçları yüklüdür.
+Ek araçların kurulumu bir ayar [G] aracılığıyla etkinleştirilir.
+Birkaç araç birden fazla sette yer alır.
+Ek sembol setleri çoğunlukla özel sembol örnekleri olarak sunulmaktadır.
+<br><p>
+
+Ek araç setleri yüklemek için <u>Ana penceredeki</u>
+<i>PALET</i> menüsüne [G] dokunun.
+Açılan iletişim kutusu araç setlerini listeler.
+Eklemek istediğiniz araç setlerini işaretleyin ve <i>Yükle</i> (Install) düğmesine basın.
+<br>
+<i>Değiştir</i> (Replace) düğmesine basarsanız, seçtiğiniz araç setleri yüklenmeden önce
+mevcut yüklü araçlar kaldırılır.
+<br><p>
+
+Yeni araç setlerini yükledikten sonra, <u>Ana penceredeki</u>
+<i>Palet</i> düğmesini kullanarak ihtiyacınız olan araçları etkinleştirmelisiniz.
+Etkinleştirilen araçların seçimi veritabanında depolanır ve araç dosyaları
+kaldırıldığında kaybolmaz; bu nedenle seti daha sonra yeniden yüklerseniz
+onları etkinleştirilmiş olarak bulursunuz.
+<br><p>
+
+<b>Uyarı</b><br>
+Sembol paletini değiştirmek mevcut çizimleri geçersiz kılabilir.<br>
+Bir çizim açıldığında bir öğe türü bulunamazsa, TopoDroid onu aynı gruptaki
+başka bir türle değiştirmeye çalışır. Hiçbiri yoksa "user" aracı kullanılır.<br>
+<p>
+
+<b>Araç grupları</b>
+Her türdeki araçlar ayrıca <i>gruplara</i> (sınıflara) ayrılır.
+Bir araç bir gruba ait olabilir veya hiçbir grubu olmayabilir.
+<br><p>
+
+
+Araç grupları, araç etkinleştirme iletişim kutusunda görüntülenir.
+Grup adları İngilizcedir.
+<br><p>
+
+</body></html>

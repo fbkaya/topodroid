@@ -1,0 +1,42 @@
+<html><body>
+
+<h4>ÇİZİM YENİDEN YÜKLEME</h4>
+
+Bu pencere, <u>Çizim penceresi</u>nin <u>Yeniden Yükle</u> menüsünden açılır.<br><p>
+
+TopoDroid, çizimin kurtarılabilmesi için çizim dosyalarının yedek kopyalarını tutar.<br>
+TopoDroid her çizim dosyası için bir dizi yedek kopya saklar.
+Bunlar "bck", "bck0", "bck1" vb. son eklerle adlandırılır ve
+<i>tdr</i> alt dizininde (ikili çizim dosyaları) depolanır. Bir çizim her kaydedildiğinde yedek kopyalar kaydırılır
+(ör. "bck1", "bck2" olarak yeniden adlandırılır vb.; "bck", "bck0" olur),
+eski "tdr" dosyası "bck" son ekiyle yeniden adlandırılır ve çizim yeni bir "tdr" dosyasına kaydedilir.
+<br><p>
+
+Bir çizim kapatıldığında, plan ve kesit görünümü arasında geçiş yapıldığında, bir enine kesit açıldığında veya başka bir çizime geçildiğinde kaydedilir.
+<br>
+Ayrıca açıkken değiştirildiğinde de (ör. yeni bir öğe eklendiğinde veya çizimin bir kısmı silindiğinde) kaydedilir. Bir değişiklik üzerine bir zamanlayıcı başlar ve süresi dolduğunda çizim kaydedilir.
+Bekleme süresi bir ayardır (varsayılan 60 saniye).
+<br>
+Yedek sayısı da başka bir ayardır.
+<br><p>
+
+<u>Çizim Yedekleri</u> penceresi, çizim yedeklerinin bir önizlemesini gösterir.
+Aynı anda bir yedek görüntülenir. Yedek hakkında bazı bilgiler başlıkta gösterilir:
+<ul>
+<li>ne kadar süre önce yazıldığı; dakika (m), saat (h), gün (d), ay (M) ve yıl (Y) son ekleriyle</li>
+<li>dosyanın bayt cinsinden boyutu (köşeli parantez içinde)</li>
+<li>yedek numarası</li>
+</ul>
+<br><p>
+
+Yedek listesinde ileri geri gitmek için iki düğme <img src="btn_multiselection_previous.png" style="border:1px solid black" width="36" height="36"><img src="btn_multiselection_next.png" style="border:1px solid black" width="36" height="36"> ve yedeklenen çizimi yeniden yükleyip <u>Çizim Yedekleri</u> penceresini kapatmak için bir düğme <img src="btn_backup_reload.png" style="border:1px solid black" width="36" height="36"> bulunur.
+<br><p>
+
+Menüler şunlardır:
+<ul>
+<li><i>Kapat</i>: çizimi bir yedekten yeniden yüklemeden pencereyi kapatır</li>
+<!-- <li><i>Reload</i> the sketch from the displayed backup (and close the window)</li> -->
+<li><i>Yardım</i></li>
+</ul><br><p>
+
+</body></html>

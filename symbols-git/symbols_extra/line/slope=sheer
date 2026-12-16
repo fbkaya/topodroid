@@ -10,6 +10,7 @@ name-hu lejtő_közepes
 name-pt rampa_abrupta
 name-ro pantă_medie
 name-ru склон_отвесный
+name-tr orta_eğim
 th_name slope:sheer
 group slope
 color 0x997a00 0xff

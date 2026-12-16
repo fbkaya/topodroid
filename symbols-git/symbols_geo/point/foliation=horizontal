@@ -9,6 +9,7 @@ name-hu foliáció_vízszintes
 name-pt foliação_horizontal
 name-ro şistozitate_orizontală
 name-ru сланцеватость_горизонтальная
+name-tr yatay_foliasyon
 th_name foliation:horizontal
 group foliation
 color 0xcccc99

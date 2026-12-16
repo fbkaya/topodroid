@@ -1,0 +1,104 @@
+<html><body>
+
+<h4>ÇİZİM ARAÇLARI PALETİ</h4>
+
+Programla birlikte gelen çizim araçları yaklaşık 9 alan, 16 çizgi ve 46 nokta içerir.<br><p>
+
+Uygulama ilk kez başladığında çizim araçları dosyalarını <i>point</i>, <i>line</i> ve <i>area</i> sembol dizinlerine yükler.
+Noktalar ("giriş" veya "dikit" gibi simgesel semboller), çizgiler ("duvar" veya "kuyu" gibi) ve alanlar (şeffaf bir renkle gösterilen bölgeler) için dosyalar bulunur.<br><p>
+
+Çizim araçlarının yeni sürümleri otomatik olarak yüklenmez, ancak bunları güncellemek için bir düğme vardır.
+Açılan iletişim kutusu size yüklü ve güncel sürümü bildirir ve çizim araçlarını güncellemek isteyip istemediğinizi sorar.<br><p>
+
+Bunların çoğuna ihtiyacınız olmaması veya farklı olanlara ihtiyaç duymanız olasıdır. Çizim araçlarını ve onları seçme şeklinizi dört yolla özelleştirebilirsiniz:
+<ul>
+<li>ana çizim araçları seçimi ile (iletişim kutusu)</li>
+<li>ölçüm/kroki düzeyinde</li>
+<li>proje (dizin) düzeyinde</li>
+<li>dosya sisteminde</li>
+</ul>
+
+Çizim araçları, uygulamanın özel klasöründeki dosyalardan yüklenir.<br>
+Çizim araçları dosyaları güncellendiğinde, TopoDroid yeni araçları otomatik olarak yüklemez.<br><p>
+
+
+<b>Genel palet</b><br>
+
+"Sistem" araçları dışında, TopoDroid çizim araçlarını uygulamanın özel klasöründeki sembol dizinlerinde saklanan dosyalardan yükler.<br>
+Sistem araçları; "user", "label" ve "section" noktaları, "user", "wall" ve "section" çizgileri, "user" ve "water" alanlarıdır.
+Bunlar her zaman etkindir.<br><p>
+
+<u>Ana penceredeki</u> <i>araçlar</i> düğmesi, çizim araçlarını etkinleştirmek için iletişim kutusunu açar.<br>
+İletişim kutusundaki "Kaydet" düğmesi etkin araçların seçimini kaydeder.
+İletişim kutusundan GERİ (BACK) düğmesiyle çıkıldığında da seçim kaydedilir.<br>
+Bunu noktalar, çizgiler ve alanlar için ayrı ayrı yapmanız gerekir.<br><p>
+
+Yeni bir kroki oluşturulduğunda paleti, genel paletin etkin araçlarıyla başlatılır.<br><p>
+
+
+<b>Ölçüm çizim araçları</b><br>
+
+Ölçüm düzeyinde etkin olan çizim araçları varsayılan olarak genel palettir.<br>
+
+Varsayılan olarak etkin olmayan araçlar içeren bir kroki açılırsa, bunlar ölçüm paletine eklenir.<br>
+Kroki palette bulunmayan araçlar içeriyorsa, bunlar sembollerin seçenek dizesinde aracın adı yazılı olan "user" sembolleriyle değiştirilir.<br><p>
+
+
+<b>Kroki çizim araçları iletişim kutusu</b><br>
+
+Alt araç çubuğu (her tür için) yalnızca altı çizim aracı içerir.
+Başka bir araç kullanmanız gerekirse, Nokta, Çizgi ve Alan olmak üzere üç sekme altında bölünmüş çizim araçlarının listesini görüntüleyen <a href="page_tools_list.htm">çizim araçları iletişim kutusuna</a> gitmeniz gerekir.<br>
+
+Her araç; sembol simgesini, araç adını ve varsa araç grubunu gösterir.
+<br>
+
+Yeni bir krokiye başladığınızda, ölçüm paletinde yapılandırılmış araçları alır.<br><p>
+
+
+<b>Kroki paleti</b><br>
+
+Her krokinin kendi paleti vardır. Krokiyi kapattığınızda paletini listeleyen bir başlıkla kaydedilir.
+Tekrar açtığınızda palet, ölçüm paletiyle birleştirilir.
+Kroki ölçüm paletinde etkin olmayan öğeler içeriyorsa bunlar ölçüm paletine eklenir.
+Bir "öğe" aracı ana çizim araçları arasında değilse, "user" aracıyla değiştirilir.
+"User" araçları (nokta, çizgi ve alan) her zaman palettedir.<br><p>
+
+Kroki paleti, <u>Çizim penceresinin</u> <i>PALET</i> menüsü aracılığıyla belirlenir.
+Bu, kroki paletinde hangi aracın etkinleştirileceğine karar vermenizi sağlayan bir iletişim kutusu açar.
+Araçları ihtiyacınıza göre açıp kapatın, ardından değişiklikleri kaydetmek için iletişim kutusunu kapatın (<i>GERİ</i> düğmesiyle).
+Bunu noktalar, çizgiler ve alanlar için ayrı ayrı yapmanız gerekir.<br><p>
+
+
+<b>Özel çizim araçları</b><br>
+
+Daha da ileri düzeyde, araç dosyalarını özelleştirebilir ve kendi araç dosyalarınızı yazabilirsiniz.<br>
+Araç dosyaları, "/sdcard/Android/data" altındaki uygulamanın özel klasöründe saklanan düz metin dosyalarıdır.
+Araç dosyalarının söz dizimi
+<a href="page_symbol_point.htm">Noktalar</a>,
+<a href="page_symbol_line.htm">Çizgiler</a> ve
+<a href="page_symbol_area.htm">Alanlar</a> sayfalarında açıklanmıştır.<br><p>
+
+TopoDroid önceden yüklenmiş birçok çizim aracıyla gelse de, ihtiyacınız olan araçları içermemesi (veya sağlananları beğenmemeniz) mümkündür.
+Bunları değiştirebilir, ihtiyacınız olmayanları silebilir ve yenilerini yazıp ekleyebilirsiniz (programda bulunmayan araçlar için).
+Tam yeniden başlatmadan (cold restart) sonra TopoDroid bunları görecek ve kullanacaktır.<br><p>
+
+Diğer kullanıcılar için faydalı olabilecek bir araç dosyasını değiştirir veya yeni bir araç dosyası yazarsanız, TopoDroid GitHub deposunda bir pull request açmayı düşünebilirsiniz.<br><p>
+
+"Sistem" çizim araçları değiştirilemez ve silinemez.<br><p>
+
+<b>Ek sembol setleri</b><br>
+TopoDroid şu ek sembol setleriyle birlikte gelir:
+<ul>
+<li>Ek mağaracılık sembolleri (Extra speleo)</li>
+<li>Madencilik sembolleri (Mining)</li>
+<li>Jeoloji sembolleri (Geology)</li>
+<li>Arkeoloji sembolleri (Archeology)</li>
+<li>Antropik semboller (Anthropic)</li>
+<li>Paleoloji sembolleri (Paleology)</li>
+<li>Biyoloji sembolleri (Biology)</li>
+<li>Karst sembolleri (Karst)</li>
+</uL><br>
+
+Ek sembol setlerini yüklemek için "Palet" ikincil ayarının etkinleştirilmiş olması gerekir.<br><p>
+
+</body></html>

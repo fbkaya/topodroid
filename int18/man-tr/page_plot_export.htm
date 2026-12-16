@@ -1,0 +1,58 @@
+<html>
+<body>
+
+<h4>ÇİZİM DIŞA AKTARIMLARI</h4>
+
+Çizimler TopoDroid ikili biçiminde saklanır ve şu biçimlerde dışa aktarılabilir:
+<ul>
+<li><i>Therion</i> ".th2" dosyası</li>
+<li><i>cSurvey</i> ".csx" dosyası</li>
+<li><i>Tunnel</i> ".xml" dosyası</li>
+<li>2B DXF (<i>LibreCAD/AutoCAD</i>)</li>
+<li>SVG (<i>Inkscape/Adobe Illustrator</i>)</li>
+<li>PDF</li>
+<li>shapefile (<i>QGIS</i>)</li>
+<li><i>xtherion</i> görüntüsü ".xvi"</li>
+<!-- li>PNG image file</li -->
+</ul><br><p>
+
+
+Dışa aktarmaya ek olarak, bir çizim her kapatıldığında desteklenen dışa aktarma biçimlerinden
+birinde otomatik olarak kaydedilmesi seçeneği de vardır.<br><p>
+
+<b>cSurvey</b> dışa aktarma dosyası hem plan hem de kesit çizimlerini içerir. "Kesit" (section) noktaları tanımlanmışsa enine kesitleri de içerir.
+Enine kesitler tek başına cSurvey dosyası olarak dışa aktarılmaz.<br><p>
+
+<!--
+The resolution of <b>PNG</b> images is an adjustable setting. However a larger and more detailed image requires more CPU time and may fail due to memory limits. If it fails TopoDroid tries reducing the resolution until it succeeds exporting the sketch as PNG image file.<br><p -->
+
+Çizimler 2B <b>DXF</b> dosyaları olarak dışa aktarılabilir. Desteklenen DXF sürümleri 9, 12 ve 14'tür.<br><p>
+
+<b>shapefile</b> dışa aktarımı istasyonları, atışları ve çizimi içerir. Tüm çizim nesneleri linestring (çoklu çizgi) olarak dönüştürülür.
+Öznitelik tabloları nesne verilerini (ör. nokta türü, yönelim vb.) içerir.
+Bir shapefile dışa aktarımını oluşturan dosyalar bir zip arşivinde sıkıştırılır.
+<br><p>
+
+Seçilen biçime özgü birkaç dışa aktarma ayarı, dışa aktarma iletişim kutusunda geçersiz kılınabilir.<br><p>
+
+<b>Genel bakış dışa aktarımı</b><br>
+Çizimler "Genel Bakış Penceresi"nden de aşağıdaki biçimlerde dışa aktarılabilir:
+<ul>
+<li><i>Therion</i> ".th2" dosyası</li>
+<li>2B DXF (<i>LibreCAD/AutoCAD</i>)</li>
+<li>SVG (<i>Inkscape/Adobe Illustrator</i>)</li>
+<li>shapefile (<i>QGIS</i>)</li>
+<li>PDF</li>
+<li>".xvi" dosyası (<i>xtherion</i>)</li>
+</ul>
+<br><p>
+
+<u>Genel bakış penceresinin</u> dışa aktarımı geçerli görünümün (plan veya kesit) tüm çizimlerini içerir.<br>
+"Kesit" (section) noktaları varsa enine kesitler de dahil edilir.
+<br><p>
+
+Dışa aktarılan dosya, <i>Paylaş</i> onay kutusu işaretlenerek ayrıca paylaşılabilir.
+
+
+</body>
+</html>

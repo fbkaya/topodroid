@@ -10,6 +10,7 @@ name-hu alsó_járat
 name-pt parede_galeria_inferior
 name-ro perete_dedesubt
 name-ru нижерасположенная_стена
+name-tr alt_duvar
 th_name wall:underlying
 group wall
 color 0xff0000 0xcc
